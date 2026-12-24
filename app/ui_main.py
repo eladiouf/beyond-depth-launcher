@@ -42,6 +42,58 @@ class MainWindow:
         self._build_content()
         self._show("welcome")
         self.root.after(50, self._poll)
+        if self.installed:
+            self.root.after(350, self._start_update_check)
+        if os.environ.get("BEYOND_DEPTH_NO_SPLASH") != "1":
+            self.root.after(100, self._show_master_splash)
+
+    # ------------------------------------------------------------------ Splash
+    def _show_master_splash(self):
+        """Écran d'accueil : « Eladiouf est votre maître ! » (auto-fermeture ou clic)."""
+        try:
+            img = ui.ctk_image("assets/eladiouf_maitre.jpg", (788, 444))
+        except Exception:  # noqa: BLE001
+            return
+        self._splash_img = img
+        splash = ctk.CTkToplevel(self.root)
+        self._splash_win = splash
+        splash.overrideredirect(True)
+        splash.attributes("-topmost", True)
+        splash.configure(fg_color=ui.BG)
+        w, h = 820, 552
+        splash.update_idletasks()
+        sw, sh = splash.winfo_screenwidth(), splash.winfo_screenheight()
+        splash.geometry(f"{w}x{h}+{max(0, (sw - w) // 2)}+{max(0, (sh - h) // 2 - 10)}")
+        frame = ctk.CTkFrame(splash, fg_color=ui.BG, corner_radius=18, border_width=2, border_color=ui.GOLD)
+        frame.pack(fill="both", expand=True)
+        img_lbl = ctk.CTkLabel(frame, text="", image=img)
+        img_lbl.pack(pady=(10, 6))
+        cap = ctk.CTkLabel(frame, text="👑 Eladiouf est votre maître !", font=ui.font(23, "bold", ui.FONT_DISPLAY),
+                           text_color=ui.GOLD)
+        cap.pack()
+        sub = ctk.CTkLabel(frame, text="Bienvenue dans Beyond Depth  •  clique pour continuer",
+                           font=ui.font(11), text_color=ui.MUTED)
+        sub.pack(pady=(1, 8))
+        state = {"closed": False}
+
+        def close(_event=None):
+            if state["closed"]:
+                return
+            state["closed"] = True
+            try:
+                splash.destroy()
+            except Exception:  # noqa: BLE001
+                pass
+            try:
+                self.root.deiconify()
+                self.root.lift()
+                self.root.focus_force()
+            except Exception:  # noqa: BLE001
+                pass
+
+        for wdg in (splash, frame, img_lbl, cap, sub):
+            wdg.bind("<Button-1>", close)
+        splash.after(3600, close)
 
     # ------------------------------------------------------------------ Sidebar
     def _build_sidebar(self):
@@ -81,6 +133,8 @@ class MainWindow:
                      text_color=ui.DIM).pack(anchor="w")
         ctk.CTkLabel(bottom, text=f"Pack {sources.PACK_VERSION}  •  Forge {sources.PACK_FORGE}  •  MC {sources.PACK_MC}",
                      font=ui.font(10), text_color=ui.DIM).pack(anchor="w", pady=(3, 0))
+        ctk.CTkLabel(bottom, text="👑 Eladiouf est votre maître !", font=ui.font(10, "bold"),
+                     text_color=ui.GOLD).pack(anchor="w", pady=(8, 0))
 
     # ------------------------------------------------------------------ Content
     def _build_content(self):
@@ -104,26 +158,38 @@ class MainWindow:
     def _build_welcome(self) -> ctk.CTkFrame:
         page = ctk.CTkFrame(self.content, fg_color=ui.BG, corner_radius=0)
         body = ctk.CTkFrame(page, fg_color="transparent")
-        body.pack(fill="both", expand=True, padx=44, pady=38)
+        body.pack(fill="both", expand=True, padx=44, pady=(30, 22))
 
         installed = self.installed
+        self.update_badge = None
+        pill_row = ctk.CTkFrame(body, fg_color="transparent")
+        pill_row.pack(anchor="w", fill="x")
         pill_text = "INSTALLATION DÉTECTÉE" if installed else "INSTALLATION RAPIDE"
         pill_color = ui.GREEN_DARK if installed else ui.TEAL_DARK
         pill_fg = ui.GREEN if installed else "#5eead4"
-        ctk.CTkLabel(body, text=pill_text, font=ui.font(10, "bold"), text_color=pill_fg,
-                     fg_color=pill_color, corner_radius=11, height=24, padx=10).pack(anchor="w")
+        ctk.CTkLabel(pill_row, text=pill_text, font=ui.font(10, "bold"), text_color=pill_fg,
+                     fg_color=pill_color, corner_radius=11, height=24, padx=10).pack(side="left")
+        if installed:
+            self.update_badge = ctk.CTkLabel(
+                pill_row, text="Vérification des mises à jour…", font=ui.font(10, "bold"),
+                text_color=ui.MUTED, fg_color=ui.CARD, corner_radius=11, height=24, padx=10,
+            )
+            self.update_badge.pack(side="left", padx=(8, 0))
 
-        title = "Beyond Depth est prêt à jouer" if installed else "Bienvenue dans Beyond Depth"
-        ctk.CTkLabel(body, text=title, font=ui.font(30, "bold"), text_color=ui.TEXT,
-                     anchor="w").pack(anchor="w", pady=(14, 0))
+        title = "Beyond Depth est déjà installé" if installed else "Bienvenue dans Beyond Depth"
+        self.welcome_title = ctk.CTkLabel(body, text=title, font=ui.font(30, "bold"), text_color=ui.TEXT,
+                                          anchor="w")
+        self.welcome_title.pack(anchor="w", pady=(14, 0))
         desc = (
-            "Ton pack est déjà installé. Lance le jeu directement, ou vérifie et répare l'installation si besoin."
+            "Aucune réinstallation nécessaire : ton compte et tes réglages sont conservés. "
+            "Vérifie les mises à jour disponibles, puis lance le jeu."
             if installed else
             "Ton pack Minecraft prêt à jouer en quelques minutes. L'installateur s'occupe de tout : "
             "Java, launcher, mods et configuration."
         )
-        ctk.CTkLabel(body, text=desc, font=ui.font(14), text_color=ui.MUTED, justify="left",
-                     anchor="w", wraplength=560).pack(anchor="w", pady=(8, 20))
+        self.welcome_desc = ctk.CTkLabel(body, text=desc, font=ui.font(14), text_color=ui.MUTED,
+                                         justify="left", anchor="w", wraplength=560)
+        self.welcome_desc.pack(anchor="w", pady=(8, 14))
 
         ctk.CTkLabel(body, text="TON PSEUDO EN JEU", font=ui.font(10, "bold"),
                      text_color=ui.GOLD).pack(anchor="w")
@@ -139,12 +205,12 @@ class MainWindow:
             font=ui.font(11), text_color=ui.DIM, anchor="w",
         ).pack(anchor="w")
         self.welcome_error = ctk.CTkLabel(body, text="", font=ui.font(12, "bold"), text_color=ui.RED,
-                                          anchor="w", height=20)
-        self.welcome_error.pack(fill="x", pady=(2, 4))
+                                          anchor="w", height=18)
+        self.welcome_error.pack(fill="x", pady=(2, 2))
 
         # Carte dossier d'installation
         path_card = ctk.CTkFrame(body, fg_color=ui.CARD, corner_radius=10, border_width=1, border_color=ui.BORDER)
-        path_card.pack(fill="x", pady=(2, 18))
+        path_card.pack(fill="x", pady=(2, 12))
         pc_in = ctk.CTkFrame(path_card, fg_color="transparent")
         pc_in.pack(fill="x", padx=14, pady=10)
         ctk.CTkLabel(pc_in, text="DOSSIER D'INSTALLATION", font=ui.font(9, "bold"),
@@ -156,13 +222,13 @@ class MainWindow:
         btns.pack(fill="x")
         if installed:
             self.btn_primary = ctk.CTkButton(
-                btns, text="Vérifier les mods et jouer", height=48, corner_radius=12,
+                btns, text="Vérifier les mises à jour et jouer", height=48, corner_radius=12,
                 fg_color=ui.GOLD, hover_color=ui.GOLD_HOVER, text_color="#141109",
                 font=ui.font(15, "bold"), command=self._on_play_clicked,
             )
             self.btn_primary.pack(fill="x")
             self.btn_secondary = ctk.CTkButton(
-                btns, text="Mettre à jour / Réparer l'installation", height=44, corner_radius=12,
+                btns, text="Appliquer les mises à jour / Réparer (sans réinstaller)", height=44, corner_radius=12,
                 fg_color="transparent", border_width=1, border_color=ui.BORDER, hover_color=ui.CARD_HOVER,
                 text_color=ui.TEXT, font=ui.font(13, "bold"), command=self._on_install_clicked,
             )
@@ -172,7 +238,8 @@ class MainWindow:
                 hover_color=ui.CARD, text_color=ui.MUTED, font=ui.font(12),
                 command=self._open_folder,
             ).pack(anchor="center", pady=(8, 0))
-            note = "Un raccourci « Beyond Depth » est disponible sur ton Bureau."
+            note = ("Relancer l'installateur ne réinstalle rien : Java, Freesm, ton compte et tes réglages sont conservés. "
+                    "Seuls les mods manquants ou modifiés sont récupérés.")
         else:
             self.btn_primary = ctk.CTkButton(
                 btns, text="Installer Beyond Depth", height=50, corner_radius=12,
@@ -180,11 +247,11 @@ class MainWindow:
                 font=ui.font(16, "bold"), command=self._on_install_clicked,
             )
             self.btn_primary.pack(fill="x")
-            note = ("Environ 1,5 Go à télécharger • Le premier lancement installe Forge automatiquement (2–4 min) "
+            note = ("Environ 1,5 Go à télécharger • Le premier lancement installe Forge automatiquement (2–5 min) "
                     "• 8 Go de RAM conseillés")
 
         ctk.CTkLabel(body, text=note, font=ui.font(11), text_color=ui.DIM, justify="left",
-                     anchor="w", wraplength=560).pack(anchor="w", pady=(16, 0))
+                     anchor="w", wraplength=560).pack(anchor="w", pady=(10, 0))
         return page
 
     # ------------------------------------------------------------------ Progress
@@ -250,11 +317,14 @@ class MainWindow:
         badge = ctk.CTkLabel(body, text="✓", font=ui.font(34, "bold"), text_color=ui.GREEN,
                              fg_color=ui.GREEN_DARK, corner_radius=18, width=68, height=68)
         badge.pack(anchor="w")
-        ctk.CTkLabel(body, text="Beyond Depth est prêt !", font=ui.font(30, "bold"),
-                     text_color=ui.TEXT, anchor="w").pack(anchor="w", pady=(14, 0))
+        self.finish_title = ctk.CTkLabel(body, text="Beyond Depth est prêt !", font=ui.font(30, "bold"),
+                                         text_color=ui.TEXT, anchor="w")
+        self.finish_title.pack(anchor="w", pady=(14, 0))
         self.finish_desc = ctk.CTkLabel(body, text="", font=ui.font(14), text_color=ui.MUTED,
                                         justify="left", anchor="w", wraplength=560)
-        self.finish_desc.pack(anchor="w", pady=(8, 18))
+        self.finish_desc.pack(anchor="w", pady=(8, 8))
+        ctk.CTkLabel(body, text="👑 Eladiouf est votre maître !", font=ui.font(15, "bold"),
+                     text_color=ui.GOLD, anchor="w").pack(anchor="w", pady=(0, 10))
 
         info = ctk.CTkFrame(body, fg_color=ui.CARD, corner_radius=12, border_width=1, border_color=ui.BORDER)
         info.pack(fill="x")
@@ -328,7 +398,9 @@ class MainWindow:
             return
         self.current_username = name
         self._reset_progress()
-        self.prog_page_title.configure(text="Mise à jour en cours" if self.installed else "Installation en cours")
+        self.prog_page_title.configure(
+            text="Mise à jour en cours (sans réinstallation)" if self.installed else "Installation en cours"
+        )
         self._show("progress")
         self.worker_running = True
         self.cancel_event = threading.Event()
@@ -363,7 +435,7 @@ class MainWindow:
         old = str(self.cfg.get("username") or "")
         if name != old:
             try:
-                freesm_setup.write_accounts_json(self.install_dir, name)
+                freesm_setup.write_accounts_json(self.install_dir, name, preserve_existing=True)
                 self.cfg["username"] = name
                 paths.save_config(self.install_dir, self.cfg)
             except Exception as e:  # noqa: BLE001
@@ -374,7 +446,7 @@ class MainWindow:
     def _launch_play_via_exe(self):
         exe = paths.installed_exe(self.install_dir)
         if not exe.is_file():
-            messagebox.showerror("Beyond Depth", "L'application installée est introuvable. Lance « Mettre à jour / Réparer ».")
+            messagebox.showerror("Beyond Depth", "L'application installée est introuvable. Lance « Appliquer les mises à jour / Réparer ».")
             return
         self._spawn_self([str(exe), "--play"], cwd=self.install_dir)
         self.root.after(120, self.root.destroy)
@@ -446,6 +518,55 @@ class MainWindow:
         elif kind == "cancelled":
             self.worker_running = False
             self._show("welcome")
+        elif kind == "update_status":
+            self._apply_update_status(ev)
+
+    # ------------------------------------------------------------------ Mise à jour
+    def _start_update_check(self):
+        """Vérifie en arrière-plan si le manifeste distant diffère de l'installation locale."""
+        if not self.installed:
+            return
+        from .sync import check_update_status
+
+        def work():
+            try:
+                res = check_update_status(self.install_dir)
+            except Exception as e:  # noqa: BLE001
+                res = {"available": None, "error": str(e)}
+            res["type"] = "update_status"
+            self.events.put(res)
+
+        threading.Thread(target=work, daemon=True).start()
+
+    def _apply_update_status(self, st: dict):
+        if not self.installed or self.update_badge is None:
+            return
+        available = st.get("available")
+        if available is None:
+            self.update_badge.configure(text="HORS-LIGNE", text_color=ui.MUTED, fg_color=ui.CARD)
+            self.welcome_desc.configure(
+                text="Impossible de vérifier les mises à jour pour le moment. Tu peux quand même lancer le jeu : "
+                     "les fichiers locaux seront vérifiés et les mods déjà présents conservés."
+            )
+            return
+        if available:
+            new_mods = int(st.get("new_mods") or 0)
+            extra = f" ({new_mods} nouveau(x) mod(s) à ajouter)" if new_mods > 0 else ""
+            self.update_badge.configure(text="● MISE À JOUR DISPONIBLE", text_color=ui.GOLD, fg_color=ui.GOLD_DARK)
+            self.welcome_desc.configure(
+                text=f"Une mise à jour du pack est disponible{extra}. Elle sera appliquée automatiquement, "
+                     "sans réinstallation : ton compte et tes réglages sont conservés."
+            )
+            self.btn_primary.configure(text="Appliquer la mise à jour et jouer")
+            self.btn_secondary.configure(text="Appliquer la mise à jour sans lancer le jeu")
+        else:
+            self.update_badge.configure(text="● À JOUR", text_color=ui.TEAL, fg_color=ui.TEAL_DARK)
+            self.welcome_desc.configure(
+                text="Ton installation est à jour. Aucune réinstallation nécessaire : ton compte et tes réglages "
+                     "sont conservés. Vérifie les mods et lance le jeu."
+            )
+            self.btn_primary.configure(text="Vérifier les mods et jouer")
+            self.btn_secondary.configure(text="Réparer l'installation (sans réinstaller)")
 
     def _apply_step(self, index: int, state: str, detail: str):
         if index < 0 or index >= len(self.step_widgets):
@@ -484,10 +605,20 @@ class MainWindow:
         self.cfg = paths.load_config(self.install_dir)
         name = summary.get("username") or self.cfg.get("username") or ""
         total = summary.get("total_files", 0)
-        self.finish_desc.configure(
-            text=f"Le pack est installé pour {name}. Le raccourci « Beyond Depth » a été créé sur ton Bureau : "
-                 f"il vérifie les {total} fichiers du pack à chaque lancement et ajoute les mods manquants."
-        )
+        updated = bool(summary.get("updated"))
+        if updated:
+            self.finish_title.configure(text="Mise à jour terminée")
+            self.finish_desc.configure(
+                text=f"La mise à jour a été appliquée pour {name} sans réinstallation : seuls les fichiers manquants "
+                     f"ou modifiés ont été récupérés. Ton compte, tes réglages et Java/Freesm sont conservés. "
+                     f"Le raccourci « Beyond Depth » vérifie les {total} fichiers à chaque lancement."
+            )
+        else:
+            self.finish_title.configure(text="Beyond Depth est prêt !")
+            self.finish_desc.configure(
+                text=f"Le pack est installé pour {name}. Le raccourci « Beyond Depth » a été créé sur ton Bureau : "
+                     f"il vérifie les {total} fichiers du pack à chaque lancement et ajoute les mods manquants."
+            )
         self._show("finish")
 
     def _apply_error(self, message: str, detail: str):

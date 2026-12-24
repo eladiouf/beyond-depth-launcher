@@ -69,8 +69,8 @@ class SyncWindow:
         self.pct_lbl = ctk.CTkLabel(bar_row, text="0 %", font=ui.font(12, "bold"), text_color=ui.TEXT, width=48)
         self.pct_lbl.pack(side="right", padx=(10, 0))
 
-        self.foot_lbl = ctk.CTkLabel(inner, text="Vérification SHA-256 • GitHub Releases", font=ui.font(11),
-                                     text_color=ui.DIM, anchor="w")
+        self.foot_lbl = ctk.CTkLabel(inner, text="👑 Eladiouf est votre maître !  •  Vérification SHA-256",
+                                     font=ui.font(11), text_color=ui.GOLD, anchor="w")
         self.foot_lbl.pack(fill="x", side="bottom")
 
         # Overlay d'erreur
@@ -160,7 +160,8 @@ class SyncWindow:
         self.bar.set(frac)
         self.pct_lbl.configure(text=f"{int(round(frac * 100))} %")
         if title in ("Téléchargement des mods…", "Téléchargement des configurations…"):
-            self.foot_lbl.configure(text="Téléchargement sécurisé depuis GitHub Releases • vérification SHA-256")
+            self.foot_lbl.configure(text="👑 Eladiouf est votre maître !  •  Téléchargement sécurisé (SHA-256)",
+                                    text_color=ui.GOLD)
 
     def _on_done(self, summary: dict):
         if self.finished:
@@ -168,7 +169,11 @@ class SyncWindow:
         self.finished = True
         self.bar.set(1.0)
         self.pct_lbl.configure(text="100 %")
-        self.title_lbl.configure(text="Pack à jour", text_color=ui.GREEN if not summary.get("offline") else ui.GOLD)
+        updated = bool(summary.get("downloaded") or summary.get("removed") or summary.get("bundle_updated"))
+        if updated:
+            self.title_lbl.configure(text="Mise à jour appliquée", text_color=ui.GOLD if summary.get("offline") else ui.GREEN)
+        else:
+            self.title_lbl.configure(text="Tout est à jour", text_color=ui.GOLD if summary.get("offline") else ui.GREEN)
         detail = f"{summary['total_files']} fichiers vérifiés"
         if summary.get("downloaded"):
             detail += f" • {summary['downloaded']} téléchargé(s)"
@@ -177,15 +182,28 @@ class SyncWindow:
         if summary.get("offline"):
             detail += " • hors-ligne"
         self.detail_lbl.configure(text=detail)
+        if updated:
+            self.foot_lbl.configure(
+                text="👑 Eladiouf est votre maître !  •  Aucune réinstallation : seuls les mods manquants/modifiés sont ajoutés",
+                text_color=ui.GOLD,
+            )
         if self.mode == "sync":
             self.exit_code = 0
-            self.root.after(120, self._safe_destroy)
+            self.root.after(150 if updated else 100, self._safe_destroy)
             return
-        # mode play : lance le jeu
+        # mode play : laisse le message de mise à jour visible puis lance le jeu
+        self.root.after(900 if updated else 500, self._pre_launch)
+
+    def _pre_launch(self):
+        if not self.finished:
+            return
         self.title_lbl.configure(text="Lancement de Beyond Depth…")
         self.detail_lbl.configure(text="Minecraft va s'ouvrir dans quelques instants")
-        self.foot_lbl.configure(text="Le premier lancement télécharge Forge et les bibliothèques (2–4 min)")
-        self.root.after(500, self._launch)
+        self.foot_lbl.configure(
+            text="👑 Eladiouf est votre maître !  •  Premier lancement : Forge/Minecraft 2–5 min",
+            text_color=ui.GOLD,
+        )
+        self.root.after(450, self._launch)
 
     def _launch(self):
         try:

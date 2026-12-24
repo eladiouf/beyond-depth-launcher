@@ -1,10 +1,11 @@
-"""Génération de la configuration Freesm, du compte hors-ligne et des raccourcis."""
+"""Génération / fusion de la configuration Freesm, du compte hors-ligne et des raccourcis."""
 from __future__ import annotations
 
 import base64
 import hashlib
 import json
 import os
+import re
 import shutil
 import subprocess
 import time
@@ -26,41 +27,81 @@ def _ini_escape(value: str) -> str:
     return value.replace("\n", " ").replace("\r", " ")
 
 
+def _upsert_ini(path: Path, updates: dict[str, str], missing_only: tuple[str, ...] = ()) -> None:
+    """Met à jour uniquement les clés gérées dans [General], sans toucher aux autres réglages.
+
+    Les clés listées dans `missing_only` ne sont ajoutées que si elles sont absentes
+    (pour préserver un choix fait par le joueur, ex. la langue).
+    """
+    lines = path.read_text(encoding="utf-8").splitlines() if path.is_file() else []
+    general_idx = None
+    for i, line in enumerate(lines):
+        if line.strip().lower() == "[general]":
+            general_idx = i
+            break
+    if general_idx is None:
+        # Fichier absent ou sans section [General] : on place [General] en tête.
+        lines = ["[General]"] + [l for l in lines if l.strip()]
+        general_idx = 0
+    end = len(lines)
+    for i in range(general_idx + 1, len(lines)):
+        if lines[i].strip().startswith("["):
+            end = i
+            break
+    for key, value in updates.items():
+        if key in missing_only and any(re.match(rf"^\s*{re.escape(key)}\s*=", lines[i]) for i in range(general_idx + 1, end)):
+            continue
+        pat = re.compile(rf"^\s*{re.escape(key)}\s*=")
+        found = None
+        for i in range(general_idx + 1, end):
+            if pat.match(lines[i]):
+                found = i
+                break
+        if found is not None:
+            lines[found] = f"{key}={value}"
+        else:
+            # insère avant la section suivante / à la fin
+            insert_at = end
+            while insert_at > general_idx + 1 and not lines[insert_at - 1].strip():
+                insert_at -= 1
+            lines.insert(insert_at, f"{key}={value}")
+            end += 1
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text("\n".join(lines).rstrip("\n") + "\n", encoding="utf-8")
+
+
 def write_freesm_config(install_dir: Path) -> None:
+    """Fusionne les réglages nécessaires dans freesmlauncher.cfg sans écraser les autres."""
     launcher = paths.launcher_dir(install_dir)
     launcher.mkdir(parents=True, exist_ok=True)
     javaw = (paths.java_dir(install_dir) / "bin" / "javaw.exe").as_posix()
-    cfg = [
-        "[General]",
-        "Language=fr_FR",
-        "UseSystemLocale=false",
-        "FlameKeyShouldBeFetchedOnStartup=false",
-        "IgnoreJavaWizard=true",
-        "AutomaticJavaDownload=false",
-        "AutomaticJavaSwitch=false",
-        "UserAskedAboutAutomaticJavaDownload=true",
-        f"JavaPath={_ini_escape(javaw)}",
-        f"MinMemAlloc={sources.MIN_MEM_MB}",
-        f"MaxMemAlloc={sources.MAX_MEM_MB}",
-        "UseElySkins=3",
-        f"SelectedInstance={sources.INSTANCE_ID}",
-        "ShowConsoleOnError=true",
-        "",
-    ]
-    (launcher / "freesmlauncher.cfg").write_text("\n".join(cfg), encoding="utf-8")
+    updates = {
+        "Language": "fr_FR",
+        "UseSystemLocale": "false",
+        "FlameKeyShouldBeFetchedOnStartup": "false",
+        "IgnoreJavaWizard": "true",
+        "AutomaticJavaDownload": "false",
+        "AutomaticJavaSwitch": "false",
+        "UserAskedAboutAutomaticJavaDownload": "true",
+        "JavaPath": _ini_escape(javaw),
+        "MinMemAlloc": str(sources.MIN_MEM_MB),
+        "MaxMemAlloc": str(sources.MAX_MEM_MB),
+        "UseElySkins": "3",
+        "SelectedInstance": sources.INSTANCE_ID,
+        "ShowConsoleOnError": "true",
+    }
+    _upsert_ini(launcher / "freesmlauncher.cfg", updates, missing_only=("Language", "UseSystemLocale"))
     # portable.txt est déjà dans l'archive Freesm ; on s'assure qu'il est présent.
     pt = launcher / "portable.txt"
     if not pt.exists():
         pt.write_text("Portable mode\n", encoding="utf-8")
 
 
-def write_accounts_json(install_dir: Path, username: str) -> None:
-    launcher = paths.launcher_dir(install_dir)
-    now = int(time.time())
-    account = {
+def _new_offline_account(username: str) -> dict:
+    return {
         "type": "Offline",
         "ygg": {
-            "iat": now,
+            "iat": int(time.time()),
             "token": "0",
             "extra": {
                 "userName": username,
@@ -75,11 +116,57 @@ def write_accounts_json(install_dir: Path, username: str) -> None:
         },
         "active": True,
     }
-    root = {"formatVersion": 3, "accounts": [account]}
-    (launcher / "accounts.json").write_text(json.dumps(root, ensure_ascii=False, indent=2), encoding="utf-8")
+
+
+def write_accounts_json(install_dir: Path, username: str, preserve_existing: bool = True) -> bool:
+    """Crée le compte hors-ligne. Retourne True si le fichier a été modifié.
+
+    Si `accounts.json` existe déjà avec un compte hors-ligne du même pseudo, le fichier
+    n'est PAS touché (les comptes Ely.by / Microsoft et jetons ajoutés par le joueur sont
+    conservés). Si le pseudo change, seul le compte Offline est remplacé.
+    """
+    launcher = paths.launcher_dir(install_dir)
+    launcher.mkdir(parents=True, exist_ok=True)
+    path = launcher / "accounts.json"
+    if preserve_existing and path.is_file():
+        try:
+            root = json.loads(path.read_text(encoding="utf-8"))
+            accounts = root.get("accounts")
+            if isinstance(accounts, list):
+                offline_idx = next(
+                    (i for i, a in enumerate(accounts) if isinstance(a, dict) and a.get("type") == "Offline"),
+                    None,
+                )
+                if offline_idx is not None:
+                    cur = accounts[offline_idx]
+                    if ((cur.get("profile") or {}).get("name")) == username:
+                        return False  # installation déjà configurée : on ne touche à rien
+                    accounts[offline_idx] = _new_offline_account(username)
+                    for i, a in enumerate(accounts):
+                        if isinstance(a, dict):
+                            a["active"] = (i == offline_idx)
+                    root["accounts"] = accounts
+                    root.setdefault("formatVersion", 3)
+                    path.write_text(json.dumps(root, ensure_ascii=False, indent=2), encoding="utf-8")
+                    return True
+                # Aucun compte hors-ligne (ex. seulement Ely.by) : on l'ajoute sans écraser.
+                clean = [a for a in accounts if isinstance(a, dict)]
+                for a in clean:
+                    a["active"] = False
+                clean.append(_new_offline_account(username))
+                root["accounts"] = clean
+                root.setdefault("formatVersion", 3)
+                path.write_text(json.dumps(root, ensure_ascii=False, indent=2), encoding="utf-8")
+                return True
+        except Exception:  # noqa: BLE001
+            pass
+    root = {"formatVersion": 3, "accounts": [_new_offline_account(username)]}
+    path.write_text(json.dumps(root, ensure_ascii=False, indent=2), encoding="utf-8")
+    return True
 
 
 def write_instance(install_dir: Path) -> None:
+    """Fusionne les réglages de l'instance Beyond Depth sans écraser ses options."""
     launcher = paths.launcher_dir(install_dir)
     inst = launcher / "instances" / sources.INSTANCE_ID
     mc = inst / "minecraft"
@@ -91,19 +178,19 @@ def write_instance(install_dir: Path) -> None:
         shutil.copyfile(icon_src, icons / "BeyondDepth.png")
 
     exe = paths.installed_exe(install_dir).as_posix()
-    instance_cfg = [
-        "[General]",
-        "InstanceType=OneSix",
-        f"name={sources.INSTANCE_NAME}",
-        "icon=BeyondDepth",
-        "OverrideMemory=true",
-        f"MinMemAlloc={sources.MIN_MEM_MB}",
-        f"MaxMemAlloc={sources.MAX_MEM_MB}",
-        "OverrideCommands=true",
-        f'PreLaunchCommand="{exe}" --sync',
-        "",
-    ]
-    (inst / "instance.cfg").write_text("\n".join(instance_cfg), encoding="utf-8")
+    # QSettings écrit les guillemets sous la forme \" dans les fichiers INI.
+    prelaunch = f'\\"{exe}\\" --sync'
+    updates = {
+        "InstanceType": "OneSix",
+        "name": sources.INSTANCE_NAME,
+        "icon": "BeyondDepth",
+        "OverrideMemory": "true",
+        "MinMemAlloc": str(sources.MIN_MEM_MB),
+        "MaxMemAlloc": str(sources.MAX_MEM_MB),
+        "OverrideCommands": "true",
+        "PreLaunchCommand": prelaunch,
+    }
+    _upsert_ini(inst / "instance.cfg", updates)
 
     mmc = {
         "components": [
@@ -159,9 +246,9 @@ def create_shortcuts(install_dir: Path) -> list[Path]:
 
 
 def configure_all(install_dir: Path, username: str) -> dict:
-    """Écrit toute la configuration Freesm + raccourcis + config d'installation."""
+    """Configure Freesm sans réinstaller : fusionne les réglages et préserve les comptes."""
     write_freesm_config(install_dir)
-    write_accounts_json(install_dir, username)
+    accounts_changed = write_accounts_json(install_dir, username, preserve_existing=True)
     write_instance(install_dir)
     shortcuts = create_shortcuts(install_dir)
     cfg = paths.load_config(install_dir)
@@ -172,9 +259,10 @@ def configure_all(install_dir: Path, username: str) -> dict:
         "mc_version": sources.PACK_MC,
         "loader": f"forge-{sources.PACK_FORGE}",
         "launcher": f"Freesm {sources.FREESM_VERSION}",
+        "app_version": sources.APP_VERSION,
         "installed_at": cfg.get("installed_at") or paths.utc_now(),
         "updated_at": paths.utc_now(),
         "manifest_url": sources.MANIFEST_URL,
     })
     paths.save_config(install_dir, cfg)
-    return {"shortcuts": [str(s) for s in shortcuts], "config": cfg}
+    return {"shortcuts": [str(s) for s in shortcuts], "config": cfg, "accounts_changed": accounts_changed}

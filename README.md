@@ -10,9 +10,24 @@ Installateur Windows pour le modpack **Beyond Depth** (Minecraft 1.20.1 / Forge 
 3. Choisis ton pseudo en jeu, clique sur **Installer Beyond Depth**, puis attends.
 4. Clique sur **Lancer Beyond Depth** (ou utilise le raccourci **Beyond Depth** créé sur le Bureau).
 
-C'est tout. Ensuite, à chaque lancement, l'application :
+> 👑 Au lancement de l'installateur, un écran d'accueil proclame : **« Eladiouf est votre maître ! »**
+
+### Tu as déjà installé Beyond Depth ?
+
+**Ne réinstalle rien.** Relance simplement le raccourci **Beyond Depth** : la mise à jour des mods se fait automatiquement au lancement.
+
+Si tu rouvres `BeyondDepth-Setup.exe` sur un PC où Beyond Depth est déjà installé, il **détecte l'installation** et affiche :
+
+- **« Installation détectée »** et l'état **« Mise à jour disponible »** ou **« À jour »** ;
+- **« Appliquer la mise à jour et jouer »** : vérifie les mods, applique uniquement les différences, puis lance le jeu ;
+- **« Appliquer la mise à jour sans lancer le jeu »** / **« Réparer l'installation (sans réinstaller) »**.
+
+Dans tous les cas, **Java 17, Freesm Launcher, le compte (y compris un compte Ely.by ajouté ensuite), les réglages et les fichiers déjà valides sont conservés** : seuls les mods/fichiers manquants ou modifiés sont récupérés, et les mods retirés du pack sont nettoyés.
+
+Ensuite, à chaque lancement, l'application :
 
 - vérifie les 477 mods + resourcepacks + shaderpack par empreinte SHA-256 ;
+- affiche **« Tout est à jour »** ou **« Mise à jour appliquée »** (avec le nombre de fichiers récupérés) ;
 - télécharge uniquement les fichiers manquants ou modifiés ;
 - retire les anciens mods retirés du pack ;
 - met à jour les configurations si besoin ;

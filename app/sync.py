@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import concurrent.futures
+import hashlib
 import json
 import os
 import shutil
@@ -14,6 +15,53 @@ from typing import Callable
 from . import net, paths, sources
 
 ProgressCB = Callable[[float, str, str], None]
+
+
+def manifest_fingerprint(manifest: dict) -> str:
+    """Empreinte stable du contenu du pack (fichiers + bundle), pour détecter une mise à jour."""
+    files = manifest.get("files") or []
+    sig_files = sorted(
+        [[e.get("path"), e.get("size"), (e.get("sha256") or "").lower()] for e in files],
+        key=lambda x: x[0] or "",
+    )
+    bundle = manifest.get("bundle") or {}
+    sig = {"files": sig_files, "bundle": {"sha256": bundle.get("sha256"), "size": bundle.get("size")}}
+    raw = json.dumps(sig, separators=(",", ":"), sort_keys=True).encode("utf-8")
+    return hashlib.sha256(raw).hexdigest()
+
+
+def check_update_status(install_dir: Path, manifest_url: str | None = None) -> dict:
+    """Vérifie rapidement si le manifeste distant diffère de la dernière synchro locale.
+
+    Ne télécharge aucun fichier du pack et ne modifie pas le cache.
+    """
+    install_dir = Path(install_dir)
+    try:
+        manifest, offline = net.fetch_manifest(manifest_url or sources.MANIFEST_URL, None)
+    except Exception as e:  # noqa: BLE001
+        return {"available": None, "error": str(e)}
+    remote_fp = manifest_fingerprint(manifest)
+    state = load_state(install_dir)
+    local_fp = state.get("manifest_fingerprint")
+    if not local_fp:
+        cache = install_dir / "cache" / "manifest.json"
+        if cache.is_file():
+            try:
+                local_fp = manifest_fingerprint(json.loads(cache.read_text(encoding="utf-8")))
+            except Exception:  # noqa: BLE001
+                local_fp = None
+    remote_mods = {PurePosixPath(e["path"]).name for e in (manifest.get("files") or []) if str(e.get("path", "")).startswith("mods/")}
+    mods_dir = paths.game_dir(install_dir) / "mods"
+    local_mods = {p.name for p in mods_dir.iterdir() if p.is_file()} if mods_dir.is_dir() else set()
+    return {
+        "available": (local_fp != remote_fp),
+        "known": bool(local_fp),
+        "offline": offline,
+        "pack_version": manifest.get("pack_version", sources.PACK_VERSION),
+        "file_count": len(manifest.get("files") or []),
+        "new_mods": len(remote_mods - local_mods),
+        "removed_mods": len(local_mods - remote_mods),
+    }
 
 
 def _safe_rel(rel: str, allowed_top: tuple[str, ...]) -> PurePosixPath:
@@ -107,6 +155,7 @@ class PackUpdater:
         bundle = manifest.get("bundle")
         if not files:
             raise net.NetworkError("Le manifeste du pack est vide ou invalide.")
+        fingerprint = manifest_fingerprint(manifest)
         total_files = len(files)
         state = load_state(self.install_dir)
         bytes_downloaded = 0
@@ -266,6 +315,7 @@ class PackUpdater:
             "pack_version": manifest.get("pack_version", sources.PACK_VERSION),
             "release": manifest.get("release"),
             "file_count": total_files,
+            "manifest_fingerprint": fingerprint,
             "last_sync": paths.utc_now(),
             "last_offline": offline,
         })
@@ -287,6 +337,7 @@ class PackUpdater:
             "bundle_updated": bundle_updated,
             "bytes_downloaded": bytes_downloaded,
             "pack_version": manifest.get("pack_version", sources.PACK_VERSION),
+            "fingerprint": fingerprint,
             "manifest": manifest,
         }
 

@@ -93,8 +93,8 @@ def _install_java(install_dir: Path, emit: Emit, cancel: threading.Event) -> str
     java_dest = paths.java_dir(install_dir)
     javaw = java_dest / "bin" / "javaw.exe"
     if javaw.is_file():
-        emit(_progress(0, 1.0, "Java 17 déjà installé", "Java 17"))
-        return "Java 17 déjà installé"
+        emit(_progress(0, 1.0, "Java 17 déjà installé (conservé)", "Java 17"))
+        return "Java 17 déjà installé (conservé)"
     asset = _resolve_java_asset()
     dl_dir = install_dir / "cache" / "downloads"
     dl_dir.mkdir(parents=True, exist_ok=True)
@@ -145,6 +145,24 @@ def _install_java(install_dir: Path, emit: Emit, cancel: threading.Event) -> str
 
 def _install_freesm(install_dir: Path, emit: Emit, cancel: threading.Event) -> str:
     launcher = paths.launcher_dir(install_dir)
+    exe = paths.launcher_exe(install_dir)
+    marker = launcher / ".bd_launcher_version"
+    # Ne réinstalle pas Freesm s'il est déjà présent (même version ou version inconnue mais valide).
+    if exe.is_file() and exe.stat().st_size > 1_000_000:
+        try:
+            installed_ver = marker.read_text(encoding="utf-8").strip()
+        except OSError:
+            installed_ver = None
+        if installed_ver in (None, "", sources.FREESM_VERSION):
+            try:
+                if installed_ver != sources.FREESM_VERSION:
+                    marker.write_text(sources.FREESM_VERSION, encoding="utf-8")
+            except OSError:
+                pass
+            msg = "Freesm Launcher déjà installé (conservé)"
+            emit(_progress(1, 1.0, msg, "Freesm Launcher"))
+            return msg
+
     dl_dir = install_dir / "cache" / "downloads"
     dl_dir.mkdir(parents=True, exist_ok=True)
     archive = dl_dir / "FreesmLauncher-3.0.0-portable.zip"
@@ -162,8 +180,12 @@ def _install_freesm(install_dir: Path, emit: Emit, cancel: threading.Event) -> s
     emit(_progress(1, 0.85, "Installation de Freesm Launcher…", "Installation de Freesm Launcher"))
     launcher.mkdir(parents=True, exist_ok=True)
     _safe_extract_zip(archive, launcher, strip_first=False, cancel_event=cancel)
-    if not paths.launcher_exe(install_dir).is_file():
+    if not exe.is_file():
         raise RuntimeError("Freesm Launcher n'a pas pu être installé (freesmlauncher.exe introuvable).")
+    try:
+        marker.write_text(sources.FREESM_VERSION, encoding="utf-8")
+    except OSError:
+        pass
     try:
         archive.unlink(missing_ok=True)
     except OSError:
@@ -199,6 +221,7 @@ def run_install(install_dir: Path, username: str, emit: Emit, cancel: threading.
     """Exécute l'installation complète. Les événements sont envoyés via emit()."""
     cancel = cancel or threading.Event()
     install_dir = Path(install_dir)
+    was_installed = bool(paths.launcher_exe(install_dir).is_file() and paths.load_config(install_dir).get("username"))
     try:
         install_dir.mkdir(parents=True, exist_ok=True)
         (install_dir / "cache" / "downloads").mkdir(parents=True, exist_ok=True)
@@ -249,16 +272,19 @@ def run_install(install_dir: Path, username: str, emit: Emit, cancel: threading.
         if cancel.is_set():
             raise net.CancelledError()
 
-        # Étape 3 : Configuration
-        emit(_step_event(3, "running", "Configuration du launcher et du compte…"))
-        emit(_progress(3, 0.2, "Copie de l'application…", "Configuration"))
+        # Étape 3 : Configuration (fusion, sans écraser compte ni réglages existants)
+        emit(_step_event(3, "running", "Mise à jour de la configuration (sans réinstallation)…" if was_installed
+                         else "Configuration du launcher et du compte…"))
+        emit(_progress(3, 0.2, "Mise à jour de l'application…" if was_installed else "Copie de l'application…", "Configuration"))
         _copy_installed_exe(install_dir)
-        emit(_progress(3, 0.55, "Écriture des configurations Freesm…", "Configuration"))
+        emit(_progress(3, 0.55, "Fusion des réglages Freesm (compte et options conservés)…" if was_installed
+                       else "Écriture des configurations Freesm…", "Configuration"))
         cfg = freesm_setup.configure_all(install_dir, username)
         if cancel.is_set():
             raise net.CancelledError()
-        emit(_step_event(3, "done", "Compte hors-ligne, instance et raccourcis prêts"))
-        emit(_progress(3, 1.0, "Installation terminée", "Configuration"))
+        detail_done = "Compte et réglages conservés — aucune réinstallation" if was_installed else "Compte hors-ligne, instance et raccourcis prêts"
+        emit(_step_event(3, "done", detail_done))
+        emit(_progress(3, 1.0, "Mise à jour terminée (sans réinstallation)" if was_installed else "Installation terminée", "Configuration"))
         result = {
             "username": username,
             "install_dir": str(install_dir),
@@ -266,7 +292,10 @@ def run_install(install_dir: Path, username: str, emit: Emit, cancel: threading.
             "pack_version": summary["pack_version"],
             "offline": summary["offline"],
             "downloaded": summary["downloaded"],
+            "removed": summary["removed"],
+            "bundle_updated": summary["bundle_updated"],
             "total_files": summary["total_files"],
+            "updated": was_installed,
         }
         emit({"type": "done", "summary": result})
         return result
