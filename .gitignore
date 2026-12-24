@@ -1,0 +1,12 @@
+# Build outputs
+build/
+dist/
+*.spec
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Local secrets / caches
+.env
+*.token
+tools/.publish_state.json
