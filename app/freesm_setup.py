@@ -8,11 +8,45 @@ import os
 import re
 import shutil
 import subprocess
+import sys
 import time
 import uuid
 from pathlib import Path
 
 from . import paths, sources
+
+
+def ensure_launcher_runtime(launcher: Path) -> None:
+    """Copie VCRUNTIME140*.dll à côté de freesmlauncher.exe.
+
+    Évite que Freesm (lancé par BeyondDepth.exe, un exe PyInstaller onefile) ne charge ces
+    DLL depuis le dossier temporaire _MEI du parent, ce qui empêche sa suppression à la
+    sortie (« Failed to remove temporary directory »).
+    """
+    launcher = Path(launcher)
+    if not launcher.is_dir():
+        return
+    candidates: list[Path] = []
+    mei = getattr(sys, "_MEIPASS", None)
+    if mei:
+        candidates.append(Path(mei))
+    sysroot = os.environ.get("SystemRoot", r"C:\Windows")
+    candidates.append(Path(sysroot) / "System32")
+    for name in ("vcruntime140.dll", "vcruntime140_1.dll"):
+        dest = launcher / name
+        try:
+            if dest.is_file() and dest.stat().st_size > 50000:
+                continue
+        except OSError:
+            pass
+        for src_dir in candidates:
+            src = src_dir / name
+            try:
+                if src.is_file() and src.resolve() != dest.resolve():
+                    shutil.copy2(src, dest)
+                    break
+            except OSError:
+                continue
 
 
 def offline_uuid(username: str) -> str:
@@ -254,6 +288,7 @@ def configure_all(install_dir: Path, username: str) -> dict:
     write_freesm_config(install_dir)
     accounts_changed = write_accounts_json(install_dir, username, preserve_existing=True)
     write_instance(install_dir)
+    ensure_launcher_runtime(paths.launcher_dir(install_dir))
     shortcuts = create_shortcuts(install_dir)
     cfg = paths.load_config(install_dir)
     java_sel = paths.load_java_selection(install_dir)

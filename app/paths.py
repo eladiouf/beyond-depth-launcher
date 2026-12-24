@@ -159,3 +159,27 @@ def default_username() -> str:
 
 def utc_now() -> str:
     return datetime.now(timezone.utc).isoformat(timespec="seconds")
+
+
+def child_env() -> dict:
+    """Environnement pour lancer un processus enfant (Freesm, autre BeyondDepth.exe).
+
+    Supprime les variables internes de PyInstaller onefile (_PYI_*, _MEIPASS*) : sinon un
+    processus BeyondDepth.exe lancé depuis un autre (ex. pré-lancement Freesm) réutilise
+    le dossier _MEI du parent, que le parent supprime en sortant -> « Failed to load Python DLL ».
+    """
+    env = os.environ.copy()
+    for k in list(env.keys()):
+        ku = k.upper()
+        if ku.startswith("_PYI") or ku.startswith("_MEIPASS"):
+            env.pop(k, None)
+        elif ku in ("TCL_LIBRARY", "TK_LIBRARY", "SSL_CERT_FILE", "SSL_CERT_DIR") and "_MEI" in str(env.get(k, "")).upper():
+            env.pop(k, None)
+    # PyInstaller onefile ajoute son dossier temporaire _MEI au PATH : un enfant (Freesm,
+    # autre BeyondDepth.exe) y chargerait VCRUNTIME140.dll et empêcherait la suppression du
+    # dossier _MEI à la sortie du parent (« Failed to remove temporary directory »).
+    for path_key in ("PATH", "Path", "LD_LIBRARY_PATH"):
+        if path_key in env and isinstance(env[path_key], str):
+            parts = env[path_key].split(os.pathsep)
+            env[path_key] = os.pathsep.join(p for p in parts if "_MEI" not in p.upper())
+    return env

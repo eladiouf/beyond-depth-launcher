@@ -456,7 +456,7 @@ class MainWindow:
         flags = 0
         if os.name == "nt":
             flags = getattr(subprocess, "CREATE_NEW_PROCESS_GROUP", 0) | getattr(subprocess, "DETACHED_PROCESS", 0)
-        env = os.environ.copy()
+        env = paths.child_env()
         env.pop("BEYOND_DEPTH_SKIP_SYNC", None)
         subprocess.Popen(args, cwd=str(cwd), env=env, close_fds=True, creationflags=flags)
 

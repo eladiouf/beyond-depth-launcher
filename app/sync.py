@@ -12,7 +12,7 @@ import zipfile
 from pathlib import Path, PurePosixPath
 from typing import Callable
 
-from . import net, paths, sources
+from . import freesm_setup, net, paths, sources
 
 ProgressCB = Callable[[float, str, str], None]
 
@@ -347,7 +347,10 @@ def launch_game(install_dir: Path) -> subprocess.Popen:
     exe = paths.launcher_exe(install_dir)
     if not exe.is_file():
         raise FileNotFoundError("Freesm Launcher est introuvable. Relance l'installateur pour réparer.")
-    env = os.environ.copy()
+    # Copie les DLL VCRUNTIME à côté de Freesm : sinon Freesm les charge depuis le dossier
+    # temporaire _MEI de BeyondDepth.exe (PyInstaller onefile), qui ne peut alors plus être supprimé.
+    freesm_setup.ensure_launcher_runtime(exe.parent)
+    env = paths.child_env()
     env["BEYOND_DEPTH_SKIP_SYNC"] = "1"
     flags = 0
     if os.name == "nt":
