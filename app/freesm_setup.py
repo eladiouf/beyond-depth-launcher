@@ -38,6 +38,7 @@ def write_freesm_config(install_dir: Path) -> None:
         "IgnoreJavaWizard=true",
         "AutomaticJavaDownload=false",
         "AutomaticJavaSwitch=false",
+        "UserAskedAboutAutomaticJavaDownload=true",
         f"JavaPath={_ini_escape(javaw)}",
         f"MinMemAlloc={sources.MIN_MEM_MB}",
         f"MaxMemAlloc={sources.MAX_MEM_MB}",
