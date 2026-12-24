@@ -1,7 +1,7 @@
 """Constantes de distribution (dépôt GitHub, Java, Freesm)."""
 
 APP_NAME = "Beyond Depth"
-APP_VERSION = "1.2.1"
+APP_VERSION = "1.3.0"
 PACK_VERSION = "13.0.9"
 PACK_MC = "1.20.1"
 PACK_FORGE = "47.4.29"
@@ -46,3 +46,8 @@ INSTANCE_NAME = "Beyond Depth"
 MIN_MEM_MB = 1024
 MAX_MEM_MB = 8192
 TARGET_MOD_COUNT = 478
+
+# Serveurs préchargés dans servers.dat (visibles directement dans Multiplayer)
+DEFAULT_SERVERS = [
+    {"ip": "game.verycloud.fr:25577", "name": "Beyond Depth — VeryCloud"},
+]

@@ -24,6 +24,8 @@ Si tu rouvres `BeyondDepth-Setup.exe` sur un PC où Beyond Depth est déjà inst
 
 Dans tous les cas, **Java 17 (déjà installé sur le PC ou portable), Freesm Launcher, le compte (y compris un compte Ely.by ajouté ensuite), les réglages et les fichiers déjà valides sont conservés** : seuls les mods/fichiers manquants ou modifiés sont récupérés, et les mods retirés du pack sont nettoyés. Le chemin de Java choisi est mémorisé dans `cache/java.json` et utilisé par Freesm (`JavaPath`).
 
+> 🎮 **Serveur préchargé :** depuis la v1.3.0, le serveur **VeryCloud — Beyond Depth** (`game.verycloud.fr:25577`) est ajouté automatiquement dans la liste **Multiplayer** (`servers.dat`) dès l'installation. Les autres serveurs déjà présents sont conservés. Si tu avais déjà Beyond Depth avant la v1.3.0, relance `BeyondDepth-Setup.exe` (mise à jour sans réinstallation du pack) ou ajoute simplement `game.verycloud.fr:25577` dans Multiplayer.
+
 Ensuite, à chaque lancement, l'application :
 
 - vérifie les 478 mods + resourcepacks + shaderpack par empreinte SHA-256 ;
@@ -44,7 +46,7 @@ Ensuite, à chaque lancement, l'application :
 | Java 17 | **Vérifie d'abord si Java 17 (64 bits) est déjà installé sur le PC** (`JAVA_HOME`, `PATH`, dossiers Oracle / Adoptium / Microsoft / Zulu / Corretto / BellSoft / Semeru / `.jdks`, etc.). S'il est trouvé et compatible, il est **réutilisé sans rien télécharger**. Sinon, télécharge Eclipse Temurin JRE 17 (Windows x64) et l'extrait dans `%LOCALAPPDATA%\BeyondDepth\Java` — aucun droit administrateur. |
 | Freesm Launcher | Télécharge Freesm Launcher 3.0.0 portable (SHA-256 vérifié) dans `%LOCALAPPDATA%\BeyondDepth\Launcher`. |
 | Pack Beyond Depth | Lit `pack/manifest.json` et télécharge les 529 fichiers (478 mods, 50 resourcepacks, 1 shaderpack) + l'archive des configurations (KubeJS, configs, etc.). |
-| Configuration | Crée le compte hors-ligne, l'instance Forge 47.4.29, les raccourcis Bureau/Menu Démarrer et installe l'application `BeyondDepth.exe`. |
+| Configuration | Crée le compte hors-ligne, l'instance Forge 47.4.29, ajoute le serveur `game.verycloud.fr:25577` dans `servers.dat` (fusion sans écraser les serveurs existants), crée les raccourcis Bureau/Menu Démarrer et installe l'application `BeyondDepth.exe`. |
 
 L'application `BeyondDepth.exe` sert à la fois d'installateur, de hub, de vérificateur de mods (`--sync`) et de lanceur (`--play`).
 
@@ -92,6 +94,7 @@ app/
   net.py             # HTTP, manifeste, téléchargements vérifiés SHA-256
   sync.py            # vérification / mise à jour / nettoyage du pack
   java_detect.py     # détection d'un Java 17 64 bits déjà installé sur le PC (JAVA_HOME, PATH, dossiers)
+  servers.py         # préchargement du serveur VeryCloud dans servers.dat (NBT, sans écraser l'existant)
   installer.py       # étapes : Java 17 (réutilisé ou installé), Freesm, pack, configuration
   freesm_setup.py    # freesmlauncher.cfg, accounts.json hors-ligne, instance, raccourcis
   ui_common.py       # thème (nuit / or / turquoise)

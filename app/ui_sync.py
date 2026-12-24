@@ -169,7 +169,7 @@ class SyncWindow:
         self.finished = True
         self.bar.set(1.0)
         self.pct_lbl.configure(text="100 %")
-        updated = bool(summary.get("downloaded") or summary.get("removed") or summary.get("bundle_updated"))
+        updated = bool(summary.get("downloaded") or summary.get("removed") or summary.get("bundle_updated") or summary.get("servers_added"))
         if updated:
             self.title_lbl.configure(text="Mise à jour appliquée", text_color=ui.GOLD if summary.get("offline") else ui.GREEN)
         else:
@@ -179,6 +179,8 @@ class SyncWindow:
             detail += f" • {summary['downloaded']} téléchargé(s)"
         if summary.get("removed"):
             detail += f" • {summary['removed']} ancien(s) retiré(s)"
+        if summary.get("servers_added"):
+            detail += " • serveur VeryCloud préchargé"
         if summary.get("offline"):
             detail += " • hors-ligne"
         self.detail_lbl.configure(text=detail)

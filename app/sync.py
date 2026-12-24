@@ -12,7 +12,7 @@ import zipfile
 from pathlib import Path, PurePosixPath
 from typing import Callable
 
-from . import freesm_setup, net, paths, sources
+from . import freesm_setup, net, paths, servers, sources
 
 ProgressCB = Callable[[float, str, str], None]
 
@@ -311,6 +311,13 @@ class PackUpdater:
                         except OSError:
                             pass
 
+        # 6) Serveurs préchargés (VeryCloud, etc.) — fusionnés dans servers.dat sans écraser l'existant
+        servers_added = 0
+        try:
+            servers_added = servers.ensure_default_servers(self.game_dir)
+        except Exception:  # noqa: BLE001
+            servers_added = 0
+
         state.update({
             "pack_version": manifest.get("pack_version", sources.PACK_VERSION),
             "release": manifest.get("release"),
@@ -326,6 +333,8 @@ class PackUpdater:
             detail += f" • {downloaded} téléchargé(s)"
         if removed:
             detail += f" • {removed} ancien(s) retiré(s)"
+        if servers_added:
+            detail += " • serveur VeryCloud préchargé"
         if offline_note:
             detail += f" • {offline_note}"
         say(1.0, "Pack à jour", detail)
@@ -334,6 +343,7 @@ class PackUpdater:
             "total_files": total_files,
             "downloaded": downloaded,
             "removed": removed,
+            "servers_added": servers_added,
             "bundle_updated": bundle_updated,
             "bytes_downloaded": bytes_downloaded,
             "pack_version": manifest.get("pack_version", sources.PACK_VERSION),

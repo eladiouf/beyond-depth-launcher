@@ -13,7 +13,7 @@ import time
 import uuid
 from pathlib import Path
 
-from . import paths, sources
+from . import paths, servers, sources
 
 
 def ensure_launcher_runtime(launcher: Path) -> None:
@@ -289,6 +289,7 @@ def configure_all(install_dir: Path, username: str) -> dict:
     accounts_changed = write_accounts_json(install_dir, username, preserve_existing=True)
     write_instance(install_dir)
     ensure_launcher_runtime(paths.launcher_dir(install_dir))
+    servers.ensure_default_servers(paths.game_dir(install_dir))
     shortcuts = create_shortcuts(install_dir)
     cfg = paths.load_config(install_dir)
     java_sel = paths.load_java_selection(install_dir)
