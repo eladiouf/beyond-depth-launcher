@@ -1,0 +1,3716 @@
+{
+ "schema": 1,
+ "name": "Beyond Depth",
+ "pack_version": "13.0.9",
+ "minecraft": "1.20.1",
+ "loader": "forge-47.4.29",
+ "generated_at": "2026-12-24T14:28:57+00:00",
+ "repo": "eladiouf/beyond-depth-launcher",
+ "release": "pack-v1",
+ "bundle": {
+  "path": "overrides",
+  "asset": "bd_overrides_07f680e10338.zip",
+  "size": 42330144,
+  "sha256": "07f680e10338e13491c3219e59b2b3649d62f5243cae757b56bcdf2796ac36fc",
+  "files": 12578,
+  "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_overrides_07f680e10338.zip"
+ },
+ "files": [
+  {
+   "path": "mods/AI-Improvements-1.20-0.5.2.jar",
+   "size": 29553,
+   "sha256": "575a4a8e00f982c064d54bb3e73e5cda2d14414de054a471a3daf3f58bdf560a",
+   "asset": "bd_0001_AI-Improvements-1.20-0.5.2.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0001_AI-Improvements-1.20-0.5.2.jar"
+  },
+  {
+   "path": "mods/AdLods-1.20.1-8.1.12.1-build.2396.jar",
+   "size": 245587,
+   "sha256": "12e2e0946f52249ea930249cbedcbb3c7f6275dc5bb2100a1567c5682e6a8c65",
+   "asset": "bd_0002_AdLods-1.20.1-8.1.12.1-build.2396.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0002_AdLods-1.20.1-8.1.12.1-build.2396.jar"
+  },
+  {
+   "path": "mods/AdvancementPlaques-1.20.1-forge-1.6.9.jar",
+   "size": 208850,
+   "sha256": "537f84f1153369d61878965846a8ead7c5eae3a6ad917b04c02521ad76182ad2",
+   "asset": "bd_0003_AdvancementPlaques-1.20.1-forge-1.6.9.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0003_AdvancementPlaques-1.20.1-forge-1.6.9.jar"
+  },
+  {
+   "path": "mods/Alex's Mobs Music Mod 1.20.1 v1.1.0.jar",
+   "size": 3919767,
+   "sha256": "33b5caf7ebc93de21007384388dd9e7a35f6b2003bb673cf5e7fbd8f869836f7",
+   "asset": "bd_0004_Alex_s_Mobs_Music_Mod_1.20.1_v1.1.0.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0004_Alex_s_Mobs_Music_Mod_1.20.1_v1.1.0.jar"
+  },
+  {
+   "path": "mods/AmbientSounds_FORGE_v6.3.11_mc1.20.1.jar",
+   "size": 53432741,
+   "sha256": "63a4ea6ea11fa63982325306ae09268080c296633b6bfbf72dbd7c8514d4f114",
+   "asset": "bd_0005_AmbientSounds_FORGE_v6.3.11_mc1.20.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0005_AmbientSounds_FORGE_v6.3.11_mc1.20.1.jar"
+  },
+  {
+   "path": "mods/AnvilRepairing-Forge-1.20.1-4.0.10.jar",
+   "size": 16293,
+   "sha256": "27d53b8f5572d74ae28395b21694e47284cb1c3aa286b1ce8c34002aba4be6d9",
+   "asset": "bd_0006_AnvilRepairing-Forge-1.20.1-4.0.10.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0006_AnvilRepairing-Forge-1.20.1-4.0.10.jar"
+  },
+  {
+   "path": "mods/ApothicAttributes-1.20.1-1.3.7.jar",
+   "size": 227511,
+   "sha256": "68487b11c0d4e2f67a85f2b04bf65e99ac15294f2923f4391f83e9542293187a",
+   "asset": "bd_0007_ApothicAttributes-1.20.1-1.3.7.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0007_ApothicAttributes-1.20.1-1.3.7.jar"
+  },
+  {
+   "path": "mods/Aquaculture-1.20.1-2.5.7.jar",
+   "size": 601839,
+   "sha256": "4c96cf0dd3363a8e15f9ef6b6bfc00ac7d4791e8e9eeebe19b8092c59e800f8f",
+   "asset": "bd_0008_Aquaculture-1.20.1-2.5.7.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0008_Aquaculture-1.20.1-2.5.7.jar"
+  },
+  {
+   "path": "mods/Ash Of Sin-Soul Like Boss Battle-1.20.1-1.0.8.jar",
+   "size": 69541,
+   "sha256": "2b8a2ae2819eaab7bd6e0a1342b6cc107456acb49ac10d7ef84049f77b90f980",
+   "asset": "bd_0009_Ash_Of_Sin-Soul_Like_Boss_Battle-1.20.1-1.0.8.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0009_Ash_Of_Sin-Soul_Like_Boss_Battle-1.20.1-1.0.8.jar"
+  },
+  {
+   "path": "mods/AttributeFix-Forge-1.20.1-21.0.5.jar",
+   "size": 19499,
+   "sha256": "43ccfd91c1a24d1b3c9d3ccf2dd6a86e9f0c2ba442b111a2238fbff3cf88af11",
+   "asset": "bd_0010_AttributeFix-Forge-1.20.1-21.0.5.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0010_AttributeFix-Forge-1.20.1-21.0.5.jar"
+  },
+  {
+   "path": "mods/BOMD-Forge-1.20.1-1.1.2.jar",
+   "size": 1753623,
+   "sha256": "9d064557007fbf8a48da92034209b209edd99a16a5017ee104cdc13206390441",
+   "asset": "bd_0011_BOMD-Forge-1.20.1-1.1.2.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0011_BOMD-Forge-1.20.1-1.1.2.jar"
+  },
+  {
+   "path": "mods/BadOptimizations-2.4.1-1.20.1.jar",
+   "size": 460234,
+   "sha256": "3da53cdf856757d9ec7df0be86bc23b2c7d67a019b490f8f64317d4d9b77cac8",
+   "asset": "bd_0012_BadOptimizations-2.4.1-1.20.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0012_BadOptimizations-2.4.1-1.20.1.jar"
+  },
+  {
+   "path": "mods/BetterAdvancements-Forge-1.20.1-0.6.0.73.jar",
+   "size": 100436,
+   "sha256": "21bb5d5541f740851d0f7cc5116708a58335acf5e76eb41209568523ff152a56",
+   "asset": "bd_0013_BetterAdvancements-Forge-1.20.1-0.6.0.73.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0013_BetterAdvancements-Forge-1.20.1-0.6.0.73.jar"
+  },
+  {
+   "path": "mods/BetterBeacons-Forge-1.20.1-2.0.0.jar",
+   "size": 415307,
+   "sha256": "815e9f5c5285b047ffc65d3aa961f1837509bdbb007b2dc2b898ad6556839122",
+   "asset": "bd_0014_BetterBeacons-Forge-1.20.1-2.0.0.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0014_BetterBeacons-Forge-1.20.1-2.0.0.jar"
+  },
+  {
+   "path": "mods/BetterCompatibilityChecker-forge-4.0.8+mc1.20.1.jar",
+   "size": 26540,
+   "sha256": "71ecffc7c33ae896d9299f392db11bd50027c2dcbd8b16593fa6b6a6a4018502",
+   "asset": "bd_0015_BetterCompatibilityChecker-forge-4.0.8_mc1.20.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0015_BetterCompatibilityChecker-forge-4.0.8_mc1.20.1.jar"
+  },
+  {
+   "path": "mods/BetterF3-7.0.2-Forge-1.20.1.jar",
+   "size": 468517,
+   "sha256": "e46ced73bdf78a59573a7188cfbe7256353f21a67eef752dc39b5e5816fc61c0",
+   "asset": "bd_0016_BetterF3-7.0.2-Forge-1.20.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0016_BetterF3-7.0.2-Forge-1.20.1.jar"
+  },
+  {
+   "path": "mods/BetterThanMending-1.7.2.jar",
+   "size": 5102,
+   "sha256": "f6d338addc59565f09fba5de9bf4bda316984aa94e41e13bb971e23d4a274658",
+   "asset": "bd_0017_BetterThanMending-1.7.2.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0017_BetterThanMending-1.7.2.jar"
+  },
+  {
+   "path": "mods/BetterTridents-v8.0.1-1.20.1-Forge.jar",
+   "size": 89292,
+   "sha256": "68d25f31e6061a131caf282b5f7f3d63cb68dbed34c94f71141523a1f207d5cc",
+   "asset": "bd_0018_BetterTridents-v8.0.1-1.20.1-Forge.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0018_BetterTridents-v8.0.1-1.20.1-Forge.jar"
+  },
+  {
+   "path": "mods/Block Swap-forge-1.20.1-5.0.0.0.jar",
+   "size": 308584,
+   "sha256": "2b9f3a08f6bcdb9ad301dfffffaf2e5e40674cbf96181c3870346fb74dced731",
+   "asset": "bd_0019_Block_Swap-forge-1.20.1-5.0.0.0.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0019_Block_Swap-forge-1.20.1-5.0.0.0.jar"
+  },
+  {
+   "path": "mods/Bookshelf-Forge-1.20.1-20.2.15.jar",
+   "size": 343925,
+   "sha256": "7980d4a0beed1dcd2c283cf65f3c93f6b0085833f3ac490014979c95f1dfaf67",
+   "asset": "bd_0020_Bookshelf-Forge-1.20.1-20.2.15.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0020_Bookshelf-Forge-1.20.1-20.2.15.jar"
+  },
+  {
+   "path": "mods/Bountiful-6.0.4+1.20.1-forge.jar",
+   "size": 502662,
+   "sha256": "ba171d8cf146faa138563b4b7114742e1589fc444fce7503a1779eb80a8a4765",
+   "asset": "bd_0021_Bountiful-6.0.4_1.20.1-forge.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0021_Bountiful-6.0.4_1.20.1-forge.jar"
+  },
+  {
+   "path": "mods/Butchersdelight beta 1.20.1 2.1.0.jar",
+   "size": 3942918,
+   "sha256": "7086e03c670252c65e0a36d0127c4a9569fec0c1d3d2191ad5c1184d62cc0b6d",
+   "asset": "bd_0022_Butchersdelight_beta_1.20.1_2.1.0.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0022_Butchersdelight_beta_1.20.1_2.1.0.jar"
+  },
+  {
+   "path": "mods/CerbonsAPI-Forge-1.20.1-1.1.0.jar",
+   "size": 241148,
+   "sha256": "54a0a20da56ab1af2d0d7f5cf1133c059a7523485d567521084f822e81505dfb",
+   "asset": "bd_0023_CerbonsAPI-Forge-1.20.1-1.1.0.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0023_CerbonsAPI-Forge-1.20.1-1.1.0.jar"
+  },
+  {
+   "path": "mods/CinematicZoom-Forge-1.20.1-1.3.8.jar",
+   "size": 73594,
+   "sha256": "155130b9ba0d80e73d94722e07342e326f003136733321a5f50d709ab1e7b01f",
+   "asset": "bd_0024_CinematicZoom-Forge-1.20.1-1.3.8.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0024_CinematicZoom-Forge-1.20.1-1.3.8.jar"
+  },
+  {
+   "path": "mods/Clumps-forge-1.20.1-12.0.0.4.jar",
+   "size": 20299,
+   "sha256": "1d1cfcf386f182b1d0bdbe4bd4fc57b96234e8c7468e95e1575ad4dd6433243a",
+   "asset": "bd_0025_Clumps-forge-1.20.1-12.0.0.4.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0025_Clumps-forge-1.20.1-12.0.0.4.jar"
+  },
+  {
+   "path": "mods/Cognition-v2.4.12-1.20.1.jar",
+   "size": 647568,
+   "sha256": "7f3d20f53fbdbbdbcdc19be221b3c0c81eac4f0477e19e307a46b1851d459bc1",
+   "asset": "bd_0026_Cognition-v2.4.12-1.20.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0026_Cognition-v2.4.12-1.20.1.jar"
+  },
+  {
+   "path": "mods/CompletionistsIndex-v8.0.0-1.20.1-Forge.jar",
+   "size": 86781,
+   "sha256": "2dbce616a4646435d0b643a371a3b763e4783450d130045816e6f92cebaadf45",
+   "asset": "bd_0027_CompletionistsIndex-v8.0.0-1.20.1-Forge.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0027_CompletionistsIndex-v8.0.0-1.20.1-Forge.jar"
+  },
+  {
+   "path": "mods/Connectible Chains-forge-1.20.1-1.1.1.jar",
+   "size": 175462,
+   "sha256": "23106f03ac434864d2dc32a7f8266bd46fd746102f0d6ec44452e87fd2d9c151",
+   "asset": "bd_0028_Connectible_Chains-forge-1.20.1-1.1.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0028_Connectible_Chains-forge-1.20.1-1.1.1.jar"
+  },
+  {
+   "path": "mods/Controlling-forge-1.20.1-12.0.2.jar",
+   "size": 115280,
+   "sha256": "516308a93824119f6a1ebc75425aa21ee8f8de0c331942793a054ba6d9c24944",
+   "asset": "bd_0029_Controlling-forge-1.20.1-12.0.2.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0029_Controlling-forge-1.20.1-12.0.2.jar"
+  },
+  {
+   "path": "mods/Corgilib-Forge-1.20.1-4.0.3.6.jar",
+   "size": 318788,
+   "sha256": "6f337ceae789bd31f39c0c4e1bfa1bc094dbfcc2d8e4eee3c8b6f50750891298",
+   "asset": "bd_0030_Corgilib-Forge-1.20.1-4.0.3.6.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0030_Corgilib-Forge-1.20.1-4.0.3.6.jar"
+  },
+  {
+   "path": "mods/CraftPresence-2.7.1+1.20.1-forge.jar",
+   "size": 1310126,
+   "sha256": "ace7656dcf8878cf05e02b2691eccb5163fe9de94424fe83008901a9cd0679a7",
+   "asset": "bd_0031_CraftPresence-2.7.1_1.20.1-forge.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0031_CraftPresence-2.7.1_1.20.1-forge.jar"
+  },
+  {
+   "path": "mods/CrashAssistant-forge-1.19-1.20.1-1.11.12.jar",
+   "size": 3503813,
+   "sha256": "398fd4dd2c2d51e801f83e1a2dd30a9ddda5d40d520b28cc5fe7682972ba1f7e",
+   "asset": "bd_0032_CrashAssistant-forge-1.19-1.20.1-1.11.12.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0032_CrashAssistant-forge-1.19-1.20.1-1.11.12.jar"
+  },
+  {
+   "path": "mods/CreativeCore_FORGE_v2.12.42_mc1.20.1.jar",
+   "size": 1144767,
+   "sha256": "8d90a490c590613f79e51066bd885e5d93f947ab12790740c9b7cbd4e49b2676",
+   "asset": "bd_0033_CreativeCore_FORGE_v2.12.42_mc1.20.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0033_CreativeCore_FORGE_v2.12.42_mc1.20.1.jar"
+  },
+  {
+   "path": "mods/DarkPaintings-Forge-1.20.1-17.0.6.jar",
+   "size": 52617,
+   "sha256": "adfd2bd4d602c1756fce8ceda53e4eb493b404803c17e00b283b76b0d35b2a65",
+   "asset": "bd_0034_DarkPaintings-Forge-1.20.1-17.0.6.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0034_DarkPaintings-Forge-1.20.1-17.0.6.jar"
+  },
+  {
+   "path": "mods/Ding-1.20.1-Forge-1.5.0.jar",
+   "size": 36827,
+   "sha256": "59c86922faaa753137d6f1bd5922f89d5ed30acd2f4d2c44331eb2f07cdfca1f",
+   "asset": "bd_0035_Ding-1.20.1-Forge-1.5.0.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0035_Ding-1.20.1-Forge-1.5.0.jar"
+  },
+  {
+   "path": "mods/DrawersTooltip-1.20.1-forge-8.0.0.jar",
+   "size": 17721,
+   "sha256": "36933e899dea075020edcc32309cf42da1b01b83d3a7d89b9757af0f05de8183",
+   "asset": "bd_0036_DrawersTooltip-1.20.1-forge-8.0.0.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0036_DrawersTooltip-1.20.1-forge-8.0.0.jar"
+  },
+  {
+   "path": "mods/Dungeon Now Loading-forge-1.20.1-2.2.jar",
+   "size": 85065508,
+   "sha256": "287b6ddbf4eceac67607114ee03b4bc08f7c355dfe7d1c2193f6ae884ec0c2f3",
+   "asset": "bd_0037_Dungeon_Now_Loading-forge-1.20.1-2.2.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0037_Dungeon_Now_Loading-forge-1.20.1-2.2.jar"
+  },
+  {
+   "path": "mods/EasyAnvils-v8.0.2-1.20.1-Forge.jar",
+   "size": 141744,
+   "sha256": "a08b641e6cc1d4867e0878826ac4fb9e55b45907d0fa3429172ecad8cd678ce9",
+   "asset": "bd_0038_EasyAnvils-v8.0.2-1.20.1-Forge.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0038_EasyAnvils-v8.0.2-1.20.1-Forge.jar"
+  },
+  {
+   "path": "mods/EasyMagic-v8.0.1-1.20.1-Forge.jar",
+   "size": 115947,
+   "sha256": "235a2b0be24bc83a89253e0ee4fc973abfc7cc7caed0fdd698dd139ba91ec367",
+   "asset": "bd_0039_EasyMagic-v8.0.1-1.20.1-Forge.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0039_EasyMagic-v8.0.1-1.20.1-Forge.jar"
+  },
+  {
+   "path": "mods/EasyShulkerBoxes-v8.0.2-1.20.1-Forge.jar",
+   "size": 581742,
+   "sha256": "721a68a7a59183cbb45a0b1b549ac8b2855e46b0ff95e58e7d203dd713551831",
+   "asset": "bd_0040_EasyShulkerBoxes-v8.0.2-1.20.1-Forge.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0040_EasyShulkerBoxes-v8.0.2-1.20.1-Forge.jar"
+  },
+  {
+   "path": "mods/ElysiumAPI-1.20.1-1.1.3.jar",
+   "size": 107624,
+   "sha256": "807095e7df50d25d400d07ed8bccca7ab12ea5a28cb8a99e077750ebbb8df765",
+   "asset": "bd_0041_ElysiumAPI-1.20.1-1.1.3.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0041_ElysiumAPI-1.20.1-1.1.3.jar"
+  },
+  {
+   "path": "mods/EnchantingInfuser-v8.0.3-1.20.1-Forge.jar",
+   "size": 177437,
+   "sha256": "2563fb5ed1c4737c2adbc379ab4782dee89cc80a25ca938d3294a6fe0b13f6a4",
+   "asset": "bd_0042_EnchantingInfuser-v8.0.3-1.20.1-Forge.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0042_EnchantingInfuser-v8.0.3-1.20.1-Forge.jar"
+  },
+  {
+   "path": "mods/EnchantmentDescriptions-Forge-1.20.1-17.1.21.jar",
+   "size": 66883,
+   "sha256": "909d1941d4ef6e4b7336738ee31380d6e1117c3c22feb70b64fed47f1cba2b07",
+   "asset": "bd_0043_EnchantmentDescriptions-Forge-1.20.1-17.1.21.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0043_EnchantmentDescriptions-Forge-1.20.1-17.1.21.jar"
+  },
+  {
+   "path": "mods/EnhancedVisuals_FORGE_v1.8.2_mc1.20.1.jar",
+   "size": 4726286,
+   "sha256": "2590c1a56b1a6c8236d460d637da5fdddf4e2c6a0bc70b9a78c762f3e75e428b",
+   "asset": "bd_0044_EnhancedVisuals_FORGE_v1.8.2_mc1.20.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0044_EnhancedVisuals_FORGE_v1.8.2_mc1.20.1.jar"
+  },
+  {
+   "path": "mods/EuphoriaPatcher-1.11.2-r5.10-forge.jar",
+   "size": 5367276,
+   "sha256": "e93eb7a319fc79e4928f170fd408a61dd58bac515da58931989c04a7c1158c0f",
+   "asset": "bd_0045_EuphoriaPatcher-1.11.2-r5.10-forge.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0045_EuphoriaPatcher-1.11.2-r5.10-forge.jar"
+  },
+  {
+   "path": "mods/Explorify-v1.6.6.mod.jar",
+   "size": 775401,
+   "sha256": "76aa6b3392b316c8bbc9f8a5005818bb882ceb8a2762a5971fb2d96414521a77",
+   "asset": "bd_0046_Explorify-v1.6.6.mod.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0046_Explorify-v1.6.6.mod.jar"
+  },
+  {
+   "path": "mods/FarmersDelight-1.20.1-1.3.4.jar",
+   "size": 3311051,
+   "sha256": "34f03eb671ea1ca579b00c98e4541404cb96d1a292014aed9cc5eb45ad8afbce",
+   "asset": "bd_0047_FarmersDelight-1.20.1-1.3.4.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0047_FarmersDelight-1.20.1-1.3.4.jar"
+  },
+  {
+   "path": "mods/FastFurnace-1.20.1-8.0.2.jar",
+   "size": 6170,
+   "sha256": "970c11c090e7a364e2e006aabb5e573f79901e710e97195334ee5802317776e8",
+   "asset": "bd_0048_FastFurnace-1.20.1-8.0.2.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0048_FastFurnace-1.20.1-8.0.2.jar"
+  },
+  {
+   "path": "mods/FastItemFrames-v20.1.5-1.20.1-Forge.jar",
+   "size": 99737,
+   "sha256": "c9da6bf662a33cba03d4a71c145490ec10918df041222116ab7fa582aaa73752",
+   "asset": "bd_0049_FastItemFrames-v20.1.5-1.20.1-Forge.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0049_FastItemFrames-v20.1.5-1.20.1-Forge.jar"
+  },
+  {
+   "path": "mods/FastLeafDecay-32.jar",
+   "size": 9835,
+   "sha256": "ce48db06bfb5830c147969793771a8f8b5a5774b182543b906bc439efd4e9469",
+   "asset": "bd_0050_FastLeafDecay-32.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0050_FastLeafDecay-32.jar"
+  },
+  {
+   "path": "mods/FastSuite-1.20.1-5.1.0.jar",
+   "size": 25305,
+   "sha256": "326932853763885ed703d8969a62c459235d6b4a2b6a194535feb3daca484f84",
+   "asset": "bd_0051_FastSuite-1.20.1-5.1.0.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0051_FastSuite-1.20.1-5.1.0.jar"
+  },
+  {
+   "path": "mods/FastWorkbench-1.20.1-8.0.4.jar",
+   "size": 28188,
+   "sha256": "86d20c6879bf86ef76b3fd94998d3e5c3327acb5d5324b6eb0b5348354766620",
+   "asset": "bd_0052_FastWorkbench-1.20.1-8.0.4.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0052_FastWorkbench-1.20.1-8.0.4.jar"
+  },
+  {
+   "path": "mods/Files JS-1.20.1-1.3.jar",
+   "size": 229490,
+   "sha256": "7d0470f41eb5b7faf641496876c46f92cea1cfd537d4d52b366607263319ba54",
+   "asset": "bd_0053_Files_JS-1.20.1-1.3.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0053_Files_JS-1.20.1-1.3.jar"
+  },
+  {
+   "path": "mods/ForgeEndertech-1.20.1-11.1.12.0-build.2396.jar",
+   "size": 581273,
+   "sha256": "7d5c3fd09c1d964dd03037b40e75baf7222a17fcdc56218e86dae770dae6e1a7",
+   "asset": "bd_0054_ForgeEndertech-1.20.1-11.1.12.0-build.2396.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0054_ForgeEndertech-1.20.1-11.1.12.0-build.2396.jar"
+  },
+  {
+   "path": "mods/Galosphere-1.20.1-1.4.1-Forge.jar",
+   "size": 34909449,
+   "sha256": "f21385ca7512ba15bd66ac345e60d85916cba9686061892f8f89548aaaeadb96",
+   "asset": "bd_0055_Galosphere-1.20.1-1.4.1-Forge.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0055_Galosphere-1.20.1-1.4.1-Forge.jar"
+  },
+  {
+   "path": "mods/GatewaysToEternity-1.20.1-4.2.6.jar",
+   "size": 632950,
+   "sha256": "f6101d9f11b1aed6f97473b797b47201d03d8a9dcb2294f4bcb9d5f5cdbf413f",
+   "asset": "bd_0056_GatewaysToEternity-1.20.1-4.2.6.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0056_GatewaysToEternity-1.20.1-4.2.6.jar"
+  },
+  {
+   "path": "mods/Geophilic v3.6.mod.jar",
+   "size": 906446,
+   "sha256": "5df284ed678c8f44d5f9b015736c18858d8b5706128bbe129fc35bc23208bd84",
+   "asset": "bd_0057_Geophilic_v3.6.mod.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0057_Geophilic_v3.6.mod.jar"
+  },
+  {
+   "path": "mods/GeophilicReforged-v1.2.0.jar",
+   "size": 381424,
+   "sha256": "ad95a25d38477c38eb43304d9e49a5040684b39c6b02a131d7778203883b1ef3",
+   "asset": "bd_0058_GeophilicReforged-v1.2.0.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0058_GeophilicReforged-v1.2.0.jar"
+  },
+  {
+   "path": "mods/Highlighter-1.20.1-forge-1.1.9.jar",
+   "size": 29438,
+   "sha256": "8389c409257541c06789cd2287725d3df173168d9a0ebb9ff44c9b319e8b8026",
+   "asset": "bd_0059_Highlighter-1.20.1-forge-1.1.9.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0059_Highlighter-1.20.1-forge-1.1.9.jar"
+  },
+  {
+   "path": "mods/HopoBetterRuinedPortals-[1.20-1.20.2]-1.3.7c.jar",
+   "size": 350519,
+   "sha256": "ce93c8bfc3806ea67ece5864f01c48af3708d698ba5e84462d07baf00c418d05",
+   "asset": "bd_0060_HopoBetterRuinedPortals-_1.20-1.20.2_-1.3.7c.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0060_HopoBetterRuinedPortals-_1.20-1.20.2_-1.3.7c.jar"
+  },
+  {
+   "path": "mods/Iceberg-1.20.1-forge-1.1.25.jar",
+   "size": 134551,
+   "sha256": "91ad6b459e0c7a16a9f3dc90230248a696600ceec6646aa23263559b8648dbc3",
+   "asset": "bd_0061_Iceberg-1.20.1-forge-1.1.25.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0061_Iceberg-1.20.1-forge-1.1.25.jar"
+  },
+  {
+   "path": "mods/ImmediatelyFast-Forge-1.5.5+1.20.4.jar",
+   "size": 532063,
+   "sha256": "82db19cc65b5c11a444498fb4b8cbcb0393c043e794cb5bf368631a0af765035",
+   "asset": "bd_0062_ImmediatelyFast-Forge-1.5.5_1.20.4.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0062_ImmediatelyFast-Forge-1.5.5_1.20.4.jar"
+  },
+  {
+   "path": "mods/ImmersiveUI-FORGE-0.3.0.jar",
+   "size": 401514,
+   "sha256": "7295ae6681b178ed633e951b1f4478d15b2ed7b13836038caf7d3c9427fff1ff",
+   "asset": "bd_0063_ImmersiveUI-FORGE-0.3.0.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0063_ImmersiveUI-FORGE-0.3.0.jar"
+  },
+  {
+   "path": "mods/Incendium_1.20.x_v5.3.5.jar",
+   "size": 4638945,
+   "sha256": "96068e4d66ea503efebb1e31d28c2d6ce85db749049463cab9f799c8c0ae1e75",
+   "asset": "bd_0064_Incendium_1.20.x_v5.3.5.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0064_Incendium_1.20.x_v5.3.5.jar"
+  },
+  {
+   "path": "mods/IrisSearch-1.8.4-forge.jar",
+   "size": 231711,
+   "sha256": "55e6ca42721589602d57d1f47e82797e7ef0f6f9e903fd83e2694a8ee9f19269",
+   "asset": "bd_0065_IrisSearch-1.8.4-forge.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0065_IrisSearch-1.8.4-forge.jar"
+  },
+  {
+   "path": "mods/ItemPhysicLite_FORGE_v1.6.13_mc1.20.1.jar",
+   "size": 21294,
+   "sha256": "f30d7bdc9410bb1b38b5e18e7c3051e0df8b8f883932f49d0b9aa23a146ac1fa",
+   "asset": "bd_0066_ItemPhysicLite_FORGE_v1.6.13_mc1.20.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0066_ItemPhysicLite_FORGE_v1.6.13_mc1.20.1.jar"
+  },
+  {
+   "path": "mods/Jade-1.20.1-Forge-11.13.3.jar",
+   "size": 553487,
+   "sha256": "a632c77975e5aedff6322b0072f8b0db3f5d4bf914df6bdcc87d1aea4d5f55f4",
+   "asset": "bd_0067_Jade-1.20.1-Forge-11.13.3.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0067_Jade-1.20.1-Forge-11.13.3.jar"
+  },
+  {
+   "path": "mods/JadeAddons-1.20.1-Forge-5.5.1.jar",
+   "size": 91754,
+   "sha256": "faf39cd0326e5127004be0b0c96ba7d52fa40cf9c7f85854bd47e3ebfc402f4c",
+   "asset": "bd_0068_JadeAddons-1.20.1-Forge-5.5.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0068_JadeAddons-1.20.1-Forge-5.5.1.jar"
+  },
+  {
+   "path": "mods/Jadens-Nether-Expansion-2.3.5.jar",
+   "size": 23488061,
+   "sha256": "97c9c1271c3f551663592b689771e45d63098e674899596d693641b82ecf5ccb",
+   "asset": "bd_0069_Jadens-Nether-Expansion-2.3.5.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0069_Jadens-Nether-Expansion-2.3.5.jar"
+  },
+  {
+   "path": "mods/Kambrik-6.1.1+1.20.1-forge.jar",
+   "size": 325546,
+   "sha256": "37d0c2b03a1f3aacb30498d67c35adaca99dc9ecd30f66f383016f4cbc85be8e",
+   "asset": "bd_0070_Kambrik-6.1.1_1.20.1-forge.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0070_Kambrik-6.1.1_1.20.1-forge.jar"
+  },
+  {
+   "path": "mods/Kiwi-1.20.1-Forge-11.10.3.jar",
+   "size": 1677733,
+   "sha256": "803753d53e22124713e66c01559eb0a502e0ccba996ce7e89a9169e48a2660e2",
+   "asset": "bd_0071_Kiwi-1.20.1-Forge-11.10.3.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0071_Kiwi-1.20.1-Forge-11.10.3.jar"
+  },
+  {
+   "path": "mods/L_Enders_Cataclysm-3.31.jar",
+   "size": 73916104,
+   "sha256": "c29dcf940168208517b72f2d9965828b106a6b94cbea55d5001558c69a27b362",
+   "asset": "bd_0072_L_Enders_Cataclysm-3.31.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0072_L_Enders_Cataclysm-3.31.jar"
+  },
+  {
+   "path": "mods/LeaveMyBarsAlone-v8.0.0-1.20.1-Forge.jar",
+   "size": 54288,
+   "sha256": "c37f4a3da0231cab70952fa2da3b6d10bf6bbd88048907a160de4b6bbbec5a53",
+   "asset": "bd_0073_LeaveMyBarsAlone-v8.0.0-1.20.1-Forge.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0073_LeaveMyBarsAlone-v8.0.0-1.20.1-Forge.jar"
+  },
+  {
+   "path": "mods/MaxHealthFix-Forge-1.20.1-12.0.4.jar",
+   "size": 10788,
+   "sha256": "8f069f68323db45e27cb0bb6807006398ca46618c1c21f89957a4814441ebb85",
+   "asset": "bd_0074_MaxHealthFix-Forge-1.20.1-12.0.4.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0074_MaxHealthFix-Forge-1.20.1-12.0.4.jar"
+  },
+  {
+   "path": "mods/MoogsEndStructures-universal-1.20-2.1.0.jar",
+   "size": 2546120,
+   "sha256": "6d5c7f2a8773b96d00d8292e08b00ca7d32f2503be5151cf4f59e1871f57394f",
+   "asset": "bd_0075_MoogsEndStructures-universal-1.20-2.1.0.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0075_MoogsEndStructures-universal-1.20-2.1.0.jar"
+  },
+  {
+   "path": "mods/MoogsStructureLib-forge-1.20-3.4.2.jar",
+   "size": 1089534,
+   "sha256": "e608ce2e206b5cca513ab1b79a5eba40237e65d910998118041277909d5488b9",
+   "asset": "bd_0076_MoogsStructureLib-forge-1.20-3.4.2.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0076_MoogsStructureLib-forge-1.20-3.4.2.jar"
+  },
+  {
+   "path": "mods/MoogsVoyagerStructures-universal-1.20-5.1.3.jar",
+   "size": 2432788,
+   "sha256": "94cbcbea535729eab2f33bfb7fe27428cb18a3d294ad117a71c263857226f1ee",
+   "asset": "bd_0077_MoogsVoyagerStructures-universal-1.20-5.1.3.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0077_MoogsVoyagerStructures-universal-1.20-5.1.3.jar"
+  },
+  {
+   "path": "mods/MouseTweaks-forge-mc1.20.1-2.25.1.jar",
+   "size": 76237,
+   "sha256": "6c27d16aa715ac6613a55fc463739e2c7b78279e4e4c4cede299e4a2d4a70f08",
+   "asset": "bd_0078_MouseTweaks-forge-mc1.20.1-2.25.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0078_MouseTweaks-forge-mc1.20.1-2.25.1.jar"
+  },
+  {
+   "path": "mods/MyNethersDelight-1.20.1-1.10.4-backport.1.jar",
+   "size": 903317,
+   "sha256": "489bd70663a71f6c54c16de6d48a8e8778969bba40108a2b9b981c3c47138db2",
+   "asset": "bd_0079_MyNethersDelight-1.20.1-1.10.4-backport.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0079_MyNethersDelight-1.20.1-1.10.4-backport.1.jar"
+  },
+  {
+   "path": "mods/NaturesCompass-1.20.1-1.12.0-forge.jar",
+   "size": 227495,
+   "sha256": "bc3601e9e050802569647de843fe9d3160934c5f31412cba62ca2ea8c1485197",
+   "asset": "bd_0080_NaturesCompass-1.20.1-1.12.0-forge.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0080_NaturesCompass-1.20.1-1.12.0-forge.jar"
+  },
+  {
+   "path": "mods/Necronomicon-Forge-1.6.0+1.20.1.jar",
+   "size": 33251,
+   "sha256": "403b23457288c624a55feb90d5e813c88c23a611bc42cda397c4bfac94b4c3a3",
+   "asset": "bd_0081_Necronomicon-Forge-1.6.0_1.20.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0081_Necronomicon-Forge-1.6.0_1.20.1.jar"
+  },
+  {
+   "path": "mods/NekosEnchantedBooks-1.19.3-2.0.3.jar",
+   "size": 418925,
+   "sha256": "5bf73a759ba9f909321485b60f11e5340c6d522e27d48cabc606696111d37e0d",
+   "asset": "bd_0082_NekosEnchantedBooks-1.19.3-2.0.3.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0082_NekosEnchantedBooks-1.19.3-2.0.3.jar"
+  },
+  {
+   "path": "mods/Not Enough Recipe Book-FORGE-0.4.1+1.20.1.jar",
+   "size": 21667,
+   "sha256": "8f05afb56310b21e91d2f1d1200a9c0d98a34a9689b9b6288a6507c0498b299d",
+   "asset": "bd_0083_Not_Enough_Recipe_Book-FORGE-0.4.1_1.20.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0083_Not_Enough_Recipe_Book-FORGE-0.4.1_1.20.1.jar"
+  },
+  {
+   "path": "mods/Nullscape_1.20.x_v1.2.8.jar",
+   "size": 399214,
+   "sha256": "32ccc5beb6ad0215e06082620903e1825a1b0df51777f3f31801b4a17e6ebcc5",
+   "asset": "bd_0084_Nullscape_1.20.x_v1.2.8.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0084_Nullscape_1.20.x_v1.2.8.jar"
+  },
+  {
+   "path": "mods/OctoLib-FORGE-0.5.0.2-1.20.1.jar",
+   "size": 425388,
+   "sha256": "ba29d707cb19c718f39a035218bab3f72046f734943a9be5d30efff82345b259",
+   "asset": "bd_0085_OctoLib-FORGE-0.5.0.2-1.20.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0085_OctoLib-FORGE-0.5.0.2-1.20.1.jar"
+  },
+  {
+   "path": "mods/OverflowingBars-v8.0.1-1.20.1-Forge.jar",
+   "size": 73689,
+   "sha256": "43304f93366c8581b51c8d5198ebb2b1b726787c3aff5d280a4ef8971bdd0ea7",
+   "asset": "bd_0086_OverflowingBars-v8.0.1-1.20.1-Forge.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0086_OverflowingBars-v8.0.1-1.20.1-Forge.jar"
+  },
+  {
+   "path": "mods/Paxi-1.20-Forge-4.0.jar",
+   "size": 96892,
+   "sha256": "dd18dd9696d099137b170076676e8411e3d8385af15941f68472f21167266f1a",
+   "asset": "bd_0087_Paxi-1.20-Forge-4.0.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0087_Paxi-1.20-Forge-4.0.jar"
+  },
+  {
+   "path": "mods/Perception-FORGE-0.1.4+1.20.1.jar",
+   "size": 70069,
+   "sha256": "f906486a347e0d151406969a66e8e402571c39305bde341cd8d1cac68ad227be",
+   "asset": "bd_0088_Perception-FORGE-0.1.4_1.20.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0088_Perception-FORGE-0.1.4_1.20.1.jar"
+  },
+  {
+   "path": "mods/PhilipsRuins1.20.1-5.7.jar",
+   "size": 1525512,
+   "sha256": "5cdafaca61c34ad7e38aea13033fcb5e8cadc557226be4fbcc0743db2222fbe3",
+   "asset": "bd_0089_PhilipsRuins1.20.1-5.7.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0089_PhilipsRuins1.20.1-5.7.jar"
+  },
+  {
+   "path": "mods/Ping-Wheel-1.12.1-forge-1.20.1.jar",
+   "size": 157314,
+   "sha256": "71692ad5d2b410ebcfbe3bb6bdf151c40ea75d012c75aff3c6c1a37abf9e8057",
+   "asset": "bd_0090_Ping-Wheel-1.12.1-forge-1.20.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0090_Ping-Wheel-1.12.1-forge-1.20.1.jar"
+  },
+  {
+   "path": "mods/Placebo-1.20.1-8.6.3.jar",
+   "size": 282474,
+   "sha256": "1cdf906cfbcbb5e5be2ef1bb721f79a24b01bd2ac559c8cdbfb7693f62421571",
+   "asset": "bd_0091_Placebo-1.20.1-8.6.3.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0091_Placebo-1.20.1-8.6.3.jar"
+  },
+  {
+   "path": "mods/PresenceFootsteps-1.20.1-1.9.1-beta.1.jar",
+   "size": 7080698,
+   "sha256": "447dd543e178a9454ccf3bf0d9d7bd7957b1af6da9d74f2cd3d9b5fbe8548e98",
+   "asset": "bd_0092_PresenceFootsteps-1.20.1-1.9.1-beta.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0092_PresenceFootsteps-1.20.1-1.9.1-beta.1.jar"
+  },
+  {
+   "path": "mods/Pretty Rain-1.20.1-Forge-1.1.3.jar",
+   "size": 601125,
+   "sha256": "4d61ef6e1d1b4a3fb4acfc876fe0cfe14d56afe2097f952332c8c23838096ddf",
+   "asset": "bd_0093_Pretty_Rain-1.20.1-Forge-1.1.3.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0093_Pretty_Rain-1.20.1-Forge-1.1.3.jar"
+  },
+  {
+   "path": "mods/Prism-1.20.1-forge-1.0.5.jar",
+   "size": 52205,
+   "sha256": "b1a576f920faeb2175f693e3ee7ba9e5ff0bcf0e404da29f1824ea3c66efd240",
+   "asset": "bd_0094_Prism-1.20.1-forge-1.0.5.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0094_Prism-1.20.1-forge-1.0.5.jar"
+  },
+  {
+   "path": "mods/Progressive Difficulty Chaos Integration-1.0.1-1.20.1.jar",
+   "size": 16248,
+   "sha256": "e5a6e6b46512cf9fe32f219b9ff8a865876769598c975596e71c9a7df220599a",
+   "asset": "bd_0095_Progressive_Difficulty_Chaos_Integration-1.0.1-1.20.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0095_Progressive_Difficulty_Chaos_Integration-1.0.1-1.20.1.jar"
+  },
+  {
+   "path": "mods/PuzzlesLib-v8.1.36-1.20.1-Forge.jar",
+   "size": 1790007,
+   "sha256": "103f1d46c16023e346802a9b2024db885cf8dc3a43ee5106bcd5ed8165073efd",
+   "asset": "bd_0096_PuzzlesLib-v8.1.36-1.20.1-Forge.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0096_PuzzlesLib-v8.1.36-1.20.1-Forge.jar"
+  },
+  {
+   "path": "mods/Quest Kill Task-0.2.0+1.20.1-forge.jar",
+   "size": 201963,
+   "sha256": "a8e38b9655e9ae44895de3a58615bb42cf210655cd149f293b1a36df9b863556",
+   "asset": "bd_0097_Quest_Kill_Task-0.2.0_1.20.1-forge.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0097_Quest_Kill_Task-0.2.0_1.20.1-forge.jar"
+  },
+  {
+   "path": "mods/Ribbits-1.20.1-Forge-3.0.5.jar",
+   "size": 2223589,
+   "sha256": "e04aa665df7e96844fe8833f29cc343feefac8ad7b949399d7b4a60475123e2b",
+   "asset": "bd_0098_Ribbits-1.20.1-Forge-3.0.5.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0098_Ribbits-1.20.1-Forge-3.0.5.jar"
+  },
+  {
+   "path": "mods/RubinatedNether-forge-1.3.0.E-1.20.1.jar",
+   "size": 2675251,
+   "sha256": "ae7479dda9e3b37cf154bbd567fae5bda22f614baaf5ef30e7cbbe2a1295e31c",
+   "asset": "bd_0099_RubinatedNether-forge-1.3.0.E-1.20.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0099_RubinatedNether-forge-1.3.0.E-1.20.1.jar"
+  },
+  {
+   "path": "mods/Searchables-forge-1.20.1-1.0.3.jar",
+   "size": 77732,
+   "sha256": "c1a76e93886210574d3f298c0461241fb711e52ac22c7a04d3236840f29e6576",
+   "asset": "bd_0100_Searchables-forge-1.20.1-1.0.3.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0100_Searchables-forge-1.20.1-1.0.3.jar"
+  },
+  {
+   "path": "mods/ShoulderSurfing-Forge-1.20.1-4.15.0.jar",
+   "size": 251309,
+   "sha256": "fed05648ba7250c77aa2d38a5cffd26a8d1fda584a8d865be6b2e815d227230a",
+   "asset": "bd_0101_ShoulderSurfing-Forge-1.20.1-4.15.0.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0101_ShoulderSurfing-Forge-1.20.1-4.15.0.jar"
+  },
+  {
+   "path": "mods/SimplyTooltips-forge-0.1.5-1.20.1.jar",
+   "size": 5418741,
+   "sha256": "a50357b4982132522f48afc6fa625c453359390f8180e4c72f6288ecd46dee3c",
+   "asset": "bd_0102_SimplyTooltips-forge-0.1.5-1.20.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0102_SimplyTooltips-forge-0.1.5-1.20.1.jar"
+  },
+  {
+   "path": "mods/SkyArena-1.3.6-1.20.1.jar",
+   "size": 999094,
+   "sha256": "4e1da21307f2ade8cc5cf0df0d84c002ebfd54040795ad76c378fd4edbb5f702",
+   "asset": "bd_0103_SkyArena-1.3.6-1.20.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0103_SkyArena-1.3.6-1.20.1.jar"
+  },
+  {
+   "path": "mods/SkyVillages-1.0.4-1.19.2-1.20.1-forge-release.jar",
+   "size": 246865,
+   "sha256": "4177db2fdb2d23b717dd3dbf64504c848935327bb4f5fbdff64ed907cb6c4571",
+   "asset": "bd_0104_SkyVillages-1.0.4-1.19.2-1.20.1-forge-release.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0104_SkyVillages-1.0.4-1.19.2-1.20.1-forge-release.jar"
+  },
+  {
+   "path": "mods/Sniffer+-forge-1.20.1-0.3.0.jar",
+   "size": 242339,
+   "sha256": "ba0e5676931c88db66f6f9212253d641aa83ca1e728c51ebd6ae3e799cedfbb3",
+   "asset": "bd_0105_Sniffer_-forge-1.20.1-0.3.0.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0105_Sniffer_-forge-1.20.1-0.3.0.jar"
+  },
+  {
+   "path": "mods/SnowRealMagic-1.20.1-Forge-10.7.0.jar",
+   "size": 346619,
+   "sha256": "969b0e396dc1d5f2fd3783b3638fc49230fe143ea5329584b27e558a77a20dac",
+   "asset": "bd_0106_SnowRealMagic-1.20.1-Forge-10.7.0.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0106_SnowRealMagic-1.20.1-Forge-10.7.0.jar"
+  },
+  {
+   "path": "mods/SpiderOverhaul-0.1.0-Forge-v1.20.jar",
+   "size": 576589,
+   "sha256": "0fd3cf3f23a8574710e85252519b39cb9069215c834932c8a70d98d78ca31d5a",
+   "asset": "bd_0107_SpiderOverhaul-0.1.0-Forge-v1.20.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0107_SpiderOverhaul-0.1.0-Forge-v1.20.jar"
+  },
+  {
+   "path": "mods/Stoneworks-v8.0.0-1.20.1-Forge.jar",
+   "size": 2809567,
+   "sha256": "8ff200d70cedec7c94bfadd911e02e19589d59cf84289ca6fee9b32db71e1d24",
+   "asset": "bd_0108_Stoneworks-v8.0.0-1.20.1-Forge.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0108_Stoneworks-v8.0.0-1.20.1-Forge.jar"
+  },
+  {
+   "path": "mods/StorageDrawers-forge-1.20.1-12.15.1.jar",
+   "size": 1205432,
+   "sha256": "5b9fc30a0c7988292bf169ce4a1379f304c97cda3fc7a226d98c2faeac0c07b8",
+   "asset": "bd_0109_StorageDrawers-forge-1.20.1-12.15.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0109_StorageDrawers-forge-1.20.1-12.15.1.jar"
+  },
+  {
+   "path": "mods/Structory_1.20.x_v1.3.5.jar",
+   "size": 1286460,
+   "sha256": "43f4b4b88bb9caa1114928a93e787335e56171b5233a545bf2f4da1ce9fe943b",
+   "asset": "bd_0110_Structory_1.20.x_v1.3.5.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0110_Structory_1.20.x_v1.3.5.jar"
+  },
+  {
+   "path": "mods/StylishEffects-v8.0.4-1.20.1-Forge.jar",
+   "size": 120579,
+   "sha256": "73d63efd06519bf48e3852ae4a7686f5b2dd1a600eb1aec3947d47d16c1f0304",
+   "asset": "bd_0111_StylishEffects-v8.0.4-1.20.1-Forge.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0111_StylishEffects-v8.0.4-1.20.1-Forge.jar"
+  },
+  {
+   "path": "mods/SubtleEffects-forge-1.20.1-1.15.1-hotfix.1.jar",
+   "size": 3654851,
+   "sha256": "55d3d5531cb50fc33c0e041428b507cbbc92e106a23db2c4ad0b1825f9a82683",
+   "asset": "bd_0112_SubtleEffects-forge-1.20.1-1.15.1-hotfix.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0112_SubtleEffects-forge-1.20.1-1.15.1-hotfix.1.jar"
+  },
+  {
+   "path": "mods/TACT-1.6.0-1.20.1.jar",
+   "size": 726514,
+   "sha256": "9985301d5151aa4f70cbaa800344bca8a5e2761179dbc0455e6110f925b0de01",
+   "asset": "bd_0113_TACT-1.6.0-1.20.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0113_TACT-1.6.0-1.20.1.jar"
+  },
+  {
+   "path": "mods/TaxFreeLevels-1.4.26-forge-1.20.1.jar",
+   "size": 679951,
+   "sha256": "72b24e29be4bed99110ec292f5239854b0679cf7b3841aa1f82719dc11594fab",
+   "asset": "bd_0114_TaxFreeLevels-1.4.26-forge-1.20.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0114_TaxFreeLevels-1.4.26-forge-1.20.1.jar"
+  },
+  {
+   "path": "mods/TaxTreeGiant+M.1.20.1+ForM.2.2.0.jar",
+   "size": 690602,
+   "sha256": "0c1a7d990e4d1e18297319c409e418648c3a18ae1e54124c237ed8da8bf15929",
+   "asset": "bd_0115_TaxTreeGiant_M.1.20.1_ForM.2.2.0.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0115_TaxTreeGiant_M.1.20.1_ForM.2.2.0.jar"
+  },
+  {
+   "path": "mods/TerraBlender-forge-1.20.1-3.0.1.10.jar",
+   "size": 107532,
+   "sha256": "c109016f46ca9bdae69976bf080bbf2e8e5968cb66c0a78845f8ca6af5dbbeb1",
+   "asset": "bd_0116_TerraBlender-forge-1.20.1-3.0.1.10.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0116_TerraBlender-forge-1.20.1-3.0.1.10.jar"
+  },
+  {
+   "path": "mods/The_Undergarden-1.20.1-0.8.14.jar",
+   "size": 45084263,
+   "sha256": "43029e388ab455f8c9bcfc8653b9a57a3eb1ff6b435cf6e58722d2d4c50d2444",
+   "asset": "bd_0117_The_Undergarden-1.20.1-0.8.14.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0117_The_Undergarden-1.20.1-0.8.14.jar"
+  },
+  {
+   "path": "mods/ToastControl-1.20.1-8.0.3.jar",
+   "size": 26957,
+   "sha256": "e9923900cabbc12ffde7cc36113936f24b773bb33b22c19e4109cca52fc55ad6",
+   "asset": "bd_0118_ToastControl-1.20.1-8.0.3.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0118_ToastControl-1.20.1-8.0.3.jar"
+  },
+  {
+   "path": "mods/Toms-Performant-Storage-forge-0.1.0+1.20.1.jar",
+   "size": 641094,
+   "sha256": "c02601250a14a143bf56bf7b73cfaa71314f5eda05d66300fa90a69927f294f1",
+   "asset": "bd_0119_Toms-Performant-Storage-forge-0.1.0_1.20.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0119_Toms-Performant-Storage-forge-0.1.0_1.20.1.jar"
+  },
+  {
+   "path": "mods/Towns-and-Towers-1.12-Fabric+Forge.jar",
+   "size": 2864275,
+   "sha256": "9c8115af7109579da990249fdd67b38323a45be70f8a3a962b61da69c7021984",
+   "asset": "bd_0120_Towns-and-Towers-1.12-Fabric_Forge.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0120_Towns-and-Towers-1.12-Fabric_Forge.jar"
+  },
+  {
+   "path": "mods/TravelersTitles-1.20-Forge-4.0.2.jar",
+   "size": 228191,
+   "sha256": "e72bcce5e31ab2d5f09eff53697969b32e56c35801b3014e03d558b442b9d38b",
+   "asset": "bd_0121_TravelersTitles-1.20-Forge-4.0.2.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0121_TravelersTitles-1.20-Forge-4.0.2.jar"
+  },
+  {
+   "path": "mods/TreeChop-1.20.1-forge-0.19.0-fixed.jar",
+   "size": 517225,
+   "sha256": "219fbe5bf8d862dc7b524ca5a0151f66bba4d53a01010858e136a9e8c4d55d4f",
+   "asset": "bd_0122_TreeChop-1.20.1-forge-0.19.0-fixed.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0122_TreeChop-1.20.1-forge-0.19.0-fixed.jar"
+  },
+  {
+   "path": "mods/Trials-Final.jar",
+   "size": 8337747,
+   "sha256": "b4c541d37d34f5171ae98fb1438c3b5e882f73681fbd6649b35220555702e05a",
+   "asset": "bd_0123_Trials-Final.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0123_Trials-Final.jar"
+  },
+  {
+   "path": "mods/Tumbleweed-forge-1.20.1-0.5.5.jar",
+   "size": 128369,
+   "sha256": "db37a99504d7d506d01504cde1502b5eb93ab835d9455cdb665603ba3fbd5da4",
+   "asset": "bd_0124_Tumbleweed-forge-1.20.1-0.5.5.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0124_Tumbleweed-forge-1.20.1-0.5.5.jar"
+  },
+  {
+   "path": "mods/UniLib-1.2.1+1.20.1-forge.jar",
+   "size": 1657890,
+   "sha256": "10a239c60c12e7df14d10d23911b240249d3692ccc8db268ef8d7d9f93390b8a",
+   "asset": "bd_0125_UniLib-1.2.1_1.20.1-forge.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0125_UniLib-1.2.1_1.20.1-forge.jar"
+  },
+  {
+   "path": "mods/UniversalBoneMeal-v8.0.1-1.20.1-Forge.jar",
+   "size": 85511,
+   "sha256": "3c42921f34283f5e137f6c98d3f691de3a942bb0adac3dbcb5b9311d73a86b20",
+   "asset": "bd_0126_UniversalBoneMeal-v8.0.1-1.20.1-Forge.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0126_UniversalBoneMeal-v8.0.1-1.20.1-Forge.jar"
+  },
+  {
+   "path": "mods/VisualWorkbench-v8.0.1-1.20.1-Forge.jar",
+   "size": 82557,
+   "sha256": "915f226fa14ce274879487dd14f38af5c57e1a9ada85099501134c4c8a03897a",
+   "asset": "bd_0127_VisualWorkbench-v8.0.1-1.20.1-Forge.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0127_VisualWorkbench-v8.0.1-1.20.1-Forge.jar"
+  },
+  {
+   "path": "mods/Voidscape-1.20.1-1.5.389.jar",
+   "size": 1844868,
+   "sha256": "c3eb2cc621c035460652f71ecaa80f54db1bc69f8440538f904baf46a96411a8",
+   "asset": "bd_0128_Voidscape-1.20.1-1.5.389.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0128_Voidscape-1.20.1-1.5.389.jar"
+  },
+  {
+   "path": "mods/YungsApi-1.20-Forge-4.0.6.jar",
+   "size": 370524,
+   "sha256": "101c30d01d0cf9d86190f578eb1e43bd06b64092e95662a00ef52946f472c7b1",
+   "asset": "bd_0129_YungsApi-1.20-Forge-4.0.6.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0129_YungsApi-1.20-Forge-4.0.6.jar"
+  },
+  {
+   "path": "mods/YungsBetterDesertTemples-1.20-Forge-3.0.3.jar",
+   "size": 918012,
+   "sha256": "5a74294725232c665b908af6e25224d111550cf69d74613e415b9f48ff150d16",
+   "asset": "bd_0130_YungsBetterDesertTemples-1.20-Forge-3.0.3.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0130_YungsBetterDesertTemples-1.20-Forge-3.0.3.jar"
+  },
+  {
+   "path": "mods/YungsBetterDungeons-1.20-Forge-4.0.4.jar",
+   "size": 792381,
+   "sha256": "93c24e4075c51da0866f3fc92322bdb60e590ac2cd78dce275460839c54c36f5",
+   "asset": "bd_0131_YungsBetterDungeons-1.20-Forge-4.0.4.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0131_YungsBetterDungeons-1.20-Forge-4.0.4.jar"
+  },
+  {
+   "path": "mods/YungsBetterEndIsland-1.20-Forge-2.0.6.jar",
+   "size": 387111,
+   "sha256": "05c2f43a67116f0bbca32d903b55ce1655b9319ed6554080de02bd1d0c232a83",
+   "asset": "bd_0132_YungsBetterEndIsland-1.20-Forge-2.0.6.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0132_YungsBetterEndIsland-1.20-Forge-2.0.6.jar"
+  },
+  {
+   "path": "mods/YungsBetterJungleTemples-1.20-Forge-2.0.5.jar",
+   "size": 806652,
+   "sha256": "728c0a807742356887edf7d4f736b3870b7c84007ec9c495c27da1dc0b61078d",
+   "asset": "bd_0133_YungsBetterJungleTemples-1.20-Forge-2.0.5.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0133_YungsBetterJungleTemples-1.20-Forge-2.0.5.jar"
+  },
+  {
+   "path": "mods/YungsBetterMineshafts-1.20-Forge-4.0.4.jar",
+   "size": 492998,
+   "sha256": "6632e7bcc58325098e85bcb755483de7cb3af92a5ea548f3b5c0162cbf0dc1dc",
+   "asset": "bd_0134_YungsBetterMineshafts-1.20-Forge-4.0.4.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0134_YungsBetterMineshafts-1.20-Forge-4.0.4.jar"
+  },
+  {
+   "path": "mods/YungsBetterNetherFortresses-1.20-Forge-2.0.6.jar",
+   "size": 619255,
+   "sha256": "12cffc99dccca69d294ba5bc39c331367794b339061572a6f3773620303a2f51",
+   "asset": "bd_0135_YungsBetterNetherFortresses-1.20-Forge-2.0.6.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0135_YungsBetterNetherFortresses-1.20-Forge-2.0.6.jar"
+  },
+  {
+   "path": "mods/YungsBetterOceanMonuments-1.20-Forge-3.0.4.jar",
+   "size": 1033262,
+   "sha256": "bea2640c4afeb5231362a756d886ca4f246c7951175c91348272b3ce5d483bae",
+   "asset": "bd_0136_YungsBetterOceanMonuments-1.20-Forge-3.0.4.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0136_YungsBetterOceanMonuments-1.20-Forge-3.0.4.jar"
+  },
+  {
+   "path": "mods/YungsBetterStrongholds-1.20-Forge-4.0.3.jar",
+   "size": 473564,
+   "sha256": "054b0a1be86510ed6bd05de66a29200f13f5603c0c9eb7e62074ddc3d19cb0e4",
+   "asset": "bd_0137_YungsBetterStrongholds-1.20-Forge-4.0.3.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0137_YungsBetterStrongholds-1.20-Forge-4.0.3.jar"
+  },
+  {
+   "path": "mods/YungsBetterWitchHuts-1.20-Forge-3.0.3.jar",
+   "size": 179190,
+   "sha256": "24b3bdc844755e8a39571b5000d8dd829543f7b150d154016ccd926e47d06a71",
+   "asset": "bd_0138_YungsBetterWitchHuts-1.20-Forge-3.0.3.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0138_YungsBetterWitchHuts-1.20-Forge-3.0.3.jar"
+  },
+  {
+   "path": "mods/YungsCaveBiomes-1.20.1-Forge-2.0.5.jar",
+   "size": 13014967,
+   "sha256": "b799668cbbc0903e885f5b638119d0221186e5dbfe812eaf391f86ab8a97bd42",
+   "asset": "bd_0139_YungsCaveBiomes-1.20.1-Forge-2.0.5.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0139_YungsCaveBiomes-1.20.1-Forge-2.0.5.jar"
+  },
+  {
+   "path": "mods/YungsExtras-1.20-Forge-4.0.3.jar",
+   "size": 200341,
+   "sha256": "3def0d66debef6185df82f6b777ec382a59dc66da47c8f081e69cc059da1d98d",
+   "asset": "bd_0140_YungsExtras-1.20-Forge-4.0.3.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0140_YungsExtras-1.20-Forge-4.0.3.jar"
+  },
+  {
+   "path": "mods/YungsMenuTweaks-1.20.1-Forge-1.0.2.jar",
+   "size": 157602,
+   "sha256": "aea6b2a1580029f376ee06025be6fe280cd1bcfa8b91199319d94e19528753f0",
+   "asset": "bd_0141_YungsMenuTweaks-1.20.1-Forge-1.0.2.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0141_YungsMenuTweaks-1.20.1-Forge-1.0.2.jar"
+  },
+  {
+   "path": "mods/additionaladditions-6.0.1.jar",
+   "size": 3847478,
+   "sha256": "31722b7f94064bcdfb31680c9a22f04b2a6925852a2867449c6080d8285ad3bb",
+   "asset": "bd_0142_additionaladditions-6.0.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0142_additionaladditions-6.0.1.jar"
+  },
+  {
+   "path": "mods/aggrofix-1.20.1-v2.0.1.jar",
+   "size": 28209,
+   "sha256": "e4a6f2c464124e626b4774ee87709b0a61fa9539bb7166ab70db7754f2b83efe",
+   "asset": "bd_0143_aggrofix-1.20.1-v2.0.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0143_aggrofix-1.20.1-v2.0.1.jar"
+  },
+  {
+   "path": "mods/alekiNiftyShips-FORGE-1.20.1-1.0.14.jar",
+   "size": 22335232,
+   "sha256": "cc77374010d9e951219a05a904062f1a3bf411dc58275ab06543984aa0048254",
+   "asset": "bd_0144_alekiNiftyShips-FORGE-1.20.1-1.0.14.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0144_alekiNiftyShips-FORGE-1.20.1-1.0.14.jar"
+  },
+  {
+   "path": "mods/alexscaves-2.0.2.jar",
+   "size": 74871657,
+   "sha256": "131e205ce3eed384d701b336d8a0d4a671108ed56b6eff6014f0e407db2997f0",
+   "asset": "bd_0145_alexscaves-2.0.2.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0145_alexscaves-2.0.2.jar"
+  },
+  {
+   "path": "mods/alexscaves_torpedoes-1.0.5.jar",
+   "size": 1538501,
+   "sha256": "22957ad282a4dd9992a6c56c44ab27f90d227be9888e8a1fe229cac33db14f7f",
+   "asset": "bd_0146_alexscaves_torpedoes-1.0.5.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0146_alexscaves_torpedoes-1.0.5.jar"
+  },
+  {
+   "path": "mods/alexsmobs-1.22.9.jar",
+   "size": 26350793,
+   "sha256": "16bc5bcc19db9029c24f951346ec71098e6f5b0afef96e61894a2e9407aad37c",
+   "asset": "bd_0147_alexsmobs-1.22.9.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0147_alexsmobs-1.22.9.jar"
+  },
+  {
+   "path": "mods/alexsmobsdelight-1.1.0.jar",
+   "size": 1052076,
+   "sha256": "7cdaa5512ff0ef08b97f6ee46e619467744a735ed302e166498d83e63afd9fa0",
+   "asset": "bd_0148_alexsmobsdelight-1.1.0.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0148_alexsmobsdelight-1.1.0.jar"
+  },
+  {
+   "path": "mods/almanac-forge-1.20.1-1.26.11.1.jar",
+   "size": 418235,
+   "sha256": "b230b2a50d14314a6c2df25d925e0caa8fc6e322cebf20a6de420b67db3686ed",
+   "asset": "bd_0149_almanac-forge-1.20.1-1.26.11.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0149_almanac-forge-1.20.1-1.26.11.1.jar"
+  },
+  {
+   "path": "mods/amendments-1.20-2.0.6.jar",
+   "size": 1267734,
+   "sha256": "9db54840f4d5182255d900040f6fd2695ea62bd5697918bd7a1ccdc97a671404",
+   "asset": "bd_0150_amendments-1.20-2.0.6.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0150_amendments-1.20-2.0.6.jar"
+  },
+  {
+   "path": "mods/appleskin-forge-mc1.20.1-2.5.1.jar",
+   "size": 47428,
+   "sha256": "e12419e43e3babc810af289403c5cd96bd7f09809b389acc6bb2f122b4b2a426",
+   "asset": "bd_0151_appleskin-forge-mc1.20.1-2.5.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0151_appleskin-forge-mc1.20.1-2.5.1.jar"
+  },
+  {
+   "path": "mods/aquaculturedelight-1.1.1-forge-1.20.1.jar",
+   "size": 225149,
+   "sha256": "eae5e753536614fbcf968f3f11cae54779d07e8547199ea5800dbb17617bfeee",
+   "asset": "bd_0152_aquaculturedelight-1.1.1-forge-1.20.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0152_aquaculturedelight-1.1.1-forge-1.20.1.jar"
+  },
+  {
+   "path": "mods/aquamirae-forge-1.20.1-7.1.14.jar",
+   "size": 25920958,
+   "sha256": "5439edc57af3075a1600effe0906ba322e89346077bcb80b761a4bff4cbff59b",
+   "asset": "bd_0153_aquamirae-forge-1.20.1-7.1.14.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0153_aquamirae-forge-1.20.1-7.1.14.jar"
+  },
+  {
+   "path": "mods/architectury-9.2.14-forge.jar",
+   "size": 580602,
+   "sha256": "218b471d0b8a1f6cda14cfc1beb9eeb0df54304500acc6c5613d9b88ec65d9af",
+   "asset": "bd_0154_architectury-9.2.14-forge.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0154_architectury-9.2.14-forge.jar"
+  },
+  {
+   "path": "mods/artifacts-forge-9.5.16.jar",
+   "size": 850457,
+   "sha256": "b39b1aa5882b81f4a53710f841232e25c2eecb577bbde2f399c34bba5fee6e04",
+   "asset": "bd_0155_artifacts-forge-9.5.16.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0155_artifacts-forge-9.5.16.jar"
+  },
+  {
+   "path": "mods/astikorcarts-1.20.1-1.1.8.jar",
+   "size": 231706,
+   "sha256": "6a83acd902d354535d0aba43a77aefcb80e3ec9fb27d6d0de035c44a77ec1fe1",
+   "asset": "bd_0156_astikorcarts-1.20.1-1.1.8.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0156_astikorcarts-1.20.1-1.1.8.jar"
+  },
+  {
+   "path": "mods/atgmod-1.2.1.jar",
+   "size": 397892,
+   "sha256": "266741a79df4e14eba042bdfb4b6a448b0b952f8426c88ae87cdd0b082a45e23",
+   "asset": "bd_0157_atgmod-1.2.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0157_atgmod-1.2.1.jar"
+  },
+  {
+   "path": "mods/baguettelib-1.20.1-Forge-2.0.7.jar",
+   "size": 63126,
+   "sha256": "ee4f97eff5bba00e37ea1ab72608b8fdf65964741eaf29a91b030bc5a80dbc9b",
+   "asset": "bd_0158_baguettelib-1.20.1-Forge-2.0.7.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0158_baguettelib-1.20.1-Forge-2.0.7.jar"
+  },
+  {
+   "path": "mods/balm-forge-1.20.1-7.3.44.jar",
+   "size": 561741,
+   "sha256": "ad11d968770bb1ce73377626b6f1dcd4ae6f8be1ef6f37cee9b872b8176aebd3",
+   "asset": "bd_0159_balm-forge-1.20.1-7.3.44.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0159_balm-forge-1.20.1-7.3.44.jar"
+  },
+  {
+   "path": "mods/bedspreads-forge-6.3.0+1.20.1.jar",
+   "size": 212376,
+   "sha256": "0fb15c6cba6202d6f842ffc719bb244a2fb19838f949974abeea44bd2afc8fe9",
+   "asset": "bd_0160_bedspreads-forge-6.3.0_1.20.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0160_bedspreads-forge-6.3.0_1.20.1.jar"
+  },
+  {
+   "path": "mods/better_climbing-forge-3.jar",
+   "size": 12199,
+   "sha256": "9874cd89bc411d42ae863ece554d53be1adc11f1ce7bdd9cfd5c967e5bb7d265",
+   "asset": "bd_0161_better_climbing-forge-3.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0161_better_climbing-forge-3.jar"
+  },
+  {
+   "path": "mods/betterarcheology-1.2.1-1.20.1.jar",
+   "size": 982838,
+   "sha256": "4180f72ec4b69690ec160ac50e48c087f0fe7c98681dcd1f70d82ed5cbfeec9e",
+   "asset": "bd_0162_betterarcheology-1.2.1-1.20.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0162_betterarcheology-1.2.1-1.20.1.jar"
+  },
+  {
+   "path": "mods/betterbiomereblend-1.5.3.jar",
+   "size": 226772,
+   "sha256": "76118a2916c342ae6926e22a0e697797b30a01a4850c9e2553d8c17652fd6809",
+   "asset": "bd_0163_betterbiomereblend-1.5.3.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0163_betterbiomereblend-1.5.3.jar"
+  },
+  {
+   "path": "mods/bettercombat-forge-1.8.6+1.20.1.jar",
+   "size": 1050118,
+   "sha256": "e147e13732e0fac83aee209487fdeb10a03e52c33e1b1439dbce01a80f3e8dbb",
+   "asset": "bd_0164_bettercombat-forge-1.8.6_1.20.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0164_bettercombat-forge-1.8.6_1.20.1.jar"
+  },
+  {
+   "path": "mods/betterdays-1.20.1-3.3.4.5-FORGE.jar",
+   "size": 543969,
+   "sha256": "68c33189d70e82fa9a1720cc43aa866dbfec1be0ac5b3b0ce7d7c334f52b1fe3",
+   "asset": "bd_0165_betterdays-1.20.1-3.3.4.5-FORGE.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0165_betterdays-1.20.1-3.3.4.5-FORGE.jar"
+  },
+  {
+   "path": "mods/betterendcities-1.0.0-1.20.1.jar",
+   "size": 81018,
+   "sha256": "162853b270c7b47395704025f7e4e6ff2983c3e19fc6a806f0fc04ab6e422a29",
+   "asset": "bd_0166_betterendcities-1.0.0-1.20.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0166_betterendcities-1.0.0-1.20.1.jar"
+  },
+  {
+   "path": "mods/betterfpsdist-1.20.1-6.0.jar",
+   "size": 19917,
+   "sha256": "0fa8855bcdc67962f109a096381107f58917faa64c61dd99b32ae0e738aae4f7",
+   "asset": "bd_0167_betterfpsdist-1.20.1-6.0.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0167_betterfpsdist-1.20.1-6.0.jar"
+  },
+  {
+   "path": "mods/beyond_better_combat_compat-1.0.0.jar",
+   "size": 216156,
+   "sha256": "b19694a60f32d7cacb376b288aa6f6f5abd704d21155c3a8bbf6307aca8b329f",
+   "asset": "bd_0168_beyond_better_combat_compat-1.0.0.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0168_beyond_better_combat_compat-1.0.0.jar"
+  },
+  {
+   "path": "mods/bigger_vanilla_trees-forge-1.20-1.0.jar",
+   "size": 86596,
+   "sha256": "2303caa59387709d4779a2505fc448ca06da95756e9db1c9ba8a7428106f50d7",
+   "asset": "bd_0169_bigger_vanilla_trees-forge-1.20-1.0.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0169_bigger_vanilla_trees-forge-1.20-1.0.jar"
+  },
+  {
+   "path": "mods/biomemakeover-FORGE-1.20.1-1.11.4.jar",
+   "size": 6780712,
+   "sha256": "c5fac704fce2faa3f5e38e6fbe32d6e375806de946d6e387562a7f1fbc240d3b",
+   "asset": "bd_0170_biomemakeover-FORGE-1.20.1-1.11.4.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0170_biomemakeover-FORGE-1.20.1-1.11.4.jar"
+  },
+  {
+   "path": "mods/blazegear-1.4.8.jar",
+   "size": 127158,
+   "sha256": "8cb4394b275f07d46d693aca44716e84e410b1e66277105cd7e0d8782009bc7f",
+   "asset": "bd_0171_blazegear-1.4.8.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0171_blazegear-1.4.8.jar"
+  },
+  {
+   "path": "mods/blossom.jar",
+   "size": 7029,
+   "sha256": "3efdc9164f3bed6756bcc40fd14f087784ce4ad600445116f1f286008765425a",
+   "asset": "bd_0172_blossom.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0172_blossom.jar"
+  },
+  {
+   "path": "mods/blueprint-1.20.1-7.1.5.jar",
+   "size": 1160817,
+   "sha256": "ab6782901ffb7b08b86325897fb3a2194e0fb1a346af316d74707101c36afb9f",
+   "asset": "bd_0173_blueprint-1.20.1-7.1.5.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0173_blueprint-1.20.1-7.1.5.jar"
+  },
+  {
+   "path": "mods/blur-forge-3.1.1.jar",
+   "size": 177259,
+   "sha256": "7ab7248ecfc0fa9cf2e6dd7530732263e580d7a794a6ba999366af345e7c8e71",
+   "asset": "bd_0174_blur-forge-3.1.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0174_blur-forge-3.1.1.jar"
+  },
+  {
+   "path": "mods/bmfixer-1.1.0.jar",
+   "size": 6224,
+   "sha256": "58865d6092b17cb6aa5734a1ed5c7d9e74fe4f6afefa668d3b6b0eed378ad16f",
+   "asset": "bd_0175_bmfixer-1.1.0.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0175_bmfixer-1.1.0.jar"
+  },
+  {
+   "path": "mods/born_in_chaos_[Forge]1.20.1_1.7.5.jar",
+   "size": 11839865,
+   "sha256": "9f242f4f3330f3d0d985f5f3ce9a92fe09016ff9c6162252f201d17009b28d7d",
+   "asset": "bd_0176_born_in_chaos__Forge_1.20.1_1.7.5.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0176_born_in_chaos__Forge_1.20.1_1.7.5.jar"
+  },
+  {
+   "path": "mods/bowinfinityfix-1.20.x-forge-2.6.0.jar",
+   "size": 5752,
+   "sha256": "a4ca1659fe31477b54e4741a6639e0b930043718a29870e94f59fcb27a46948c",
+   "asset": "bd_0177_bowinfinityfix-1.20.x-forge-2.6.0.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0177_bowinfinityfix-1.20.x-forge-2.6.0.jar"
+  },
+  {
+   "path": "mods/bygonenether-1.3.2-1.20.x.jar",
+   "size": 7642613,
+   "sha256": "6518399a2bf81f85488571203a2f3589a0aac976fd0c34364489b7c356000bad",
+   "asset": "bd_0178_bygonenether-1.3.2-1.20.x.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0178_bygonenether-1.3.2-1.20.x.jar"
+  },
+  {
+   "path": "mods/caelus-forge-3.2.0+1.20.1.jar",
+   "size": 40125,
+   "sha256": "37495445e79df8b30a3a038a0051f3c8aa8447f91a9d0aa0d20baef69dda9368",
+   "asset": "bd_0179_caelus-forge-3.2.0_1.20.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0179_caelus-forge-3.2.0_1.20.1.jar"
+  },
+  {
+   "path": "mods/carryon-forge-1.20.1-2.1.2.7.jar",
+   "size": 439457,
+   "sha256": "d7470921fc5ff988788d43409083f62478aecc91f4b81d7e6b63c80c933d4613",
+   "asset": "bd_0180_carryon-forge-1.20.1-2.1.2.7.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0180_carryon-forge-1.20.1-2.1.2.7.jar"
+  },
+  {
+   "path": "mods/caverns_and_chasms-1.20.1-2.1.3.jar",
+   "size": 38734591,
+   "sha256": "27c08a8d0b146b8e20c1ff87b26d7264db20531e680bc1395978f267b6e3b69f",
+   "asset": "bd_0181_caverns_and_chasms-1.20.1-2.1.3.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0181_caverns_and_chasms-1.20.1-2.1.3.jar"
+  },
+  {
+   "path": "mods/celestisynth-1.20.1-1.3.4-all.jar",
+   "size": 2664860,
+   "sha256": "d16e4bda6f2f493364d36026905dfcdaf4f042f12b919fa7c04c6030c09000b7",
+   "asset": "bd_0182_celestisynth-1.20.1-1.3.4-all.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0182_celestisynth-1.20.1-1.3.4-all.jar"
+  },
+  {
+   "path": "mods/charmofundying-forge-6.5.0+1.20.1.jar",
+   "size": 169487,
+   "sha256": "9e0dc303fe2b96db0707487bff0e1cb1173d4e54367364130655c25f2c219f2f",
+   "asset": "bd_0183_charmofundying-forge-6.5.0_1.20.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0183_charmofundying-forge-6.5.0_1.20.1.jar"
+  },
+  {
+   "path": "mods/chat_heads-0.15.7-forge-1.20.jar",
+   "size": 724902,
+   "sha256": "1cfed5826ca81787618dde3d8e52fdf06068a76712d45327ec36046229f955e7",
+   "asset": "bd_0184_chat_heads-0.15.7-forge-1.20.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0184_chat_heads-0.15.7-forge-1.20.jar"
+  },
+  {
+   "path": "mods/chefs-delight-1.0.5-forge-1.20.1.jar",
+   "size": 104288,
+   "sha256": "18742969bb3efdc2ed67bb8b5915453a38c9b7a477abce38afa915729a76723f",
+   "asset": "bd_0185_chefs-delight-1.0.5-forge-1.20.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0185_chefs-delight-1.0.5-forge-1.20.1.jar"
+  },
+  {
+   "path": "mods/cherishedworlds-forge-6.1.7+1.20.1.jar",
+   "size": 60956,
+   "sha256": "d9717f9a57562784b704764c2b040f14db68f12ef3fa17f66e4a02346f37dddd",
+   "asset": "bd_0186_cherishedworlds-forge-6.1.7_1.20.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0186_cherishedworlds-forge-6.1.7_1.20.1.jar"
+  },
+  {
+   "path": "mods/chunksending-1.20.1-4.1.jar",
+   "size": 30073,
+   "sha256": "20d958f89aa000bf5b931ad6e61953e675184ede3820f3a3ec28082e8c479636",
+   "asset": "bd_0187_chunksending-1.20.1-4.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0187_chunksending-1.20.1-4.1.jar"
+  },
+  {
+   "path": "mods/cinematiccataclysm-1.0.1-1.20.1.jar",
+   "size": 700109,
+   "sha256": "2bd504cd4fa0d1cd8981d4e4f26a37a8bb0e900b8011b3cbb0ec048f824eb139",
+   "asset": "bd_0188_cinematiccataclysm-1.0.1-1.20.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0188_cinematiccataclysm-1.0.1-1.20.1.jar"
+  },
+  {
+   "path": "mods/citadel-2.6.3-1.20.1.jar",
+   "size": 3185275,
+   "sha256": "56c7ab87348a5292583aac787b6cf11b5193e77f02af1d17ea75a96f8640b3ce",
+   "asset": "bd_0189_citadel-2.6.3-1.20.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0189_citadel-2.6.3-1.20.1.jar"
+  },
+  {
+   "path": "mods/cleanswing-1.20-1.8.jar",
+   "size": 8305,
+   "sha256": "beb67f1af48b8ba77a8de1a48ea08d97a520a32b490bb4fd9a0da1dfd485a699",
+   "asset": "bd_0190_cleanswing-1.20-1.8.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0190_cleanswing-1.20-1.8.jar"
+  },
+  {
+   "path": "mods/clickadv-1.20.1-3.9.jar",
+   "size": 17798,
+   "sha256": "be89c67538440573871f3c1955a0d511129cc643c8e3f41df9485af26a03abd1",
+   "asset": "bd_0191_clickadv-1.20.1-3.9.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0191_clickadv-1.20.1-3.9.jar"
+  },
+  {
+   "path": "mods/clientcrafting-1.20.1-2.1.jar",
+   "size": 7726,
+   "sha256": "2d2c37816343d390f02235086095a10a9a56949fd4346da39c1fca301d32a51f",
+   "asset": "bd_0192_clientcrafting-1.20.1-2.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0192_clientcrafting-1.20.1-2.1.jar"
+  },
+  {
+   "path": "mods/cloth-config-11.1.136-forge.jar",
+   "size": 1181413,
+   "sha256": "1e895e85cf5b1e1905ef3178ec155c8badfe22a1577b92c09143a5aa1f4ce0f2",
+   "asset": "bd_0193_cloth-config-11.1.136-forge.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0193_cloth-config-11.1.136-forge.jar"
+  },
+  {
+   "path": "mods/cobweb-forge-1.20.1-1.0.1.jar",
+   "size": 87042,
+   "sha256": "93771b365320a08d0516633afb210f36f5aa20c0906dc4f1ead394250f660736",
+   "asset": "bd_0194_cobweb-forge-1.20.1-1.0.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0194_cobweb-forge-1.20.1-1.0.1.jar"
+  },
+  {
+   "path": "mods/codxlib-1.6.1-forge+1.20.1.jar",
+   "size": 187272,
+   "sha256": "d5d9d68579500c8874d7349ba849e026a0c7106f30e4a62d9615d964e9dedf38",
+   "asset": "bd_0195_codxlib-1.6.1-forge_1.20.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0195_codxlib-1.6.1-forge_1.20.1.jar"
+  },
+  {
+   "path": "mods/collective-1.20.1-8.88.jar",
+   "size": 1131599,
+   "sha256": "3aee63a5c09252bf5ac05bcba66ad91fbbd2ec2ef9fce6456ef5f339115f7b0a",
+   "asset": "bd_0196_collective-1.20.1-8.88.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0196_collective-1.20.1-8.88.jar"
+  },
+  {
+   "path": "mods/colorwheel-forge-1.3.2-mc1.20.1.jar",
+   "size": 1143606,
+   "sha256": "a6c949775f1d51414bbeaee6330a1a4a783829c4fc628a08f417f064b77492d4",
+   "asset": "bd_0197_colorwheel-forge-1.3.2-mc1.20.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0197_colorwheel-forge-1.3.2-mc1.20.1.jar"
+  },
+  {
+   "path": "mods/colorwheel_patcher-forge-1.0.5+mc1.20.1.jar",
+   "size": 210838,
+   "sha256": "77cf4d1602af673cd427dfbb21d359859ea10abcf2bff46da2602535a24e5c63",
+   "asset": "bd_0198_colorwheel_patcher-forge-1.0.5_mc1.20.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0198_colorwheel_patcher-forge-1.0.5_mc1.20.1.jar"
+  },
+  {
+   "path": "mods/combatroll-forge-1.3.3+1.20.1.jar",
+   "size": 217962,
+   "sha256": "e20a4693ff734e5c61dc3fcc32e77c6b850722f2e208728e8643e279d6085b30",
+   "asset": "bd_0199_combatroll-forge-1.3.3_1.20.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0199_combatroll-forge-1.3.3_1.20.1.jar"
+  },
+  {
+   "path": "mods/configuration-forge-3.1.1-1.20.1.jar",
+   "size": 439726,
+   "sha256": "319317ef16f9d2110217eea9be36b44630c7735b52a4b264aa7f076f1a8fb39b",
+   "asset": "bd_0200_configuration-forge-3.1.1-1.20.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0200_configuration-forge-3.1.1-1.20.1.jar"
+  },
+  {
+   "path": "mods/configured-forge-1.20.1-2.2.3.jar",
+   "size": 418929,
+   "sha256": "05dceddd57825f911135c929504ef320b75953d05e7dc918dba58a0574e5315f",
+   "asset": "bd_0201_configured-forge-1.20.1-2.2.3.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0201_configured-forge-1.20.1-2.2.3.jar"
+  },
+  {
+   "path": "mods/connectivity-1.20.1-7.7.jar",
+   "size": 122337,
+   "sha256": "c77023b250e6d7227b8c1ca92c8dd071a0d98ceadf62cfd9736cdc0eb153b4f8",
+   "asset": "bd_0202_connectivity-1.20.1-7.7.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0202_connectivity-1.20.1-7.7.jar"
+  },
+  {
+   "path": "mods/coolrain-1.20.1-Forge-1.0.3.jar",
+   "size": 4154428,
+   "sha256": "a8183b429b7a15b876b83256ab7a5038175936f7074f0ff78535016f49b18a2e",
+   "asset": "bd_0203_coolrain-1.20.1-Forge-1.0.3.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0203_coolrain-1.20.1-Forge-1.0.3.jar"
+  },
+  {
+   "path": "mods/copycats-3.0.10+mc.1.20.1-forge.jar",
+   "size": 2003713,
+   "sha256": "684a7a65a576d84bee4250b3cc10ddcaa66958cee05b541b1cd99df8bdc0185e",
+   "asset": "bd_0204_copycats-3.0.10_mc.1.20.1-forge.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0204_copycats-3.0.10_mc.1.20.1-forge.jar"
+  },
+  {
+   "path": "mods/coroutil-forge-1.20.1-1.3.7.jar",
+   "size": 64187,
+   "sha256": "11448808a42c17425cf2ea39701841008683d6ad6e2838a34eef0253251a870f",
+   "asset": "bd_0205_coroutil-forge-1.20.1-1.3.7.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0205_coroutil-forge-1.20.1-1.3.7.jar"
+  },
+  {
+   "path": "mods/corpse-forge-1.20.1-1.0.23.jar",
+   "size": 245644,
+   "sha256": "8d77c5fc8dc981c750a8e66d4665f055457f748f0ce49a303d9bc50347bdbf7c",
+   "asset": "bd_0206_corpse-forge-1.20.1-1.0.23.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0206_corpse-forge-1.20.1-1.0.23.jar"
+  },
+  {
+   "path": "mods/corpsecurioscompat-1.20.1-Forge-3.1.3.jar",
+   "size": 23655,
+   "sha256": "fd2cb6cf0dc5b66316c265e54e9681883f33d52427e04aded9bf4ef6c20b9fa3",
+   "asset": "bd_0207_corpsecurioscompat-1.20.1-Forge-3.1.3.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0207_corpsecurioscompat-1.20.1-Forge-3.1.3.jar"
+  },
+  {
+   "path": "mods/cosmeticarmorreworked-1.20.1-v1a.jar",
+   "size": 88752,
+   "sha256": "c790e8671625b05ec0aa19272e0ea74ea95619f953e3c6f39a6736af0d386804",
+   "asset": "bd_0208_cosmeticarmorreworked-1.20.1-v1a.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0208_cosmeticarmorreworked-1.20.1-v1a.jar"
+  },
+  {
+   "path": "mods/cosmeticcorpsecompat-1.19.x-1.20.x-Forge-1.0.0.jar",
+   "size": 9595,
+   "sha256": "21bdce92f3fecbf6c07efd70b3ff81f8d74eb02b14030b9a405b18c7da34d5cd",
+   "asset": "bd_0209_cosmeticcorpsecompat-1.19.x-1.20.x-Forge-1.0.0.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0209_cosmeticcorpsecompat-1.19.x-1.20.x-Forge-1.0.0.jar"
+  },
+  {
+   "path": "mods/crashexploitfixer-forge-2.0.0+1.20.4-all-srg.jar",
+   "size": 1329029,
+   "sha256": "3685a6eddebe66e25cabe0a96bdbe32031b0d3f21702ee9051d350c63833d09d",
+   "asset": "bd_0210_crashexploitfixer-forge-2.0.0_1.20.4-all-srg.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0210_crashexploitfixer-forge-2.0.0_1.20.4-all-srg.jar"
+  },
+  {
+   "path": "mods/create-1.20.1-6.0.8.jar",
+   "size": 19170905,
+   "sha256": "6fbb910c367dbce8e4fc7e5bf64b6edd4de980906ed00af8e47e4af843c0d9b0",
+   "asset": "bd_0211_create-1.20.1-6.0.8.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0211_create-1.20.1-6.0.8.jar"
+  },
+  {
+   "path": "mods/create-stuff-additions1.20.1_v2.1.2.jar",
+   "size": 1358197,
+   "sha256": "65d60a6bb7a53629af094260046a64e5c76a7950824fd4a3797fc07b1f01cd7e",
+   "asset": "bd_0212_create-stuff-additions1.20.1_v2.1.2.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0212_create-stuff-additions1.20.1_v2.1.2.jar"
+  },
+  {
+   "path": "mods/create_6_0_8_backported_fixes-1.1.0.jar",
+   "size": 6835,
+   "sha256": "e4834d5ed8462820281ef354a58e3cd4aad116694e8b885c7aa961bfe10180ea",
+   "asset": "bd_0213_create_6_0_8_backported_fixes-1.1.0.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0213_create_6_0_8_backported_fixes-1.1.0.jar"
+  },
+  {
+   "path": "mods/create_alexscaves_compat-1.20.1-1.6.2.jar",
+   "size": 782071,
+   "sha256": "03c420c1fc93e25aa0816e86ddb7a337c8df3206ec28eccff9c77541d51e6efb",
+   "asset": "bd_0214_create_alexscaves_compat-1.20.1-1.6.2.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0214_create_alexscaves_compat-1.20.1-1.6.2.jar"
+  },
+  {
+   "path": "mods/create_enchantment_industry-1.4.1-for-create-6.0.8.jar",
+   "size": 503399,
+   "sha256": "7f7889ba19518e16221b410ae4e1e9fba4c4ee1acaae85c5a3c4b866c97e6198",
+   "asset": "bd_0215_create_enchantment_industry-1.4.1-for-create-6.0.8.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0215_create_enchantment_industry-1.4.1-for-create-6.0.8.jar"
+  },
+  {
+   "path": "mods/create_oxidized-0.1.2.jar",
+   "size": 116477,
+   "sha256": "59df1e99be7ea31aa9623edbd911d67cfc444075ee76706c7fd5451fb7eaebce",
+   "asset": "bd_0216_create_oxidized-0.1.2.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0216_create_oxidized-0.1.2.jar"
+  },
+  {
+   "path": "mods/create_recycle_1.0.2_forge_1.20.1.jar",
+   "size": 89302,
+   "sha256": "dbdf418ae63f929600784db71310ed80c7e7c30a60d1f3467dccb2a9d81caa52",
+   "asset": "bd_0217_create_recycle_1.0.2_forge_1.20.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0217_create_recycle_1.0.2_forge_1.20.1.jar"
+  },
+  {
+   "path": "mods/create_ultimate_factory-2.2.4-forge-1.20.1.jar",
+   "size": 234456,
+   "sha256": "11ba77c4739666c0f3d71ad0bdd5e77f7d460abf1c93de300fb6d8de35478a89",
+   "asset": "bd_0218_create_ultimate_factory-2.2.4-forge-1.20.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0218_create_ultimate_factory-2.2.4-forge-1.20.1.jar"
+  },
+  {
+   "path": "mods/create_waystones_recipes-2.0.1.b.jar",
+   "size": 117028,
+   "sha256": "bf0179c4597f6c4819ae846f3ad5a30ce164415c67b17759a807c1878921424e",
+   "asset": "bd_0219_create_waystones_recipes-2.0.1.b.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0219_create_waystones_recipes-2.0.1.b.jar"
+  },
+  {
+   "path": "mods/createbetterfps-1.20.1-1.1.3.jar",
+   "size": 25211,
+   "sha256": "da6cffea14d931d60226233428a01b9532367a8080176247e27c1f0d781ddf51",
+   "asset": "bd_0220_createbetterfps-1.20.1-1.1.3.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0220_createbetterfps-1.20.1-1.1.3.jar"
+  },
+  {
+   "path": "mods/createcobblestone-1.5.1+forge-1.20.1-161.jar",
+   "size": 568076,
+   "sha256": "fb6efe1023af75e9ea64705052b67dcf66f8faba15a2da754f38a70f83aba124",
+   "asset": "bd_0221_createcobblestone-1.5.1_forge-1.20.1-161.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0221_createcobblestone-1.5.1_forge-1.20.1-161.jar"
+  },
+  {
+   "path": "mods/creeperoverhaul-3.0.2-forge.jar",
+   "size": 1456860,
+   "sha256": "212eb2a2d767f54fbfbac2336c63fe2bd1aae4d827ab358da329a746358b6dd9",
+   "asset": "bd_0222_creeperoverhaul-3.0.2-forge.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0222_creeperoverhaul-3.0.2-forge.jar"
+  },
+  {
+   "path": "mods/cristellib-1.1.6-forge.jar",
+   "size": 431318,
+   "sha256": "3856ad565ea45d6189452d813e2f021b365b686d3b1adae5f747c56a1e535d9f",
+   "asset": "bd_0223_cristellib-1.1.6-forge.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0223_cristellib-1.1.6-forge.jar"
+  },
+  {
+   "path": "mods/crittersandcompanions-forge-1.20.1-2.7.1.jar",
+   "size": 2115160,
+   "sha256": "468bdf80d5a38bd1389be28c39ed0016d62078bd81f82577f1dbd54aae672c33",
+   "asset": "bd_0224_crittersandcompanions-forge-1.20.1-2.7.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0224_crittersandcompanions-forge-1.20.1-2.7.1.jar"
+  },
+  {
+   "path": "mods/cupboard-1.20.1-4.2.jar",
+   "size": 33422,
+   "sha256": "6a384b880c2429e017f83657438e1fc00d091592cc2860d6d2986094bac5d48f",
+   "asset": "bd_0225_cupboard-1.20.1-4.2.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0225_cupboard-1.20.1-4.2.jar"
+  },
+  {
+   "path": "mods/curios-forge-5.14.1+1.20.1.jar",
+   "size": 398066,
+   "sha256": "1e817919a35b37cf30524aaec73f0ca5130452f23f168f844854df282eb8e51f",
+   "asset": "bd_0226_curios-forge-5.14.1_1.20.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0226_curios-forge-5.14.1_1.20.1.jar"
+  },
+  {
+   "path": "mods/curious_armor_stands-1.20-5.1.0.jar",
+   "size": 12526,
+   "sha256": "11cbe8d6e888ee085dad2f59d87373f3588f5fbcb7f25f879f361128694f1ed6",
+   "asset": "bd_0227_curious_armor_stands-1.20-5.1.0.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0227_curious_armor_stands-1.20-5.1.0.jar"
+  },
+  {
+   "path": "mods/curiouslanterns-1.20.1-1.3.7.jar",
+   "size": 35886,
+   "sha256": "41231ccafb467b76fcf1ddd163925e66366844b190d72d4d36c7133903a25f92",
+   "asset": "bd_0228_curiouslanterns-1.20.1-1.3.7.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0228_curiouslanterns-1.20.1-1.3.7.jar"
+  },
+  {
+   "path": "mods/customcredits-1.20.1-2.1.jar",
+   "size": 52433,
+   "sha256": "d2e910b6b86f3aec1b32f900be071c4ef04e931a5a5468727057f6cd056157a2",
+   "asset": "bd_0229_customcredits-1.20.1-2.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0229_customcredits-1.20.1-2.1.jar"
+  },
+  {
+   "path": "mods/customvillagertrades-forge-20.25.0.jar",
+   "size": 55863,
+   "sha256": "fcf5646ff6f65c7d67eb9be0901724f4f2055d35dad1f015395986050c01b7d0",
+   "asset": "bd_0230_customvillagertrades-forge-20.25.0.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0230_customvillagertrades-forge-20.25.0.jar"
+  },
+  {
+   "path": "mods/decorative_blocks-forge-1.20.1-4.1.3.jar",
+   "size": 573928,
+   "sha256": "19bc47b32258dd703b808f76e7b89da1746ecddaec4ad2bd5eaa356c0d2b3d87",
+   "asset": "bd_0231_decorative_blocks-forge-1.20.1-4.1.3.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0231_decorative_blocks-forge-1.20.1-4.1.3.jar"
+  },
+  {
+   "path": "mods/deeperdarker-forge-1.20.1-1.3.3.jar",
+   "size": 17844266,
+   "sha256": "d07dc6155e0b751c7d1ec26dabb7284a41798c85e48b0d809fd1254e489ed455",
+   "asset": "bd_0232_deeperdarker-forge-1.20.1-1.3.3.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0232_deeperdarker-forge-1.20.1-1.3.3.jar"
+  },
+  {
+   "path": "mods/defaultoptions-forge-1.20.1-18.0.5.jar",
+   "size": 101393,
+   "sha256": "28a34106f7dc91015bc202924593e7a375c9d4dd2681aec58f5abd06fa5eaeee",
+   "asset": "bd_0233_defaultoptions-forge-1.20.1-18.0.5.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0233_defaultoptions-forge-1.20.1-18.0.5.jar"
+  },
+  {
+   "path": "mods/deltaboxlib-forge-2.2.0+1.20.1.jar",
+   "size": 804529,
+   "sha256": "610ea0d84d7f97c1c9a2ca7b2090214198f099e64e70006e2afc0ddf1f709cc0",
+   "asset": "bd_0234_deltaboxlib-forge-2.2.0_1.20.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0234_deltaboxlib-forge-2.2.0_1.20.1.jar"
+  },
+  {
+   "path": "mods/diet-forge-2.1.1+1.20.1.jar",
+   "size": 368483,
+   "sha256": "2e3b631cd9773996c7eaefe3c1cd086045b9b9a193a8e4ab29cc8e64d937e5bd",
+   "asset": "bd_0235_diet-forge-2.1.1_1.20.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0235_diet-forge-2.1.1_1.20.1.jar"
+  },
+  {
+   "path": "mods/do_a_barrel_roll-forge-3.5.6+1.20.1.jar",
+   "size": 625488,
+   "sha256": "71ffc54d3f1fbe9497cf7b398c79a2724c60f7b06809941e9ded0888587347af",
+   "asset": "bd_0236_do_a_barrel_roll-forge-3.5.6_1.20.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0236_do_a_barrel_roll-forge-3.5.6_1.20.1.jar"
+  },
+  {
+   "path": "mods/domesticationinnovation-1.7.1-1.20.1.jar",
+   "size": 853614,
+   "sha256": "00f20efea12ea981b8d75e257a136c08e0c00c324554e69cf20193376c942e97",
+   "asset": "bd_0237_domesticationinnovation-1.7.1-1.20.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0237_domesticationinnovation-1.7.1-1.20.1.jar"
+  },
+  {
+   "path": "mods/doubledoors-1.20.1-7.5.jar",
+   "size": 51871,
+   "sha256": "3159c6d8e7a01193026938d6e46750e7fc256f7b69805dfe95db22fa676464ad",
+   "asset": "bd_0238_doubledoors-1.20.1-7.5.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0238_doubledoors-1.20.1-7.5.jar"
+  },
+  {
+   "path": "mods/dragonfight-1.20.1-5.1.jar",
+   "size": 41260,
+   "sha256": "1b7f25ef659ab55b79b6cd98e6363e37d1bee62ab88feb52753573396f7a8d37",
+   "asset": "bd_0239_dragonfight-1.20.1-5.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0239_dragonfight-1.20.1-5.1.jar"
+  },
+  {
+   "path": "mods/drippyloadingscreen_forge_3.1.0_MC_1.20.1.jar",
+   "size": 285003,
+   "sha256": "5dc8087df6d6d8849fe1df5a6a342268a6986731ee801cb46a58d725d9e1e204",
+   "asset": "bd_0240_drippyloadingscreen_forge_3.1.0_MC_1.20.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0240_drippyloadingscreen_forge_3.1.0_MC_1.20.1.jar"
+  },
+  {
+   "path": "mods/dummmmmmy-1.20-2.0.9.jar",
+   "size": 363044,
+   "sha256": "bfbda7e454cd2cc547578208b3c42a2526a2615b155c76952f6981ba3da0fe89",
+   "asset": "bd_0241_dummmmmmy-1.20-2.0.9.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0241_dummmmmmy-1.20-2.0.9.jar"
+  },
+  {
+   "path": "mods/dynamiccrosshair-9.10+1.20.1-forge.jar",
+   "size": 879924,
+   "sha256": "b15287651f9360f9b0180600b8e9a168b1b7c091de5073726087fd8b483c90bd",
+   "asset": "bd_0242_dynamiccrosshair-9.10_1.20.1-forge.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0242_dynamiccrosshair-9.10_1.20.1-forge.jar"
+  },
+  {
+   "path": "mods/easyelytratakeoff-1.20.1-5.0.jar",
+   "size": 31021,
+   "sha256": "d232909c24d6ed7bb954245abbd4f31c3c2f4871d218f317082e9599d653d108",
+   "asset": "bd_0243_easyelytratakeoff-1.20.1-5.0.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0243_easyelytratakeoff-1.20.1-5.0.jar"
+  },
+  {
+   "path": "mods/eatinganimation-1.20.1-5.1.0.jar",
+   "size": 294792,
+   "sha256": "506ffc2e2bcc5709c8121382c5d0428ca642ceaeebe2a9169c9b0475a83c657c",
+   "asset": "bd_0244_eatinganimation-1.20.1-5.1.0.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0244_eatinganimation-1.20.1-5.1.0.jar"
+  },
+  {
+   "path": "mods/ecologics-forge-1.20.1-2.2.7.jar",
+   "size": 1865435,
+   "sha256": "1d9f7d1f460c1550fc67687c71881f567e6e0f66bb852156e44580e880fe97f6",
+   "asset": "bd_0245_ecologics-forge-1.20.1-2.2.7.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0245_ecologics-forge-1.20.1-2.2.7.jar"
+  },
+  {
+   "path": "mods/eeeabsmobs-1.20.1-0.98.1.jar",
+   "size": 29425926,
+   "sha256": "a569163ee5a7c77c8dc537a1c11c87e5b0f58ddaddbe1ddf59e123c7101b7b1c",
+   "asset": "bd_0246_eeeabsmobs-1.20.1-0.98.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0246_eeeabsmobs-1.20.1-0.98.1.jar"
+  },
+  {
+   "path": "mods/eeeabsmobs_bossbars-1.0.1-forge-1.20.1.jar",
+   "size": 659062,
+   "sha256": "8000fa203b395a58bf5e5f14f1d5c25ad37e101fc0a25729fc9e67aaa42c99dd",
+   "asset": "bd_0247_eeeabsmobs_bossbars-1.0.1-forge-1.20.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0247_eeeabsmobs_bossbars-1.0.1-forge-1.20.1.jar"
+  },
+  {
+   "path": "mods/elytraslot-forge-6.4.4+1.20.1.jar",
+   "size": 100660,
+   "sha256": "f96c26e7ac9e2dade0aa04f71b9f8708a2b7af92b9cc691103ae32c62764e6ab",
+   "asset": "bd_0248_elytraslot-forge-6.4.4_1.20.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0248_elytraslot-forge-6.4.4_1.20.1.jar"
+  },
+  {
+   "path": "mods/embeddium-0.3.31+mc1.20.1.jar",
+   "size": 1320675,
+   "sha256": "eed3d1325f2acc2fd4e69bb495e5ccb91d962126ac5330f0582ebc2a3daf47fb",
+   "asset": "bd_0249_embeddium-0.3.31_mc1.20.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0249_embeddium-0.3.31_mc1.20.1.jar"
+  },
+  {
+   "path": "mods/emberstextapi-forge-1.20.1-3.0.5-all.jar",
+   "size": 5084464,
+   "sha256": "985a85afb1e6b27b1b59f8c6691e85b2fc4ae4ed6aae0a9e1cc728771308da2a",
+   "asset": "bd_0250_emberstextapi-forge-1.20.1-3.0.5-all.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0250_emberstextapi-forge-1.20.1-3.0.5-all.jar"
+  },
+  {
+   "path": "mods/enchantmentblacklist-1.0.jar",
+   "size": 23211,
+   "sha256": "40aa77e8d6dd4a15dae95e1a9961d590f932579bb00934c7ba0dd7ce6b504465",
+   "asset": "bd_0251_enchantmentblacklist-1.0.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0251_enchantmentblacklist-1.0.jar"
+  },
+  {
+   "path": "mods/ender_dragon_loot-1.20.1.jar",
+   "size": 95526,
+   "sha256": "0799393f95530b30c5af425071185a0ab5761b3dada4f217f0d246f4e449b872",
+   "asset": "bd_0252_ender_dragon_loot-1.20.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0252_ender_dragon_loot-1.20.1.jar"
+  },
+  {
+   "path": "mods/endermanoverhaul-forge-1.20.1-1.0.4.jar",
+   "size": 1208062,
+   "sha256": "18f9f0bf3a9b4f77ad6913c28ccb927cde24f5d19524152cfe79ebb3dcccacc5",
+   "asset": "bd_0253_endermanoverhaul-forge-1.20.1-1.0.4.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0253_endermanoverhaul-forge-1.20.1-1.0.4.jar"
+  },
+  {
+   "path": "mods/endersdelight-1.1.4.jar",
+   "size": 192001,
+   "sha256": "68aefd85c9076c1ffbb404a9151c09ccb73a33d12e55e2585cbf6e5e442fbf81",
+   "asset": "bd_0254_endersdelight-1.1.4.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0254_endersdelight-1.1.4.jar"
+  },
+  {
+   "path": "mods/endrem_forge-5.3.3-R-1.20.1.jar",
+   "size": 889634,
+   "sha256": "19295ca4a798f2e813f359fa376f586bc57fadacd78b7e32440257f9f8bf2557",
+   "asset": "bd_0255_endrem_forge-5.3.3-R-1.20.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0255_endrem_forge-5.3.3-R-1.20.1.jar"
+  },
+  {
+   "path": "mods/enhanced_boss_bars-1.20.1-1.0.0.jar",
+   "size": 254629,
+   "sha256": "c86c6e909ec4731efaae4b97bb06d7d5a559794861c5805491ee0da0497c4877",
+   "asset": "bd_0256_enhanced_boss_bars-1.20.1-1.0.0.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0256_enhanced_boss_bars-1.20.1-1.0.0.jar"
+  },
+  {
+   "path": "mods/enhancedai-3.3.7.5.jar",
+   "size": 1387972,
+   "sha256": "d0299bf27bdb5f4fa6af1e8fb33b21277f1ba5613a811dd96aecb9f03e941069",
+   "asset": "bd_0257_enhancedai-3.3.7.5.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0257_enhancedai-3.3.7.5.jar"
+  },
+  {
+   "path": "mods/entity_model_features_forge_1.20.1-2.4.1.jar",
+   "size": 445642,
+   "sha256": "9bea926d834e8dd84eb9cb74cb6954c9b88d16a341941a0caecf7cc6656ad586",
+   "asset": "bd_0258_entity_model_features_forge_1.20.1-2.4.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0258_entity_model_features_forge_1.20.1-2.4.1.jar"
+  },
+  {
+   "path": "mods/entity_texture_features_forge_1.20.1-6.2.9.jar",
+   "size": 676887,
+   "sha256": "f4a4b89409c0f67a3eb3930e33334382b8166c5a90259a6e7fdf5df19c365c12",
+   "asset": "bd_0259_entity_texture_features_forge_1.20.1-6.2.9.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0259_entity_texture_features_forge_1.20.1-6.2.9.jar"
+  },
+  {
+   "path": "mods/entityculling-forge-1.12.2-mc1.20.1.jar",
+   "size": 1529393,
+   "sha256": "d82f6350b6e4b5ac48d4054ad5a54469ab14f019040e9053f38c192b4b1adc9d",
+   "asset": "bd_0260_entityculling-forge-1.12.2-mc1.20.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0260_entityculling-forge-1.12.2-mc1.20.1.jar"
+  },
+  {
+   "path": "mods/everycomp-1.20-2.9.20-forge.jar",
+   "size": 2844550,
+   "sha256": "6183dcb50cfed10b37d766a2cda409e31d9e9e9302acb3247f81d1ce08a8983d",
+   "asset": "bd_0261_everycomp-1.20-2.9.20-forge.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0261_everycomp-1.20-2.9.20-forge.jar"
+  },
+  {
+   "path": "mods/exlinecopperequipment-forge-1.20.1-v2.0.8.jar",
+   "size": 166503,
+   "sha256": "2371721b488d2b2627049f0197fe4b03452402df02f929a56b6276984e2b1e33",
+   "asset": "bd_0262_exlinecopperequipment-forge-1.20.1-v2.0.8.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0262_exlinecopperequipment-forge-1.20.1-v2.0.8.jar"
+  },
+  {
+   "path": "mods/explosiveenhancement-1.2.0.jar",
+   "size": 97476,
+   "sha256": "aea3fd8c2b2b8cbcf522ae47d392af67d3f60ded48d4ebf0270e2a99f85b431a",
+   "asset": "bd_0263_explosiveenhancement-1.2.0.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0263_explosiveenhancement-1.2.0.jar"
+  },
+  {
+   "path": "mods/extra_compat-1.5.25.jar",
+   "size": 594131,
+   "sha256": "50fb6382f3fd59d7995d732c5eeedbbf4f9a59813d7d23470ee97532a61ce1b9",
+   "asset": "bd_0264_extra_compat-1.5.25.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0264_extra_compat-1.5.25.jar"
+  },
+  {
+   "path": "mods/extrasounds-1.5.4+1.20.1-forge.jar",
+   "size": 534488,
+   "sha256": "931656ac7a6d95e2b9289e20f08c9d862b530705eaa523b7ca4c2c802b7ac15f",
+   "asset": "bd_0265_extrasounds-1.5.4_1.20.1-forge.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0265_extrasounds-1.5.4_1.20.1-forge.jar"
+  },
+  {
+   "path": "mods/fancymenu_forge_3.8.1_MC_1.20.1.jar",
+   "size": 4472193,
+   "sha256": "ba1ddf0f61def8ea87e7757ebb45f1390e1da0f7ebce1aff299b0a169b045858",
+   "asset": "bd_0266_fancymenu_forge_3.8.1_MC_1.20.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0266_fancymenu_forge_3.8.1_MC_1.20.1.jar"
+  },
+  {
+   "path": "mods/farsight-1.20.1-5.8.jar",
+   "size": 32863,
+   "sha256": "7d1de17e7c144df2a26ea0f6ec7e679ea2d290e8afa843452dac22ee20de1d49",
+   "asset": "bd_0267_farsight-1.20.1-5.8.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0267_farsight-1.20.1-5.8.jar"
+  },
+  {
+   "path": "mods/fast-ip-ping-v1.0.12-mc1.20.4-forge.jar",
+   "size": 10409,
+   "sha256": "559115ba1031affa8733c89c4558f44cc97471210f28de7437270684b4242f7a",
+   "asset": "bd_0268_fast-ip-ping-v1.0.12-mc1.20.4-forge.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0268_fast-ip-ping-v1.0.12-mc1.20.4-forge.jar"
+  },
+  {
+   "path": "mods/fastasyncworldsave-1.20.1-2.6.jar",
+   "size": 14812,
+   "sha256": "31283f2d8ad9462cb9619cc1bd2e61afa24939b91dcf46c87d5495e3c61207f7",
+   "asset": "bd_0269_fastasyncworldsave-1.20.1-2.6.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0269_fastasyncworldsave-1.20.1-2.6.jar"
+  },
+  {
+   "path": "mods/fastpaintings-1.20-1.2.7.jar",
+   "size": 309400,
+   "sha256": "cb7e71c87abb53d9bf66836ff3a9036dde261594e25ecbe3e140fe3153ce4358",
+   "asset": "bd_0270_fastpaintings-1.20-1.2.7.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0270_fastpaintings-1.20-1.2.7.jar"
+  },
+  {
+   "path": "mods/fdlib-1.0.9-1.20.1.jar",
+   "size": 1647611,
+   "sha256": "27dc0b1bd0ec9fae0ab97ebeb09cc4d8cf16cdae7eae12d2e0e49c0264e0cd6b",
+   "asset": "bd_0271_fdlib-1.0.9-1.20.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0271_fdlib-1.0.9-1.20.1.jar"
+  },
+  {
+   "path": "mods/ferritecore-6.0.1-forge.jar",
+   "size": 123034,
+   "sha256": "9c2c9396a49e796d88497758caa4637d2bcbb433c318e2dd9cebcffbaf0f6c54",
+   "asset": "bd_0272_ferritecore-6.0.1-forge.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0272_ferritecore-6.0.1-forge.jar"
+  },
+  {
+   "path": "mods/feur_extension_fossil-1.20.1-forge.jar",
+   "size": 420363,
+   "sha256": "2a4b925b6aa728ec435a46461642a335db72de03302d0c07774fe21060f9f9c1",
+   "asset": "bd_0273_feur_extension_fossil-1.20.1-forge.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0273_feur_extension_fossil-1.20.1-forge.jar"
+  },
+  {
+   "path": "mods/firstperson-forge-2.5.0-mc1.20.1.jar",
+   "size": 519546,
+   "sha256": "9501727ae3f0eb1c12f7a0da554cadd332131afb68dd820952460acd6a28b5ae",
+   "asset": "bd_0274_firstperson-forge-2.5.0-mc1.20.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0274_firstperson-forge-2.5.0-mc1.20.1.jar"
+  },
+  {
+   "path": "mods/flerovium-forge-1.20.1-1.2.19-all.jar",
+   "size": 254081,
+   "sha256": "d61acdac6509bae8e5a962876cb623d451fd625eb105a16e020d160de5635b25",
+   "asset": "bd_0275_flerovium-forge-1.20.1-1.2.19-all.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0275_flerovium-forge-1.20.1-1.2.19-all.jar"
+  },
+  {
+   "path": "mods/footprintparticle-0.7.1+1.20.1-forge.jar",
+   "size": 73908,
+   "sha256": "906cf8ed2b9d4ca67170c36424d03ed0fb97071e11c5ae96949015148b151561",
+   "asset": "bd_0276_footprintparticle-0.7.1_1.20.1-forge.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0276_footprintparticle-0.7.1_1.20.1-forge.jar"
+  },
+  {
+   "path": "mods/forge-medievalend-1.0.1.jar",
+   "size": 169369,
+   "sha256": "f65d1a3defd3d9d56d498ee79b6eeda8ec91193e6c2f989581e23f8069f4499f",
+   "asset": "bd_0277_forge-medievalend-1.0.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0277_forge-medievalend-1.0.1.jar"
+  },
+  {
+   "path": "mods/forgivingvoid-forge-1.20.1-10.0.3.jar",
+   "size": 69739,
+   "sha256": "9f6cee0d586a5f756b60fc9584adc391328e9ad452c054d39ad8746d0c8a677f",
+   "asset": "bd_0278_forgivingvoid-forge-1.20.1-10.0.3.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0278_forgivingvoid-forge-1.20.1-10.0.3.jar"
+  },
+  {
+   "path": "mods/formations-1.0.4-forge-mc1.20.2.jar",
+   "size": 290100,
+   "sha256": "2386c12440e3464a38f300faaa52a9ce00d78d0cb70b0c8115d1148053095ac8",
+   "asset": "bd_0279_formations-1.0.4-forge-mc1.20.2.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0279_formations-1.0.4-forge-mc1.20.2.jar"
+  },
+  {
+   "path": "mods/formationsnether-1.0.5.jar",
+   "size": 942157,
+   "sha256": "bb40e34ccaca18d5796fce6f8484931c9002ff07bb0b9a7223d48d12e75948d9",
+   "asset": "bd_0280_formationsnether-1.0.5.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0280_formationsnether-1.0.5.jar"
+  },
+  {
+   "path": "mods/formationsoverworld-1.0.5-mc1.20.jar",
+   "size": 873590,
+   "sha256": "a20bb649f0b64d1fc0c8488c36b213887d0c54e87a8ee2c0588f617b12b2ce37",
+   "asset": "bd_0281_formationsoverworld-1.0.5-mc1.20.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0281_formationsoverworld-1.0.5-mc1.20.jar"
+  },
+  {
+   "path": "mods/fragmentum-5.3.0+1.20.1-forge.jar",
+   "size": 8597690,
+   "sha256": "8bac35d228f07cfbaf16a53415823d77ca2353b0caac00638699e1e5eeb08e78",
+   "asset": "bd_0282_fragmentum-5.3.0_1.20.1-forge.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0282_fragmentum-5.3.0_1.20.1-forge.jar"
+  },
+  {
+   "path": "mods/framework-forge-1.20.1-0.8.0.jar",
+   "size": 383868,
+   "sha256": "37c267f46d8b8dfa81bae8c9fa9fa6467e456cadecae10722ee91b43437f25a0",
+   "asset": "bd_0283_framework-forge-1.20.1-0.8.0.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0283_framework-forge-1.20.1-0.8.0.jar"
+  },
+  {
+   "path": "mods/friendsandfoes-forge-5.0.6-mc1.20.1.jar",
+   "size": 5478412,
+   "sha256": "6ef7dab5505bbbb5a289384ee97f04a59c488cac64703dfaaa49d32ade44d49b",
+   "asset": "bd_0284_friendsandfoes-forge-5.0.6-mc1.20.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0284_friendsandfoes-forge-5.0.6-mc1.20.1.jar"
+  },
+  {
+   "path": "mods/ftb-library-forge-2001.2.13.jar",
+   "size": 780558,
+   "sha256": "41810281b65336265cae2c88412022d02f2f0a3f28c66a06173d86f98acf14a7",
+   "asset": "bd_0285_ftb-library-forge-2001.2.13.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0285_ftb-library-forge-2001.2.13.jar"
+  },
+  {
+   "path": "mods/ftb-quests-forge-2001.4.22.jar",
+   "size": 1255469,
+   "sha256": "9ea9d159a78a2724cfe0457b024680fdb52a2126eff9cfa5280a30578f647a68",
+   "asset": "bd_0286_ftb-quests-forge-2001.4.22.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0286_ftb-quests-forge-2001.4.22.jar"
+  },
+  {
+   "path": "mods/ftb-teams-forge-2001.3.2.jar",
+   "size": 252579,
+   "sha256": "b1cb4d82ea9f137a87e12a7aaf3329619294b56f7d70337dfd557a76e10b6e07",
+   "asset": "bd_0287_ftb-teams-forge-2001.3.2.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0287_ftb-teams-forge-2001.3.2.jar"
+  },
+  {
+   "path": "mods/ftb-xmod-compat-forge-2.1.3.jar",
+   "size": 129725,
+   "sha256": "16a8eb9de88d5c33d29cb076cc39dfb337b2c54348e1ef1efe9dd60cf85e5f72",
+   "asset": "bd_0288_ftb-xmod-compat-forge-2.1.3.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0288_ftb-xmod-compat-forge-2.1.3.jar"
+  },
+  {
+   "path": "mods/fuelgoeshere-1.20.0-1.0.1.jar",
+   "size": 9218,
+   "sha256": "bcc066a8b661bffd01312afae1558b931bdf45a7042a6978edb53132b3987b09",
+   "asset": "bd_0289_fuelgoeshere-1.20.0-1.0.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0289_fuelgoeshere-1.20.0-1.0.1.jar"
+  },
+  {
+   "path": "mods/fzzy_config-0.7.7+1.20.1+forge.jar",
+   "size": 2397175,
+   "sha256": "c4acf6fd3ce66ff28050dd9fdbff25c407f98a4911311ff3f59d651acccc9575",
+   "asset": "bd_0290_fzzy_config-0.7.7_1.20.1_forge.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0290_fzzy_config-0.7.7_1.20.1_forge.jar"
+  },
+  {
+   "path": "mods/gbf-1.0.1.jar",
+   "size": 16338,
+   "sha256": "f3bec0b361bb99d5fcb3c1210c54e7f83b1013c547845cc5f1474276bb6c030a",
+   "asset": "bd_0291_gbf-1.0.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0291_gbf-1.0.1.jar"
+  },
+  {
+   "path": "mods/geckolib-forge-1.20.1-4.8.5.jar",
+   "size": 1044857,
+   "sha256": "385b8888d7c739f554e3aa33855aa7f8d5f984cbb484fabc82d94d38f2c478fa",
+   "asset": "bd_0292_geckolib-forge-1.20.1-4.8.5.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0292_geckolib-forge-1.20.1-4.8.5.jar"
+  },
+  {
+   "path": "mods/getittogetherdrops-forge-1.20-1.3.jar",
+   "size": 7863,
+   "sha256": "01e07848b9f741c713bc5b96469a4fbacf950c1285a65de2b153c32474dbdd1f",
+   "asset": "bd_0293_getittogetherdrops-forge-1.20-1.3.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0293_getittogetherdrops-forge-1.20-1.3.jar"
+  },
+  {
+   "path": "mods/glassbreaker-neoforge-1.4.0+1.20.jar",
+   "size": 8795,
+   "sha256": "471ba6b8518a27aaf7e96ab5813a9a44bb605e5abafe104df5e034dcf17fe3d0",
+   "asset": "bd_0294_glassbreaker-neoforge-1.4.0_1.20.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0294_glassbreaker-neoforge-1.4.0_1.20.jar"
+  },
+  {
+   "path": "mods/gml-4.0.11-all.jar",
+   "size": 11125541,
+   "sha256": "4f1014d242c944771d798206c2d38d44d9d77148c4bb7a1f141aa405e7afd9d4",
+   "asset": "bd_0295_gml-4.0.11-all.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0295_gml-4.0.11-all.jar"
+  },
+  {
+   "path": "mods/goblintraders-forge-1.20.1-1.11.5.jar",
+   "size": 328727,
+   "sha256": "05362605ea68a0b45a12b796a6787f30430bd55e462959f0a43ccd63ca14438a",
+   "asset": "bd_0296_goblintraders-forge-1.20.1-1.11.5.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0296_goblintraders-forge-1.20.1-1.11.5.jar"
+  },
+  {
+   "path": "mods/golem-spawn-animation-FORGE-1.20.1-1.1.jar",
+   "size": 475623,
+   "sha256": "eb5b878038e34fb9a73d627db477f231527ed964c12e838d6e950f8b01f3ae4b",
+   "asset": "bd_0297_golem-spawn-animation-FORGE-1.20.1-1.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0297_golem-spawn-animation-FORGE-1.20.1-1.1.jar"
+  },
+  {
+   "path": "mods/golem_spawn_fix-1.0.2-forge-1.20.1.jar",
+   "size": 148842,
+   "sha256": "851f85f6d617204503bd6f9b8071ad54f12c7e4f3fb94f729ef057fc34fd10c9",
+   "asset": "bd_0298_golem_spawn_fix-1.0.2-forge-1.20.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0298_golem_spawn_fix-1.0.2-forge-1.20.1.jar"
+  },
+  {
+   "path": "mods/golemsarefriends-1.20.0-1.0.1.jar",
+   "size": 13051,
+   "sha256": "0ac23af0922f35b25cea6ed2086a60ce9df178ec14e555149e6ce5abdf373a37",
+   "asset": "bd_0299_golemsarefriends-1.20.0-1.0.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0299_golemsarefriends-1.20.0-1.0.1.jar"
+  },
+  {
+   "path": "mods/gpumemleakfix-1.20.1-1.8.jar",
+   "size": 7997,
+   "sha256": "a7019442f1b07b1a4a875fe404d04d162905cc7fd42e0b3c843aefc7b39efc46",
+   "asset": "bd_0300_gpumemleakfix-1.20.1-1.8.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0300_gpumemleakfix-1.20.1-1.8.jar"
+  },
+  {
+   "path": "mods/guardvillagers-1.20.1-1.6.19.jar",
+   "size": 204767,
+   "sha256": "4c48c88144bcd8d47820baa5ca0d0c1cab8984da4ec2ceeb7ed164c27d1266f3",
+   "asset": "bd_0301_guardvillagers-1.20.1-1.6.19.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0301_guardvillagers-1.20.1-1.6.19.jar"
+  },
+  {
+   "path": "mods/happyghastmod-1.5.4.jar",
+   "size": 3173419,
+   "sha256": "ac48ef9538be9443a490b47298db05bfe911ea5d0e52115c06dd33bbc3cd2d1e",
+   "asset": "bd_0302_happyghastmod-1.5.4.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0302_happyghastmod-1.5.4.jar"
+  },
+  {
+   "path": "mods/harderspawners-1.20-46.25.3.jar",
+   "size": 55863,
+   "sha256": "8431b0e1ce3927bfde60e527b15a84b64f179ad66c3592bb90cd9a2a9511f0ae",
+   "asset": "bd_0303_harderspawners-1.20-46.25.3.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0303_harderspawners-1.20-46.25.3.jar"
+  },
+  {
+   "path": "mods/highlight-forge-1.20-2.0.1.jar",
+   "size": 296161,
+   "sha256": "a0967ce8605d99fd5870f093ddd3ba18c548b9b1858a459b42f4e0feabaefaee",
+   "asset": "bd_0304_highlight-forge-1.20-2.0.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0304_highlight-forge-1.20-2.0.1.jar"
+  },
+  {
+   "path": "mods/horseman-1.20.1-1.3.17-forge.jar",
+   "size": 328678,
+   "sha256": "51ed74329bce5091bbb7969d08156190d590290d9caff2999ed167a146458af0",
+   "asset": "bd_0305_horseman-1.20.1-1.3.17-forge.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0305_horseman-1.20.1-1.3.17-forge.jar"
+  },
+  {
+   "path": "mods/iChunUtil-1.20.1-Forge-1.0.3.jar",
+   "size": 692753,
+   "sha256": "31ee649f34ff9c7a51d4d1b80f438a49a0387bd544b0a5cdc96e039d90f134c5",
+   "asset": "bd_0306_iChunUtil-1.20.1-Forge-1.0.3.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0306_iChunUtil-1.20.1-Forge-1.0.3.jar"
+  },
+  {
+   "path": "mods/illagerraidmusic-1.20-1.20.1-1.2.jar",
+   "size": 5492340,
+   "sha256": "66ea3fb29bcd7b687e6051f8b3fa4f7733579ffa9680f81cf08abf3b4344c0f8",
+   "asset": "bd_0307_illagerraidmusic-1.20-1.20.1-1.2.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0307_illagerraidmusic-1.20-1.20.1-1.2.jar"
+  },
+  {
+   "path": "mods/incontrol-1.20-9.5.1.jar",
+   "size": 372764,
+   "sha256": "9ec708e1fb194d9fed9ee776b4fb7d44769dce6f3b97b5ba1192b0ebbedfc368",
+   "asset": "bd_0308_incontrol-1.20-9.5.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0308_incontrol-1.20-9.5.1.jar"
+  },
+  {
+   "path": "mods/insanelib-1.23.4.6.jar",
+   "size": 369931,
+   "sha256": "cadc3902d8bb6d454f6b5039381da3995220640a1945b65400a2a16f4052a318",
+   "asset": "bd_0309_insanelib-1.23.4.6.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0309_insanelib-1.23.4.6.jar"
+  },
+  {
+   "path": "mods/invtweaks-1.20.1-1.2.2.jar",
+   "size": 75049,
+   "sha256": "54ba6fd7d5e4b9a9dadf6876153b99a94b4997f8d4ee0e46c9c58ea5c8c95802",
+   "asset": "bd_0310_invtweaks-1.20.1-1.2.2.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0310_invtweaks-1.20.1-1.2.2.jar"
+  },
+  {
+   "path": "mods/item-filters-forge-2001.1.0-build.59.jar",
+   "size": 110191,
+   "sha256": "99417b1342ba51ccb9611b17ab01fc1299971aa34e8f9d2a8b3c63df5713eb49",
+   "asset": "bd_0311_item-filters-forge-2001.1.0-build.59.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0311_item-filters-forge-2001.1.0-build.59.jar"
+  },
+  {
+   "path": "mods/jamlib-forge-1.3.6+1.20.1-patch.1.jar",
+   "size": 191607,
+   "sha256": "ad71c5ad93d305fd9c1f1dcecea2b7431886452baca5b324e80ba3c1241a3e3b",
+   "asset": "bd_0312_jamlib-forge-1.3.6_1.20.1-patch.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0312_jamlib-forge-1.3.6_1.20.1-patch.1.jar"
+  },
+  {
+   "path": "mods/jearchaeology-1.20.1-1.0.4.jar",
+   "size": 43487,
+   "sha256": "3bfd4ddafe151ba57e9085155c20b76f95d4bd964ac5d8d83c669085b2508860",
+   "asset": "bd_0313_jearchaeology-1.20.1-1.0.4.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0313_jearchaeology-1.20.1-1.0.4.jar"
+  },
+  {
+   "path": "mods/jei-1.20.1-forge-15.20.0.112.jar",
+   "size": 1385600,
+   "sha256": "2d3a86f503dbde51afa5142951525c37e227016ce8d9e7dfd10bbdd9233f0204",
+   "asset": "bd_0314_jei-1.20.1-forge-15.20.0.112.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0314_jei-1.20.1-forge-15.20.0.112.jar"
+  },
+  {
+   "path": "mods/jumpanimation-0.6.0.jar",
+   "size": 44527,
+   "sha256": "05157fb13a5f859e522a857f100a4e3f494e85102c43a753cee5330fa7b8663a",
+   "asset": "bd_0315_jumpanimation-0.6.0.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0315_jumpanimation-0.6.0.jar"
+  },
+  {
+   "path": "mods/konkrete_forge_1.8.0_MC_1.20-1.20.1.jar",
+   "size": 625185,
+   "sha256": "e78686b92c3761ec26eb9d3c53efdd3d6ca77981cbd3723995e1163b7103ae0b",
+   "asset": "bd_0316_konkrete_forge_1.8.0_MC_1.20-1.20.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0316_konkrete_forge_1.8.0_MC_1.20-1.20.1.jar"
+  },
+  {
+   "path": "mods/kotlinforforge-4.12.0-all.jar",
+   "size": 7442998,
+   "sha256": "6a66c6a68ec09f8717cdbf06883394f0ee24d7cd826b7134a0f81839e8e720ae",
+   "asset": "bd_0317_kotlinforforge-4.12.0-all.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0317_kotlinforforge-4.12.0-all.jar"
+  },
+  {
+   "path": "mods/kubejs-create-forge-2001.3.0-build.8.jar",
+   "size": 30960,
+   "sha256": "7ed3229677a98159badd9250f8e9555b5e8f7f7b55981f1a99b11e30574bafd4",
+   "asset": "bd_0318_kubejs-create-forge-2001.3.0-build.8.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0318_kubejs-create-forge-2001.3.0-build.8.jar"
+  },
+  {
+   "path": "mods/kubejs-forge-2001.6.5-build.16.jar",
+   "size": 1654660,
+   "sha256": "3de6b7267d3aab981848ed54d3afe7edf20532fa4060631fd6fffcd99ac5f3d5",
+   "asset": "bd_0319_kubejs-forge-2001.6.5-build.16.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0319_kubejs-forge-2001.6.5-build.16.jar"
+  },
+  {
+   "path": "mods/lavachickenmusicdisc-1.20.1-Forge-1.0.0.jar",
+   "size": 1397273,
+   "sha256": "2c30cf6767ae4966eb2e9f240f5228227908425f426c2477d646435a979aa051",
+   "asset": "bd_0320_lavachickenmusicdisc-1.20.1-Forge-1.0.0.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0320_lavachickenmusicdisc-1.20.1-Forge-1.0.0.jar"
+  },
+  {
+   "path": "mods/leaderboards-1.20.1-Forge-2.0.4.jar",
+   "size": 96638,
+   "sha256": "d795729081834442ca6304aa4b2cf4b49983b4da84f6a6e8931ef79adcad3137",
+   "asset": "bd_0321_leaderboards-1.20.1-Forge-2.0.4.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0321_leaderboards-1.20.1-Forge-2.0.4.jar"
+  },
+  {
+   "path": "mods/legendarymonsters-2.2.4 MC 1.20.1.jar",
+   "size": 44963734,
+   "sha256": "e5910b0b0a7aa5442ec83a827d08e0609f20041a04e22a656835bb419bf042d9",
+   "asset": "bd_0322_legendarymonsters-2.2.4_MC_1.20.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0322_legendarymonsters-2.2.4_MC_1.20.1.jar"
+  },
+  {
+   "path": "mods/letmedespawn-forge-1.20.1-1.26.11.1.jar",
+   "size": 27743,
+   "sha256": "1ebb0dab42f0e4d22650c5819ffea6484d3c5421464444a6e3d774a52d0c6824",
+   "asset": "bd_0323_letmedespawn-forge-1.20.1-1.26.11.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0323_letmedespawn-forge-1.20.1-1.26.11.1.jar"
+  },
+  {
+   "path": "mods/libraryferret-forge-1.20.1-4.0.0.jar",
+   "size": 190536,
+   "sha256": "355f5000b56d6f355338bd494fcdb822f36e29cf9e3c27ebcc7720402a804510",
+   "asset": "bd_0324_libraryferret-forge-1.20.1-4.0.0.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0324_libraryferret-forge-1.20.1-4.0.0.jar"
+  },
+  {
+   "path": "mods/limitedchunks-1.20.1-4.1.jar",
+   "size": 16405,
+   "sha256": "5ff4d22551dcd74680f5da79c9055faae44dfc0c5348c273447200e464eeac59",
+   "asset": "bd_0325_limitedchunks-1.20.1-4.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0325_limitedchunks-1.20.1-4.1.jar"
+  },
+  {
+   "path": "mods/lionfishapi-3.0.jar",
+   "size": 101931,
+   "sha256": "d2fdaf7e9bc53fde7da4a86ab17018a3ed6c16fc2d46de5054e5a83e2bef7871",
+   "asset": "bd_0326_lionfishapi-3.0.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0326_lionfishapi-3.0.jar"
+  },
+  {
+   "path": "mods/lithostitched-forge-1.20.1-1.4.12.jar",
+   "size": 480788,
+   "sha256": "9a35a29c05b4318f90ee71b084c8c3a55c9a755b8643262c54288257f7b62adc",
+   "asset": "bd_0327_lithostitched-forge-1.20.1-1.4.12.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0327_lithostitched-forge-1.20.1-1.4.12.jar"
+  },
+  {
+   "path": "mods/lmft-1.0.4+1.20.1-forge.jar",
+   "size": 178625,
+   "sha256": "e622af8d32c6a41904ceaa2da0174491c68b7acd3ec9888c47991dc9b6f591cc",
+   "asset": "bd_0328_lmft-1.0.4_1.20.1-forge.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0328_lmft-1.0.4_1.20.1-forge.jar"
+  },
+  {
+   "path": "mods/loot_journal-forge-1.20.1-6.2.2.jar",
+   "size": 940024,
+   "sha256": "75a31e23b2a74d07f903d7dc0fe813f89f7e6d94da4c9d884204042a20a54a1a",
+   "asset": "bd_0329_loot_journal-forge-1.20.1-6.2.2.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0329_loot_journal-forge-1.20.1-6.2.2.jar"
+  },
+  {
+   "path": "mods/lootintegrations-1.20.1-4.9.jar",
+   "size": 43518,
+   "sha256": "01622870be232b4274311892c6d940d1b04fbe126408be8d19dedb4dc50bb108",
+   "asset": "bd_0330_lootintegrations-1.20.1-4.9.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0330_lootintegrations-1.20.1-4.9.jar"
+  },
+  {
+   "path": "mods/lootjs-forge-1.20.1-2.13.1.jar",
+   "size": 242267,
+   "sha256": "c1672330605a691b8a91b3a4d252f2d3a280f252874f1fc5fdd7cad07d13b719",
+   "asset": "bd_0331_lootjs-forge-1.20.1-2.13.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0331_lootjs-forge-1.20.1-2.13.1.jar"
+  },
+  {
+   "path": "mods/lootr-forge-1.20-0.7.35.94.jar",
+   "size": 463485,
+   "sha256": "01200ee5889e6bcc3c5fa8f32b7b49a4bd58e653699eeb655c6f2dd314e3ce51",
+   "asset": "bd_0332_lootr-forge-1.20-0.7.35.94.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0332_lootr-forge-1.20-0.7.35.94.jar"
+  },
+  {
+   "path": "mods/lukis-grand-capitals-1.1.2.jar",
+   "size": 11217284,
+   "sha256": "9afed9ff822839f3a897fc1047b0568748b8a0f5ae78113b7d091831c2e328f0",
+   "asset": "bd_0333_lukis-grand-capitals-1.1.2.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0333_lukis-grand-capitals-1.1.2.jar"
+  },
+  {
+   "path": "mods/majrusz-library-forge-1.20.1-7.0.8.jar",
+   "size": 437340,
+   "sha256": "4d58fc2db26343d6b163dbb8f8c98e554ada6fffb634b9896c2d274629090548",
+   "asset": "bd_0334_majrusz-library-forge-1.20.1-7.0.8.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0334_majrusz-library-forge-1.20.1-7.0.8.jar"
+  },
+  {
+   "path": "mods/majruszs-difficulty-forge-1.20.1-1.9.10.jar",
+   "size": 777242,
+   "sha256": "3a47dee789e49050e2819e1c173c7fc4d8020a8604e7ed9afb4017a941ba86f3",
+   "asset": "bd_0335_majruszs-difficulty-forge-1.20.1-1.9.10.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0335_majruszs-difficulty-forge-1.20.1-1.9.10.jar"
+  },
+  {
+   "path": "mods/majruszs-enchantments-forge-1.20.1-1.10.8.jar",
+   "size": 156696,
+   "sha256": "72bee9ecc0e23c40b59b3ee29b620765386ac7a43cb730182850cad261c9367e",
+   "asset": "bd_0336_majruszs-enchantments-forge-1.20.1-1.10.8.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0336_majruszs-enchantments-forge-1.20.1-1.10.8.jar"
+  },
+  {
+   "path": "mods/make_bubbles_pop-0.3.0-forge-mc1.19.4-1.20.4.jar",
+   "size": 29475,
+   "sha256": "a702dc463ddf4d0a8b7d1fb90e9f718c66f131b9f038687f8df2e063b94d329e",
+   "asset": "bd_0337_make_bubbles_pop-0.3.0-forge-mc1.19.4-1.20.4.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0337_make_bubbles_pop-0.3.0-forge-mc1.19.4-1.20.4.jar"
+  },
+  {
+   "path": "mods/mcw-trapdoors-1.1.5-mc1.20.1forge.jar",
+   "size": 604510,
+   "sha256": "c2abff58334d79ea61278c6dffd941a4f4ceb5cffadf889359fd45a003738217",
+   "asset": "bd_0338_mcw-trapdoors-1.1.5-mc1.20.1forge.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0338_mcw-trapdoors-1.1.5-mc1.20.1forge.jar"
+  },
+  {
+   "path": "mods/medieval_buildings-1.20.1-1.1.3-forge.jar",
+   "size": 313635,
+   "sha256": "1e45593b718dbdb04a4ab228cf165afc27840e605bc44a65e0b0730b1ec1c178",
+   "asset": "bd_0339_medieval_buildings-1.20.1-1.1.3-forge.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0339_medieval_buildings-1.20.1-1.1.3-forge.jar"
+  },
+  {
+   "path": "mods/melody_forge_1.0.3_MC_1.20.1-1.20.4.jar",
+   "size": 37178,
+   "sha256": "933e2a7e79c4594f965f7f7d00b1f28a98ec2a180ad8f9f90310a266fe5cf5d8",
+   "asset": "bd_0340_melody_forge_1.0.3_MC_1.20.1-1.20.4.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0340_melody_forge_1.0.3_MC_1.20.1-1.20.4.jar"
+  },
+  {
+   "path": "mods/memorysettings-1.20.1-6.0.jar",
+   "size": 23537,
+   "sha256": "f31deb3e524d5f9f2808af5c6374a7f932a6dda02b7e08640801cad12a9ea7ff",
+   "asset": "bd_0341_memorysettings-1.20.1-6.0.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0341_memorysettings-1.20.1-6.0.jar"
+  },
+  {
+   "path": "mods/miners_delight-1.20.1-1.4.5-backport.jar",
+   "size": 548776,
+   "sha256": "a335a6d61b87b9656584ea003972d98f3044e6a90e54627a527f0f5ef52f0ae3",
+   "asset": "bd_0342_miners_delight-1.20.1-1.4.5-backport.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0342_miners_delight-1.20.1-1.4.5-backport.jar"
+  },
+  {
+   "path": "mods/mobtimizations-forge-1.20.1-1.0.1.jar",
+   "size": 27943,
+   "sha256": "1713bbf6aba4e5cdf21854cc8daf6b4c3893bc175778367273b9b052340ae168",
+   "asset": "bd_0343_mobtimizations-forge-1.20.1-1.0.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0343_mobtimizations-forge-1.20.1-1.0.1.jar"
+  },
+  {
+   "path": "mods/modernfix-forge-5.26.2+mc1.20.1.jar",
+   "size": 826829,
+   "sha256": "e9f00f787a78a976b8493eafeee63ff08fadb31bcb0a1e938d7b940d17ac70ae",
+   "asset": "bd_0344_modernfix-forge-5.26.2_mc1.20.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0344_modernfix-forge-5.26.2_mc1.20.1.jar"
+  },
+  {
+   "path": "mods/moonlight-1.20-2.16.8-forge.jar",
+   "size": 1332010,
+   "sha256": "a5c1133ff1c229988ab63a6ae3a021864c719fca3b9054af2198a0466608aad3",
+   "asset": "bd_0345_moonlight-1.20-2.16.8-forge.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0345_moonlight-1.20-2.16.8-forge.jar"
+  },
+  {
+   "path": "mods/moreoverlays-1.24.1-mc1.20.1-forge.jar",
+   "size": 114550,
+   "sha256": "682640707331db2fc2a43ea023896622d9179849cf74d3313e3ffea8ec3c2371",
+   "asset": "bd_0346_moreoverlays-1.24.1-mc1.20.1-forge.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0346_moreoverlays-1.24.1-mc1.20.1-forge.jar"
+  },
+  {
+   "path": "mods/morerelics-1.7.7-1.20.1.jar",
+   "size": 828953,
+   "sha256": "4b896d6a5bf6c2d22a124f3131adccff1153bba7fa6552ffb3e4e965c212142d",
+   "asset": "bd_0347_morerelics-1.7.7-1.20.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0347_morerelics-1.7.7-1.20.1.jar"
+  },
+  {
+   "path": "mods/morevillagers-forge-1.20.1-5.0.0.jar",
+   "size": 233335,
+   "sha256": "44b86176f3c9905c4dc2fc9b8b38c31693da7e10ab10b53fd108e985be8f4658",
+   "asset": "bd_0348_morevillagers-forge-1.20.1-5.0.0.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0348_morevillagers-forge-1.20.1-5.0.0.jar"
+  },
+  {
+   "path": "mods/mowzie_respawner-1.1.0-forge-1.20.1.jar",
+   "size": 335873,
+   "sha256": "7e4a883ae06681b23ebf6a13180eea14ce2e998bf5dd5105c2b676b6d9377164",
+   "asset": "bd_0349_mowzie_respawner-1.1.0-forge-1.20.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0349_mowzie_respawner-1.1.0-forge-1.20.1.jar"
+  },
+  {
+   "path": "mods/mowzies_cataclysm-1.2.1.jar",
+   "size": 29019,
+   "sha256": "04d46a8a926f200747d834de36764382646014166b672fca0e32703842531c3a",
+   "asset": "bd_0350_mowzies_cataclysm-1.2.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0350_mowzies_cataclysm-1.2.1.jar"
+  },
+  {
+   "path": "mods/mowziesmobs-1.8.2.jar",
+   "size": 36033850,
+   "sha256": "e8ce1768cda6f1e1fadd2321c92921b473bd0cee45ba4b8387fb30f8326cb31c",
+   "asset": "bd_0351_mowziesmobs-1.8.2.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0351_mowziesmobs-1.8.2.jar"
+  },
+  {
+   "path": "mods/nanhealthfixer-1.20.1-0.0.1.jar",
+   "size": 3010,
+   "sha256": "d03619bda583c0d52848d9225b781d022d406cecf02da2d5703bead81803fe1f",
+   "asset": "bd_0352_nanhealthfixer-1.20.1-0.0.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0352_nanhealthfixer-1.20.1-0.0.1.jar"
+  },
+  {
+   "path": "mods/naturalist-5.0pre2+forge-1.20.1.jar",
+   "size": 3793857,
+   "sha256": "2bdf7df54d5d0287016aa0f4228e426be74ce83a4ef30c7107d3010056a1d4d2",
+   "asset": "bd_0353_naturalist-5.0pre2_forge-1.20.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0353_naturalist-5.0pre2_forge-1.20.1.jar"
+  },
+  {
+   "path": "mods/neruina-3.3.5+1.20.1-forge.jar",
+   "size": 1486117,
+   "sha256": "e8b27f7817d8e3b7ee7b46a4fb1c8efc9acb1383f8c49ac3559a36d91ffbdf97",
+   "asset": "bd_0354_neruina-3.3.5_1.20.1-forge.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0354_neruina-3.3.5_1.20.1-forge.jar"
+  },
+  {
+   "path": "mods/netherdepthsupgrade-3.1.5-1.20.jar",
+   "size": 595410,
+   "sha256": "ff15d40b448bf799615904335efca741f206d24e232ebc925c405315f179529e",
+   "asset": "bd_0355_netherdepthsupgrade-3.1.5-1.20.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0355_netherdepthsupgrade-3.1.5-1.20.jar"
+  },
+  {
+   "path": "mods/netherite_horse_armor-forge-1.20.1-2.0a.jar",
+   "size": 22547,
+   "sha256": "65600f9b7fe48f1feae2d988e19f08f6dca72ea7b97a96b42363afa4f94bfe29",
+   "asset": "bd_0356_netherite_horse_armor-forge-1.20.1-2.0a.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0356_netherite_horse_armor-forge-1.20.1-2.0a.jar"
+  },
+  {
+   "path": "mods/netherportalfix-forge-1.20-13.0.1.jar",
+   "size": 217831,
+   "sha256": "06f1354664aee53d4c32c83f76ed94bb72426a75b7e0eb8e415abfba3634cf4e",
+   "asset": "bd_0357_netherportalfix-forge-1.20-13.0.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0357_netherportalfix-forge-1.20-13.0.1.jar"
+  },
+  {
+   "path": "mods/noanimaltemptdelay-1.20.1-1.3.jar",
+   "size": 16992,
+   "sha256": "9d228fe9678fe98ab6ab34b61923e7dda5faa613f19d9d07c0cd385a51097bab",
+   "asset": "bd_0358_noanimaltemptdelay-1.20.1-1.3.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0358_noanimaltemptdelay-1.20.1-1.3.jar"
+  },
+  {
+   "path": "mods/nocube's_better_blast_furnace_1.0.1_Forge_1.20.1.jar",
+   "size": 8814,
+   "sha256": "3263814354e260b6407ea442ec73771f6902f20ab85b1c6eaeffb433e24c14e5",
+   "asset": "bd_0359_nocube_s_better_blast_furnace_1.0.1_Forge_1.20.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0359_nocube_s_better_blast_furnace_1.0.1_Forge_1.20.1.jar"
+  },
+  {
+   "path": "mods/nocube's_better_grindstone_1.0.1_forge_1.20.1.jar",
+   "size": 10434,
+   "sha256": "22310a19362e9bc97c1e7435892568827fc17f865e9c39700f702578bb173395",
+   "asset": "bd_0360_nocube_s_better_grindstone_1.0.1_forge_1.20.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0360_nocube_s_better_grindstone_1.0.1_forge_1.20.1.jar"
+  },
+  {
+   "path": "mods/nocube's_villagers_sell_animals_1.2.1_forge_1.20.1.jar",
+   "size": 105667,
+   "sha256": "b783921ed24de385aa6d7f6524a7871a2961a378fdfe75e4d66fa2ddf33fc5ed",
+   "asset": "bd_0361_nocube_s_villagers_sell_animals_1.2.1_forge_1.20.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0361_nocube_s_villagers_sell_animals_1.2.1_forge_1.20.1.jar"
+  },
+  {
+   "path": "mods/nocubes_better_fletching_table_1.0.1_forge_1.20.1.jar",
+   "size": 14187,
+   "sha256": "c2c0a9bf17a949690e4efde0066edaa2bfb21b620c70cc84baf5383e25d04cf1",
+   "asset": "bd_0362_nocubes_better_fletching_table_1.0.1_forge_1.20.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0362_nocubes_better_fletching_table_1.0.1_forge_1.20.1.jar"
+  },
+  {
+   "path": "mods/notenoughanimations-forge-1.10.6-mc1.20.1.jar",
+   "size": 843250,
+   "sha256": "6f9d7a22e49357183ea2125c83cd8eb87ce3033b8eaa307b0cd3dacbfb954b5a",
+   "asset": "bd_0363_notenoughanimations-forge-1.10.6-mc1.20.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0363_notenoughanimations-forge-1.10.6-mc1.20.1.jar"
+  },
+  {
+   "path": "mods/notrample-1.20.1-1.0.1.jar",
+   "size": 8313,
+   "sha256": "022acf970473176ba0134c49f4e6f36302b1faedcdde55bcfd7a9f40deb1447c",
+   "asset": "bd_0364_notrample-1.20.1-1.0.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0364_notrample-1.20.1-1.0.1.jar"
+  },
+  {
+   "path": "mods/obscure_api-18.jar",
+   "size": 1128392,
+   "sha256": "14f099e9b8c1cae0c98b5ccb792d5eaf56b71c456cf2c2d59de3c175be3e3b7e",
+   "asset": "bd_0365_obscure_api-18.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0365_obscure_api-18.jar"
+  },
+  {
+   "path": "mods/obscure_tooltips-forge-1.20.1-3.10.1.jar",
+   "size": 1138929,
+   "sha256": "ac8b26da3c4ec73988c0b83ac3e77ab9a116f3f88066b4d174dc6563ffd335bd",
+   "asset": "bd_0366_obscure_tooltips-forge-1.20.1-3.10.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0366_obscure_tooltips-forge-1.20.1-3.10.1.jar"
+  },
+  {
+   "path": "mods/oceansdelight-1.0.2-1.20.jar",
+   "size": 90353,
+   "sha256": "ea6ae6bd1459046b7d7fd2c515a80b6966ff2c629bdf22d6298f0a73432b932d",
+   "asset": "bd_0367_oceansdelight-1.0.2-1.20.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0367_oceansdelight-1.0.2-1.20.jar"
+  },
+  {
+   "path": "mods/oculus-mc1.20.1-1.8.0.jar",
+   "size": 2851119,
+   "sha256": "0945df0cba0f62b3901dd80c3268e5311b770ece78c78037a45db12ac0425fef",
+   "asset": "bd_0368_oculus-mc1.20.1-1.8.0.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0368_oculus-mc1.20.1-1.8.0.jar"
+  },
+  {
+   "path": "mods/opacpvp-forge-1.0.1-1.20.1.jar",
+   "size": 9214,
+   "sha256": "fc266bc54b6f38db3228f829a1a4426160302c2a09f0f5993f67eba714033db2",
+   "asset": "bd_0369_opacpvp-forge-1.0.1-1.20.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0369_opacpvp-forge-1.0.1-1.20.1.jar"
+  },
+  {
+   "path": "mods/open-parties-and-claims-forge-1.20.1-0.33.0.jar",
+   "size": 1906788,
+   "sha256": "dc9bac197864da55a76fd84ac5c5a5789afffcf7ea15a3831a08e651b0691e7b",
+   "asset": "bd_0370_open-parties-and-claims-forge-1.20.1-0.33.0.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0370_open-parties-and-claims-forge-1.20.1-0.33.0.jar"
+  },
+  {
+   "path": "mods/packetfixer-3.3.2-1.18-1.20.4-merged.jar",
+   "size": 188661,
+   "sha256": "12f96ecb8e61e0b3d3f0ca5701f479904904501dd251aa7bb60205afdf6bc2ce",
+   "asset": "bd_0371_packetfixer-3.3.2-1.18-1.20.4-merged.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0371_packetfixer-3.3.2-1.18-1.20.4-merged.jar"
+  },
+  {
+   "path": "mods/palegardenbackport-forge-2.0.3+1.20.1.jar",
+   "size": 2367640,
+   "sha256": "efe117a55a10810de16cbfc5bc1b236bd5d0466d96ca4ce519b58e8e96329fe6",
+   "asset": "bd_0372_palegardenbackport-forge-2.0.3_1.20.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0372_palegardenbackport-forge-2.0.3_1.20.1.jar"
+  },
+  {
+   "path": "mods/particle_core-0.3.3+1.20.1+forge.jar",
+   "size": 773448,
+   "sha256": "bd4023e4618333f3e6020a7d6f4db3ae7e8fe41b39a43f47e6a1da4fbd80bc1b",
+   "asset": "bd_0373_particle_core-0.3.3_1.20.1_forge.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0373_particle_core-0.3.3_1.20.1_forge.jar"
+  },
+  {
+   "path": "mods/particle_effects-1.20.1-Forge-1.0.1.jar",
+   "size": 452061,
+   "sha256": "0eda1530f74ceeadcebb6c49289537725e8b7fc977654dc7440490ed3db7711c",
+   "asset": "bd_0374_particle_effects-1.20.1-Forge-1.0.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0374_particle_effects-1.20.1-Forge-1.0.1.jar"
+  },
+  {
+   "path": "mods/particular-1.20.1-Forge-1.6.1.jar",
+   "size": 569474,
+   "sha256": "6a51c5222805e8a936b4fc4c9bc82595138d436da6c2dc44dcd0bcab43facd53",
+   "asset": "bd_0375_particular-1.20.1-Forge-1.6.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0375_particular-1.20.1-Forge-1.6.1.jar"
+  },
+  {
+   "path": "mods/player-animation-lib-forge-1.0.2-rc1+1.20.jar",
+   "size": 181437,
+   "sha256": "90d9965cb9efdbda29fdc5610be3914cf7008bf5c392ff34f7ab25f96a852691",
+   "asset": "bd_0376_player-animation-lib-forge-1.0.2-rc1_1.20.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0376_player-animation-lib-forge-1.0.2-rc1_1.20.jar"
+  },
+  {
+   "path": "mods/plushie_buddies-1.0.2-1.20.1.jar",
+   "size": 482040,
+   "sha256": "7abcf56aed4501d2132e5a8ddfbcd176c15570d48494b74f8d5baa4cf395582f",
+   "asset": "bd_0377_plushie_buddies-1.0.2-1.20.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0377_plushie_buddies-1.0.2-1.20.1.jar"
+  },
+  {
+   "path": "mods/polymorph-forge-0.49.10+1.20.1.jar",
+   "size": 299601,
+   "sha256": "cbe63a0a1cb6ae8dbc0e29bb96d149a137cd4e714b295fa49d230994091d157f",
+   "asset": "bd_0378_polymorph-forge-0.49.10_1.20.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0378_polymorph-forge-0.49.10_1.20.1.jar"
+  },
+  {
+   "path": "mods/projectvibrantjourneys-1.20.1-6.3.0.jar",
+   "size": 741646,
+   "sha256": "f081331036634e09a974b6026725dbfca22aceabe98f15a44ae3c02ffb026e99",
+   "asset": "bd_0379_projectvibrantjourneys-1.20.1-6.3.0.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0379_projectvibrantjourneys-1.20.1-6.3.0.jar"
+  },
+  {
+   "path": "mods/pyrotechnic-elytra-forge-1.20.1-1.0.0.jar",
+   "size": 258935,
+   "sha256": "74e6f2805b4fd0a92e496826325a128917415bd4db2663ec7d5c723ac6c73d7f",
+   "asset": "bd_0380_pyrotechnic-elytra-forge-1.20.1-1.0.0.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0380_pyrotechnic-elytra-forge-1.20.1-1.0.0.jar"
+  },
+  {
+   "path": "mods/raccompat-1.20.1-0.1.3.jar",
+   "size": 119631,
+   "sha256": "8ba216e8c9bfa502e69a88f491fdd1cba141c5cfa9d1293cf749effd1ef2f5a1",
+   "asset": "bd_0381_raccompat-1.20.1-0.1.3.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0381_raccompat-1.20.1-0.1.3.jar"
+  },
+  {
+   "path": "mods/radiantgear-forge-2.2.0+1.20.1.jar",
+   "size": 47170,
+   "sha256": "2a6c7e0825c69bd38dc1bb1ce8a8d6b097cac835e16e46afaa0f207fb819bb96",
+   "asset": "bd_0382_radiantgear-forge-2.2.0_1.20.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0382_radiantgear-forge-2.2.0_1.20.1.jar"
+  },
+  {
+   "path": "mods/radium-mc1.20.1-0.12.4+git.26c9d8e.jar",
+   "size": 713454,
+   "sha256": "b42584e2672d6b5329959ec2b0f342395b19389fed0ee4d86ea71072f42f77a0",
+   "asset": "bd_0383_radium-mc1.20.1-0.12.4_git.26c9d8e.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0383_radium-mc1.20.1-0.12.4_git.26c9d8e.jar"
+  },
+  {
+   "path": "mods/ramcompat-1.20.1-0.1.4.jar",
+   "size": 43635,
+   "sha256": "d3e1114c3a0b8b7761b6f9ec9ac17d3e487bc488b4bb1a4acf8740726be90ccb",
+   "asset": "bd_0384_ramcompat-1.20.1-0.1.4.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0384_ramcompat-1.20.1-0.1.4.jar"
+  },
+  {
+   "path": "mods/rarcompat-1.20.1-0.3.1.jar",
+   "size": 243975,
+   "sha256": "d55f35d3d78aa609f137c24fbb313ab237a4dd6f7c800dee6488ff7da10e1844",
+   "asset": "bd_0385_rarcompat-1.20.1-0.3.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0385_rarcompat-1.20.1-0.3.1.jar"
+  },
+  {
+   "path": "mods/realmrpg_dragon_wyrms_1.0.1_forge_1.20.1.jar",
+   "size": 189213,
+   "sha256": "c252a7900f6f518c7344755b4000a33ca2291941204ef849cbdf14626fcc6873",
+   "asset": "bd_0386_realmrpg_dragon_wyrms_1.0.1_forge_1.20.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0386_realmrpg_dragon_wyrms_1.0.1_forge_1.20.1.jar"
+  },
+  {
+   "path": "mods/realmrpg_pots_and_mimics_1.0.2_forge_1.20.1.jar",
+   "size": 168323,
+   "sha256": "ec932057b0f296049b123f5a0949b161146e960992c835d66906f67138e6ce18",
+   "asset": "bd_0387_realmrpg_pots_and_mimics_1.0.2_forge_1.20.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0387_realmrpg_pots_and_mimics_1.0.2_forge_1.20.1.jar"
+  },
+  {
+   "path": "mods/realmrpg_quests-0.1.1-forge-1.20.1.jar",
+   "size": 981055,
+   "sha256": "15cd8dc07d6519ba1d355c58bf0ff833b3add8f05454441c7cd61ecb082b480a",
+   "asset": "bd_0388_realmrpg_quests-0.1.1-forge-1.20.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0388_realmrpg_quests-0.1.1-forge-1.20.1.jar"
+  },
+  {
+   "path": "mods/realmrpg_skeletons-1.1.0-forge-1.20.1.jar",
+   "size": 652022,
+   "sha256": "5206c8117f3869f6ea894c034f4a18d4def40ef8b0da106eb662ebd4e8ebbf36",
+   "asset": "bd_0389_realmrpg_skeletons-1.1.0-forge-1.20.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0389_realmrpg_skeletons-1.1.0-forge-1.20.1.jar"
+  },
+  {
+   "path": "mods/rebind_narrator-1.20.1-forge-2026.08.31.jar",
+   "size": 211192,
+   "sha256": "917d7452f5af7e0c10eb9f629f96cedd864d109bfc75779779804519774af6eb",
+   "asset": "bd_0390_rebind_narrator-1.20.1-forge-2026.08.31.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0390_rebind_narrator-1.20.1-forge-2026.08.31.jar"
+  },
+  {
+   "path": "mods/recipeessentials-1.20.1-4.7.jar",
+   "size": 50772,
+   "sha256": "1af8b5eba311c2913643a3ca4e79f643c317e948d6ddfc16e31fec86ec679b80",
+   "asset": "bd_0391_recipeessentials-1.20.1-4.7.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0391_recipeessentials-1.20.1-4.7.jar"
+  },
+  {
+   "path": "mods/redirected-forge-1.0.0-1.20.1.jar",
+   "size": 416660,
+   "sha256": "f8968454baec53f196404fc8b01b79bd9749da35c031575babe091f2a7241e88",
+   "asset": "bd_0392_redirected-forge-1.0.0-1.20.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0392_redirected-forge-1.0.0-1.20.1.jar"
+  },
+  {
+   "path": "mods/reliable_recipes-forge-1.20.1-2.2.2.jar",
+   "size": 112574,
+   "sha256": "b56828ffce6575b66f6087b9223a8651d4443e463e7ff1ed171dd7e26e5e18fd",
+   "asset": "bd_0393_reliable_recipes-forge-1.20.1-2.2.2.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0393_reliable_recipes-forge-1.20.1-2.2.2.jar"
+  },
+  {
+   "path": "mods/reliable_remover-forge-1.20.1-2.4.7.jar",
+   "size": 97581,
+   "sha256": "60d8aed1d976cdff8abcc3d2031f0757d57a6d030cbf1a6b4d3e4f2d22f4d224",
+   "asset": "bd_0394_reliable_remover-forge-1.20.1-2.4.7.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0394_reliable_remover-forge-1.20.1-2.4.7.jar"
+  },
+  {
+   "path": "mods/relics-1.20.1-0.8.0.13.jar",
+   "size": 1521089,
+   "sha256": "2731d3b81533564c5d206faf94e4e8afaf928d97b47b720e5d6aaa017333096f",
+   "asset": "bd_0395_relics-1.20.1-0.8.0.13.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0395_relics-1.20.1-0.8.0.13.jar"
+  },
+  {
+   "path": "mods/resourcefulconfig-forge-1.20.1-2.1.3.jar",
+   "size": 136923,
+   "sha256": "c404b9e5cf8595427a72d4ca6ee5730289168762b463f169be3ae5dfe3727ded",
+   "asset": "bd_0396_resourcefulconfig-forge-1.20.1-2.1.3.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0396_resourcefulconfig-forge-1.20.1-2.1.3.jar"
+  },
+  {
+   "path": "mods/resourcefullib-forge-1.20.1-2.1.29.jar",
+   "size": 432753,
+   "sha256": "b13afb95231d88e1caea5a045967e0fc291b29020b0d26ad39e6f9e9a551fee8",
+   "asset": "bd_0397_resourcefullib-forge-1.20.1-2.1.29.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0397_resourcefullib-forge-1.20.1-2.1.29.jar"
+  },
+  {
+   "path": "mods/restrictedportals-forge-1.20.1-1.5.0.jar",
+   "size": 57684,
+   "sha256": "bebaf88deec45955e3915db3e3b97433673ca9b92b7787ce8babe910ac1a5c23",
+   "asset": "bd_0398_restrictedportals-forge-1.20.1-1.5.0.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0398_restrictedportals-forge-1.20.1-1.5.0.jar"
+  },
+  {
+   "path": "mods/rhino-forge-2001.2.3-build.10.jar",
+   "size": 1798244,
+   "sha256": "fed2211429301bf043864183cab9ab8e92d4cc4dbb9e488ce6c75217c54584a6",
+   "asset": "bd_0399_rhino-forge-2001.2.3-build.10.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0399_rhino-forge-2001.2.3-build.10.jar"
+  },
+  {
+   "path": "mods/rightclickharvest-forge-4.7.2-1.20.1.jar",
+   "size": 288846,
+   "sha256": "a84589c918fe3800320b3ef12663b7158711947743194e629e783a8d86a6259b",
+   "asset": "bd_0400_rightclickharvest-forge-4.7.2-1.20.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0400_rightclickharvest-forge-4.7.2-1.20.1.jar"
+  },
+  {
+   "path": "mods/royal-variations-Forge-_1.20.1_2.0.5.jar",
+   "size": 802829,
+   "sha256": "0d4391b2ddeb16b87df098a4d50c6224293a7bc44fe1b406a90e0f2aec5f06e7",
+   "asset": "bd_0401_royal-variations-Forge-_1.20.1_2.0.5.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0401_royal-variations-Forge-_1.20.1_2.0.5.jar"
+  },
+  {
+   "path": "mods/rsls-forge-mc1.20.1-1.2.3.jar",
+   "size": 684266,
+   "sha256": "eb39cdc402b7aacefd05db575559f1fa564217049010658c74526c3486c0a5de",
+   "asset": "bd_0402_rsls-forge-mc1.20.1-1.2.3.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0402_rsls-forge-mc1.20.1-1.2.3.jar"
+  },
+  {
+   "path": "mods/rubidium-extra-0.5.4.4+mc1.20.1-build.131.jar",
+   "size": 568608,
+   "sha256": "32c28582040dfab4e167542bf319107296e9eff3cb17f4f576eba036f2d256da",
+   "asset": "bd_0403_rubidium-extra-0.5.4.4_mc1.20.1-build.131.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0403_rubidium-extra-0.5.4.4_mc1.20.1-build.131.jar"
+  },
+  {
+   "path": "mods/saturn-mc1.20.1-0.1.3.jar",
+   "size": 92319,
+   "sha256": "7e6dcc7c2b0db19ec2f965fac91a49e13dcc611f2d86f6bb56d7d68da901aaf8",
+   "asset": "bd_0404_saturn-mc1.20.1-0.1.3.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0404_saturn-mc1.20.1-0.1.3.jar"
+  },
+  {
+   "path": "mods/secondchanceforge-1.20-1.5.1.jar",
+   "size": 29581,
+   "sha256": "5f14e3e800955d977041877e78d7a98e033a8f8a8b2c8d6579ebf36b670d7434",
+   "asset": "bd_0405_secondchanceforge-1.20-1.5.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0405_secondchanceforge-1.20-1.5.1.jar"
+  },
+  {
+   "path": "mods/seriousplayeranimations-1.1.1.jar",
+   "size": 292607,
+   "sha256": "e806a058a7bb260bf805f20c870db4d9d099efb9f3953dd7f829e4bcd424e9fc",
+   "asset": "bd_0406_seriousplayeranimations-1.1.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0406_seriousplayeranimations-1.1.1.jar"
+  },
+  {
+   "path": "mods/servercore-forge-1.5.2+1.20.1.jar",
+   "size": 1508496,
+   "sha256": "d9ad4f456b6c36bac17a71cd12935fdccae69ca1e1fcd33857210758cb58e586",
+   "asset": "bd_0407_servercore-forge-1.5.2_1.20.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0407_servercore-forge-1.5.2_1.20.1.jar"
+  },
+  {
+   "path": "mods/shieldexp-forge-1.20.1-1.3.7.jar",
+   "size": 419824,
+   "sha256": "200d52e20c0eaf059d6975df6d428760755d883709e7c5896ce2ce00807db40d",
+   "asset": "bd_0408_shieldexp-forge-1.20.1-1.3.7.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0408_shieldexp-forge-1.20.1-1.3.7.jar"
+  },
+  {
+   "path": "mods/shutter-2.3.0-forge-1.20.1.jar",
+   "size": 1871222,
+   "sha256": "13e4c23e7a00c67a6628a4a5590df3e5c440c3c1460d21c86ff9be96db6b0853",
+   "asset": "bd_0409_shutter-2.3.0-forge-1.20.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0409_shutter-2.3.0-forge-1.20.1.jar"
+  },
+  {
+   "path": "mods/simplemenu-1.20.1-2.4.jar",
+   "size": 57198,
+   "sha256": "4372c7499e9dfa766648f54124b9992564ab20f0eb1ec998b8733d9f3c84ffaa",
+   "asset": "bd_0410_simplemenu-1.20.1-2.4.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0410_simplemenu-1.20.1-2.4.jar"
+  },
+  {
+   "path": "mods/simplybows-forge-neoforge-0.1.4.jar",
+   "size": 4051435,
+   "sha256": "70c77f7e2207393f2bbc8f58da06309378897252041e5102d249d33d64753a91",
+   "asset": "bd_0411_simplybows-forge-neoforge-0.1.4.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0411_simplybows-forge-neoforge-0.1.4.jar"
+  },
+  {
+   "path": "mods/simplyswords-forge-neoforge-1.70.2-1.20.1.jar",
+   "size": 15765792,
+   "sha256": "642e385ffda914f1b9411f0a457fe5fb5e05aa160dc44392dec9a549c2bcec21",
+   "asset": "bd_0412_simplyswords-forge-neoforge-1.70.2-1.20.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0412_simplyswords-forge-neoforge-1.70.2-1.20.1.jar"
+  },
+  {
+   "path": "mods/skinlayers3d-forge-1.11.2-mc1.20.1.jar",
+   "size": 2168901,
+   "sha256": "2d35eff3e2642e8a6f7fb4cc7461211699ee2e32b9644e0d3b3bd6ba1574551c",
+   "asset": "bd_0413_skinlayers3d-forge-1.11.2-mc1.20.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0413_skinlayers3d-forge-1.11.2-mc1.20.1.jar"
+  },
+  {
+   "path": "mods/smarterfarmers-1.20-2.1.2.jar",
+   "size": 223368,
+   "sha256": "9ee74cd1cd339529bbc15b1c2eef1a89094fa76678e04939f45477bf15d6e58a",
+   "asset": "bd_0414_smarterfarmers-1.20-2.1.2.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0414_smarterfarmers-1.20-2.1.2.jar"
+  },
+  {
+   "path": "mods/smoothboot(reloaded)-mc1.20.1-0.0.4.jar",
+   "size": 41044,
+   "sha256": "5a0d2682493ffa7b140a7b81f0d1e70c7536c97969397cf9e718e31391b5b9d5",
+   "asset": "bd_0415_smoothboot_reloaded_-mc1.20.1-0.0.4.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0415_smoothboot_reloaded_-mc1.20.1-0.0.4.jar"
+  },
+  {
+   "path": "mods/smoothchunk-1.20.1-4.4.jar",
+   "size": 17275,
+   "sha256": "3230102253dac2d3d433c438071b0a55fd61e00e326e3dbf7f5bb49c88b2b111",
+   "asset": "bd_0416_smoothchunk-1.20.1-4.4.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0416_smoothchunk-1.20.1-4.4.jar"
+  },
+  {
+   "path": "mods/snowundertrees-1.20.1-1.4.12.jar",
+   "size": 28536,
+   "sha256": "5c310b07efe17072d4bd87b85a4d11b086af6d4c30217936033954e6087c4f09",
+   "asset": "bd_0417_snowundertrees-1.20.1-1.4.12.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0417_snowundertrees-1.20.1-1.4.12.jar"
+  },
+  {
+   "path": "mods/snowy_tents-1.0.0 forge 1.20.1.jar",
+   "size": 11457,
+   "sha256": "0c7badaa4003f9aababc0b14274b2af48da42c5d1af5e3c5c72f7b9bf122fd18",
+   "asset": "bd_0418_snowy_tents-1.0.0_forge_1.20.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0418_snowy_tents-1.0.0_forge_1.20.1.jar"
+  },
+  {
+   "path": "mods/sodiumdynamiclights-forge-1.0.10-1.20.1.jar",
+   "size": 511601,
+   "sha256": "dff5325abb58c0c8526dffb80e764188bde045fd02ca6ed5e2bb76f0897d46f4",
+   "asset": "bd_0419_sodiumdynamiclights-forge-1.0.10-1.20.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0419_sodiumdynamiclights-forge-1.0.10-1.20.1.jar"
+  },
+  {
+   "path": "mods/sodiumextras-forge-1.0.7-1.20.1.jar",
+   "size": 438540,
+   "sha256": "ce9a13c5f07e350f9c0b86af9e096aedb91cbc72996e59646da61ec724f1e4df",
+   "asset": "bd_0420_sodiumextras-forge-1.0.7-1.20.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0420_sodiumextras-forge-1.0.7-1.20.1.jar"
+  },
+  {
+   "path": "mods/sodiumoptionsapi-forge-1.0.10-1.20.1.jar",
+   "size": 443978,
+   "sha256": "37ec0b6248f04e856e6e5ba2066c4ded9981ce128282a9b45cdb10b67b9c8415",
+   "asset": "bd_0421_sodiumoptionsapi-forge-1.0.10-1.20.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0421_sodiumoptionsapi-forge-1.0.10-1.20.1.jar"
+  },
+  {
+   "path": "mods/sophisticatedbackpacks-1.20.1-3.24.67.2109.jar",
+   "size": 1159096,
+   "sha256": "1e241870bc8aab7b709847e447156e12abc44d727ed7954b1c618da74347aa3b",
+   "asset": "bd_0422_sophisticatedbackpacks-1.20.1-3.24.67.2109.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0422_sophisticatedbackpacks-1.20.1-3.24.67.2109.jar"
+  },
+  {
+   "path": "mods/sophisticatedbackpackscreateintegration-1.20.1-0.1.9.151.jar",
+   "size": 86802,
+   "sha256": "8676b6a29ff074f33c90990d938ee7057767f359e53ac869b27e995670d70ccc",
+   "asset": "bd_0423_sophisticatedbackpackscreateintegration-1.20.1-0.1.9.151.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0423_sophisticatedbackpackscreateintegration-1.20.1-0.1.9.151.jar"
+  },
+  {
+   "path": "mods/sophisticatedcore-1.20.1-1.3.84.2308.jar",
+   "size": 1640160,
+   "sha256": "b9262af063edc20459262d3e99890f0a3ea68c86eeddebe63c806ce386079a96",
+   "asset": "bd_0424_sophisticatedcore-1.20.1-1.3.84.2308.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0424_sophisticatedcore-1.20.1-1.3.84.2308.jar"
+  },
+  {
+   "path": "mods/soul-fire-d-forge-1.20.1-4.0.11.jar",
+   "size": 341463,
+   "sha256": "e9b20bc98b30a6186bf6fc5521e9b130b1d0a1e20e9588cf438f56e81ba07380",
+   "asset": "bd_0425_soul-fire-d-forge-1.20.1-4.0.11.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0425_soul-fire-d-forge-1.20.1-4.0.11.jar"
+  },
+  {
+   "path": "mods/soulbound-forge-1.0.0+1.20.1.jar",
+   "size": 24133,
+   "sha256": "151cec836ac07fab1ad02fa949cba21b60f3bedba9dd1446e9fdbaa7914f198c",
+   "asset": "bd_0426_soulbound-forge-1.0.0_1.20.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0426_soulbound-forge-1.0.0_1.20.1.jar"
+  },
+  {
+   "path": "mods/sound-physics-remastered-forge-1.20.1-1.4.10.jar",
+   "size": 203819,
+   "sha256": "57ce3c7d5abe724d9fb82f3d068b7717a56b94b7d3ea98f90a2f9ca61c8f57b1",
+   "asset": "bd_0427_sound-physics-remastered-forge-1.20.1-1.4.10.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0427_sound-physics-remastered-forge-1.20.1-1.4.10.jar"
+  },
+  {
+   "path": "mods/spark-1.10.53-forge.jar",
+   "size": 3114590,
+   "sha256": "eba275ba9bb0cb5b542913c3138c6eeff6a752898266d63d125d185f26ac99ed",
+   "asset": "bd_0428_spark-1.10.53-forge.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0428_spark-1.10.53-forge.jar"
+  },
+  {
+   "path": "mods/sparsestructuresreforged-1.20.1-0.0.1.jar",
+   "size": 9240,
+   "sha256": "c0e2e3cfeed69b8b3115b5b9e254b52837fef12da460ce5d0463bec09b5c8151",
+   "asset": "bd_0429_sparsestructuresreforged-1.20.1-0.0.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0429_sparsestructuresreforged-1.20.1-0.0.1.jar"
+  },
+  {
+   "path": "mods/spawnbalanceutility-1.20-46.13.7.jar",
+   "size": 66767,
+   "sha256": "de37dffa899ae6a25d745b8c6c2d30569e3fd335e737466545fe407f86cf9cd7",
+   "asset": "bd_0430_spawnbalanceutility-1.20-46.13.7.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0430_spawnbalanceutility-1.20-46.13.7.jar"
+  },
+  {
+   "path": "mods/stardew_fishing-3.9-1.20.1.jar",
+   "size": 1337415,
+   "sha256": "c1ff2c283da6752aeffba68333c1c4b5469467982f316b251caf2ed879a20652",
+   "asset": "bd_0431_stardew_fishing-3.9-1.20.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0431_stardew_fishing-3.9-1.20.1.jar"
+  },
+  {
+   "path": "mods/statuseffectbars-1.20.1-Forge-1.0.3.jar",
+   "size": 212980,
+   "sha256": "5f055a6a366abf1e2aad212cda4bed2c670f521c8cce6184e59581a348e90931",
+   "asset": "bd_0432_statuseffectbars-1.20.1-Forge-1.0.3.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0432_statuseffectbars-1.20.1-Forge-1.0.3.jar"
+  },
+  {
+   "path": "mods/structure_gel-1.20.1-2.16.2.jar",
+   "size": 966028,
+   "sha256": "1584a5aed31c0f63e53c29d53cf4e069cdabf358e785240cc500702dc5918e3e",
+   "asset": "bd_0433_structure_gel-1.20.1-2.16.2.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0433_structure_gel-1.20.1-2.16.2.jar"
+  },
+  {
+   "path": "mods/structureessentials-1.20.1-5.1.jar",
+   "size": 63216,
+   "sha256": "e6a027c600378f26ead8f8299ebf3c64dace6565c758300a4d0b8599ad6974af",
+   "asset": "bd_0434_structureessentials-1.20.1-5.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0434_structureessentials-1.20.1-5.1.jar"
+  },
+  {
+   "path": "mods/structurify-forge-1.0.21+mc1.20.1.jar",
+   "size": 789793,
+   "sha256": "73fc1c9bf04532dd291093f3531c7881783efa8f0a9a9dc5c317b9f8d75a3ee6",
+   "asset": "bd_0435_structurify-forge-1.0.21_mc1.20.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0435_structurify-forge-1.0.21_mc1.20.1.jar"
+  },
+  {
+   "path": "mods/supermartijn642configlib-1.1.8-forge-mc1.20.jar",
+   "size": 206584,
+   "sha256": "bea425ef7e9cd27a7fc0f4b89e00cbd0a1ee050f071ecaa9f28f7238f400f0a3",
+   "asset": "bd_0436_supermartijn642configlib-1.1.8-forge-mc1.20.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0436_supermartijn642configlib-1.1.8-forge-mc1.20.jar"
+  },
+  {
+   "path": "mods/supplementaries-1.20-3.1.42-forge.jar",
+   "size": 13661432,
+   "sha256": "f58c2a725336f263e94870347df116e0198d7a8c36a6f7bdf065c566b0248811",
+   "asset": "bd_0437_supplementaries-1.20-3.1.42-forge.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0437_supplementaries-1.20-3.1.42-forge.jar"
+  },
+  {
+   "path": "mods/suppsquared-1.20-1.1.29.jar",
+   "size": 922956,
+   "sha256": "a972bcd468df4151d26bdfe5602e6e16fbd22efa23ba222e136d8b90c533d6bd",
+   "asset": "bd_0438_suppsquared-1.20-1.1.29.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0438_suppsquared-1.20-1.1.29.jar"
+  },
+  {
+   "path": "mods/swinginglanterns-forge-1.20.1-2.1.2.jar",
+   "size": 2092014,
+   "sha256": "31718886fd80b73072df8c7a3c647174c775c0369a1accaf94edb18a6237f41f",
+   "asset": "bd_0439_swinginglanterns-forge-1.20.1-2.1.2.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0439_swinginglanterns-forge-1.20.1-2.1.2.jar"
+  },
+  {
+   "path": "mods/temporalapi-1.6.7.jar",
+   "size": 216661,
+   "sha256": "4d75401d454b77a2383bf8a7e8373af873d9ef6751e0f9f44f46451ab08dceb9",
+   "asset": "bd_0440_temporalapi-1.6.7.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0440_temporalapi-1.6.7.jar"
+  },
+  {
+   "path": "mods/theinkarena-1.3.1-forge-1.20.1.jar",
+   "size": 1916475,
+   "sha256": "5d27b692fd30d540a13afbc0d68438c7ec7e0e73f220065cf3aa01260ffbbfec",
+   "asset": "bd_0441_theinkarena-1.3.1-forge-1.20.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0441_theinkarena-1.3.1-forge-1.20.1.jar"
+  },
+  {
+   "path": "mods/tidal-towns-2.0.jar",
+   "size": 586133,
+   "sha256": "349ab80789a83bca9dd9fc1d9f9244962b808ff358a27eba465fe93a081d35a4",
+   "asset": "bd_0442_tidal-towns-2.0.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0442_tidal-towns-2.0.jar"
+  },
+  {
+   "path": "mods/tlc_forge-1.0.3-R-1.20.X.jar",
+   "size": 713860,
+   "sha256": "bb7da52ed3f577b7b1d16bd97951d1cc15552195cc494a7efe35d109198d9878",
+   "asset": "bd_0443_tlc_forge-1.0.3-R-1.20.X.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0443_tlc_forge-1.0.3-R-1.20.X.jar"
+  },
+  {
+   "path": "mods/toms_storage-1.20-1.7.1.jar",
+   "size": 520148,
+   "sha256": "08552be86f960111e501227707dc089c91b8a55f6c1be09baee188338576ff9b",
+   "asset": "bd_0444_toms_storage-1.20-1.7.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0444_toms_storage-1.20-1.7.1.jar"
+  },
+  {
+   "path": "mods/too_many_bows-forge-4.2.3.jar",
+   "size": 1141232,
+   "sha256": "0dfe2d82c553eeec9b3639bd99ea0f006b8f65a2e5aa0a01607b37fa8a63dde3",
+   "asset": "bd_0445_too_many_bows-forge-4.2.3.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0445_too_many_bows-forge-4.2.3.jar"
+  },
+  {
+   "path": "mods/toofast-1.20-0.4.3.5.jar",
+   "size": 3875,
+   "sha256": "5dc0fc5687c43ad9cec522ebb6eda9d9c84edc5b0c401721e91450b1ef57de5a",
+   "asset": "bd_0446_toofast-1.20-0.4.3.5.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0446_toofast-1.20-0.4.3.5.jar"
+  },
+  {
+   "path": "mods/torch-hit-forge-1.20.1-7.0.0.jar",
+   "size": 1236155,
+   "sha256": "3c050205dea5c1a4d2b2a611e2f1ba390af252315dfb7d8a7e75379e71e4e5ee",
+   "asset": "bd_0447_torch-hit-forge-1.20.1-7.0.0.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0447_torch-hit-forge-1.20.1-7.0.0.jar"
+  },
+  {
+   "path": "mods/trade-cycling-forge-1.20.1-1.0.18.jar",
+   "size": 84453,
+   "sha256": "05e2a8a188978602a5cec25d733948c0413a63859c02bb60ec54c380c5f4609e",
+   "asset": "bd_0448_trade-cycling-forge-1.20.1-1.0.18.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0448_trade-cycling-forge-1.20.1-1.0.18.jar"
+  },
+  {
+   "path": "mods/trading_floor-forge-1.20.1-2.0.5.jar",
+   "size": 288762,
+   "sha256": "60cc683061c80d532f7c63ca71fc9cb36f483479c565cdc669c9599ccb1f4a7b",
+   "asset": "bd_0449_trading_floor-forge-1.20.1-2.0.5.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0449_trading_floor-forge-1.20.1-2.0.5.jar"
+  },
+  {
+   "path": "mods/trashslot-forge-1.20.1-15.1.5.jar",
+   "size": 117983,
+   "sha256": "7f038937dffeebc3885d347c47622d504a562da0bcce7873c50f2753db0a3746",
+   "asset": "bd_0450_trashslot-forge-1.20.1-15.1.5.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0450_trashslot-forge-1.20.1-15.1.5.jar"
+  },
+  {
+   "path": "mods/treasuredistance-1.20-1.2.jar",
+   "size": 6594,
+   "sha256": "eb60a6695f316ab71bbd2cabc373bbe7cebe110a8b804b41a05b6de0c9188e2a",
+   "asset": "bd_0451_treasuredistance-1.20-1.2.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0451_treasuredistance-1.20-1.2.jar"
+  },
+  {
+   "path": "mods/trotting_wagons-1.0.4.jar",
+   "size": 1399413,
+   "sha256": "0c5a99131a2ebe7a4bda783be38a5ca4059820a86a8a604a58f42882cd15b839",
+   "asset": "bd_0452_trotting_wagons-1.0.4.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0452_trotting_wagons-1.0.4.jar"
+  },
+  {
+   "path": "mods/tru.e-ending-v1.1.0c.jar",
+   "size": 5525883,
+   "sha256": "3bf63a4ed7cb9a75727da2301fe0642ce74c9e0384cdb79e9b3570d3ab320aaa",
+   "asset": "bd_0453_tru.e-ending-v1.1.0c.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0453_tru.e-ending-v1.1.0c.jar"
+  },
+  {
+   "path": "mods/txnilib-forge-1.0.24-1.20.1.jar",
+   "size": 3743339,
+   "sha256": "71ca69345ef763903213e0b0db3c9c07d2a090ad311d1de66c31798a813a9d0e",
+   "asset": "bd_0454_txnilib-forge-1.0.24-1.20.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0454_txnilib-forge-1.0.24-1.20.1.jar"
+  },
+  {
+   "path": "mods/undergardendelight-2.0.3-forge-1.20.1.jar",
+   "size": 787445,
+   "sha256": "8d1de4c1c28b3b2e63d69743b8e6f954fb93b34057c293b16760b54f93bcf7c0",
+   "asset": "bd_0455_undergardendelight-2.0.3-forge-1.20.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0455_undergardendelight-2.0.3-forge-1.20.1.jar"
+  },
+  {
+   "path": "mods/underground-rivers-1.0.1-forge-1.20.1.jar",
+   "size": 40473,
+   "sha256": "228f165ad50499013dbb490cb23d0580026fb01782a7776e27c1d4ec45defc0e",
+   "asset": "bd_0456_underground-rivers-1.0.1-forge-1.20.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0456_underground-rivers-1.0.1-forge-1.20.1.jar"
+  },
+  {
+   "path": "mods/untitledduckmod-1.5.2-forge-1.20.1.jar",
+   "size": 303415,
+   "sha256": "8d7186db4c3505f58feb2c8c90eccc35d3dc4ae0307d660369b5dfb7ad313b3d",
+   "asset": "bd_0457_untitledduckmod-1.5.2-forge-1.20.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0457_untitledduckmod-1.5.2-forge-1.20.1.jar"
+  },
+  {
+   "path": "mods/upgrade_aquatic-1.20.1-6.0.3.jar",
+   "size": 4981396,
+   "sha256": "f710dee89a146936b0a126bb429f4f741efb4f7374d8ed1d9db5d0bab172e24c",
+   "asset": "bd_0458_upgrade_aquatic-1.20.1-6.0.3.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0458_upgrade_aquatic-1.20.1-6.0.3.jar"
+  },
+  {
+   "path": "mods/valhelsia_core-forge-1.20.1-1.1.2.jar",
+   "size": 203313,
+   "sha256": "d52ae1941c76ff57ee61943b38b5ae95a1e4bffa39604946bee1cfe52964f690",
+   "asset": "bd_0459_valhelsia_core-forge-1.20.1-1.1.2.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0459_valhelsia_core-forge-1.20.1-1.1.2.jar"
+  },
+  {
+   "path": "mods/valhelsia_furniture-forge-1.20.1-1.1.3.jar",
+   "size": 4518058,
+   "sha256": "92a4de3ca0feb394796da32ef981a7a04a95cac25a0b32f14e9bbba20abbea07",
+   "asset": "bd_0460_valhelsia_furniture-forge-1.20.1-1.1.3.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0460_valhelsia_furniture-forge-1.20.1-1.1.3.jar"
+  },
+  {
+   "path": "mods/valhelsia_structures-forge-1.20.1-1.1.2.jar",
+   "size": 2569623,
+   "sha256": "ce2196035200ff1f07ce209d17aae98c0670db601128a3b970edcd69095edd6a",
+   "asset": "bd_0461_valhelsia_structures-forge-1.20.1-1.1.2.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0461_valhelsia_structures-forge-1.20.1-1.1.2.jar"
+  },
+  {
+   "path": "mods/veinmining-forge-1.5.0+1.20.1.jar",
+   "size": 230264,
+   "sha256": "0863db13b3e13ec5fd077df1b64c21ab7637048880713c859246a6e1d7144460",
+   "asset": "bd_0462_veinmining-forge-1.5.0_1.20.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0462_veinmining-forge-1.5.0_1.20.1.jar"
+  },
+  {
+   "path": "mods/visual_keybinder-1.20.1 - 0.1.12.jar",
+   "size": 258438,
+   "sha256": "9dadb23df8b1b232499565bc486220af6f81f62d2bfe6fe6e9deeb9502df0847",
+   "asset": "bd_0463_visual_keybinder-1.20.1_-_0.1.12.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0463_visual_keybinder-1.20.1_-_0.1.12.jar"
+  },
+  {
+   "path": "mods/visuality-forge-2.2.0.jar",
+   "size": 226834,
+   "sha256": "0eb8b00fb8e3bef96930a13a6abeec6fde624baf95886d54e82986f03998d88e",
+   "asset": "bd_0464_visuality-forge-2.2.0.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0464_visuality-forge-2.2.0.jar"
+  },
+  {
+   "path": "mods/voicechat-forge-1.20.1-2.6.22.jar",
+   "size": 4923439,
+   "sha256": "f171e99fa99f007ef013af5306f6c490fe79a11be7e1b18940147d75ced045b9",
+   "asset": "bd_0465_voicechat-forge-1.20.1-2.6.22.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0465_voicechat-forge-1.20.1-2.6.22.jar"
+  },
+  {
+   "path": "mods/voidtotem-forge-1.20-3.0.1.jar",
+   "size": 69915,
+   "sha256": "6578e2f4322c7bf0ede69f118d6f601481e1e319ef790b097be8e724b9391947",
+   "asset": "bd_0466_voidtotem-forge-1.20-3.0.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0466_voidtotem-forge-1.20-3.0.1.jar"
+  },
+  {
+   "path": "mods/watut-forge-1.20.1-1.2.3.jar",
+   "size": 435496,
+   "sha256": "19a7291187e1074dac0ade56f95cdb84936e8563c55afdc0b86c90ea7cd80a9e",
+   "asset": "bd_0467_watut-forge-1.20.1-1.2.3.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0467_watut-forge-1.20.1-1.2.3.jar"
+  },
+  {
+   "path": "mods/waystones-forge-1.20.1-14.1.21.jar",
+   "size": 536782,
+   "sha256": "fd6fe3c645328ea7be5bc6723d02c881e34650e0cbd4527ba59e42fa4cbe3c80",
+   "asset": "bd_0468_waystones-forge-1.20.1-14.1.21.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0468_waystones-forge-1.20.1-14.1.21.jar"
+  },
+  {
+   "path": "mods/wither_spawn_animation-1.6.2-forge-1.20.1.jar",
+   "size": 1597707,
+   "sha256": "151d1ff58ad02fa4361877d764f3fd5cccb037c60ef51db33d715548fb1e33ac",
+   "asset": "bd_0469_wither_spawn_animation-1.6.2-forge-1.20.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0469_wither_spawn_animation-1.6.2-forge-1.20.1.jar"
+  },
+  {
+   "path": "mods/wither_spawn_fix_wsa_compatible-1.1.0-forge-1.20.1.jar",
+   "size": 447474,
+   "sha256": "f1df9c70b361894cc8d3c318b04bc44809986f172928eafb1545201d624deca2",
+   "asset": "bd_0470_wither_spawn_fix_wsa_compatible-1.1.0-forge-1.20.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0470_wither_spawn_fix_wsa_compatible-1.1.0-forge-1.20.1.jar"
+  },
+  {
+   "path": "mods/witherreincarnated-1.20.1-1.0.5.jar",
+   "size": 12807443,
+   "sha256": "00589726de7d82628d92761394a8a3e6b153c28942f50c9ae6ba7860b0fab80a",
+   "asset": "bd_0471_witherreincarnated-1.20.1-1.0.5.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0471_witherreincarnated-1.20.1-1.0.5.jar"
+  },
+  {
+   "path": "mods/witherstormmod-1.20.1-4.2.1-all.jar",
+   "size": 47342265,
+   "sha256": "a23c019b1465c87ba506ada49aa815866e5353ebdc2be3284d9087ff080018ac",
+   "asset": "bd_0472_witherstormmod-1.20.1-4.2.1-all.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0472_witherstormmod-1.20.1-4.2.1-all.jar"
+  },
+  {
+   "path": "mods/woodworks-1.20.1-3.0.2.jar",
+   "size": 1438278,
+   "sha256": "b5c5e44202ec9387b46bf44c7b915f33bdfe4810387db9c65679a44d9e4c1260",
+   "asset": "bd_0473_woodworks-1.20.1-3.0.2.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0473_woodworks-1.20.1-3.0.2.jar"
+  },
+  {
+   "path": "mods/xaerominimap-forge-1.20.1-26.6.0.jar",
+   "size": 2196194,
+   "sha256": "9b39cd06094d7631c8614d172d0ba8399c71c981530af417f12a7909fcb855bd",
+   "asset": "bd_0474_xaerominimap-forge-1.20.1-26.6.0.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0474_xaerominimap-forge-1.20.1-26.6.0.jar"
+  },
+  {
+   "path": "mods/xaeros_waystones_compatibility-1.1 - 1.20.1.jar",
+   "size": 325969,
+   "sha256": "d330d9cb7592035cf580a75621b1113c0fc50dd1ad7e1b5b071155930394f3da",
+   "asset": "bd_0475_xaeros_waystones_compatibility-1.1_-_1.20.1.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0475_xaeros_waystones_compatibility-1.1_-_1.20.1.jar"
+  },
+  {
+   "path": "mods/xaeroworldmap-forge-1.20.1-1.47.0.jar",
+   "size": 1429424,
+   "sha256": "88c6d844163c95a94d92bc6d87d9011cc840bd6207c3099a81b113d4450a3f6b",
+   "asset": "bd_0476_xaeroworldmap-forge-1.20.1-1.47.0.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0476_xaeroworldmap-forge-1.20.1-1.47.0.jar"
+  },
+  {
+   "path": "mods/yet_another_config_lib_v3-3.6.6+1.20.1-forge.jar",
+   "size": 1105891,
+   "sha256": "bd05da3d9df29b914165583f1c6dfd918a138996447ff32c0418329824027a8f",
+   "asset": "bd_0477_yet_another_config_lib_v3-3.6.6_1.20.1-forge.jar",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0477_yet_another_config_lib_v3-3.6.6_1.20.1-forge.jar"
+  },
+  {
+   "path": "resourcepacks/Alex's Caves Compat 1.0.0.zip",
+   "size": 124409,
+   "sha256": "1c550188d87fb365d53600662ce87e53d38db6f5c13b86864dceac65ef86d794",
+   "asset": "bd_0478_Alex_s_Caves_Compat_1.0.0.zip",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0478_Alex_s_Caves_Compat_1.0.0.zip"
+  },
+  {
+   "path": "resourcepacks/Alex's Titles 2.0.zip",
+   "size": 305549,
+   "sha256": "48baead569c25d41f34d55cd37855305fd7a560b2bf21bf791a8b30d0d826853",
+   "asset": "bd_0479_Alex_s_Titles_2.0.zip",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0479_Alex_s_Titles_2.0.zip"
+  },
+  {
+   "path": "resourcepacks/Better+Lanterns+v1.2(mc-1.20.1).zip",
+   "size": 51369,
+   "sha256": "9027aa28f55277f191cde0a2cc67ee8e85e46744046875da4343f081c9fc941d",
+   "asset": "bd_0480_Better_Lanterns_v1.2_mc-1.20.1_.zip",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0480_Better_Lanterns_v1.2_mc-1.20.1_.zip"
+  },
+  {
+   "path": "resourcepacks/Better_End_Portal_Frame_(1.20).zip",
+   "size": 5380,
+   "sha256": "1d718af5b17f1f81ad5d9918725377ee6942dbcb44a6330e0cd3584fa651838c",
+   "asset": "bd_0481_Better_End_Portal_Frame__1.20_.zip",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0481_Better_End_Portal_Frame__1.20_.zip"
+  },
+  {
+   "path": "resourcepacks/Beyond-Default-Dark-Mode-Compat.zip",
+   "size": 3741855,
+   "sha256": "d431a0c11b8fa7af218f7dc4eb9f519b899138dac0bdc1953f16d031b4f03513",
+   "asset": "bd_0482_Beyond-Default-Dark-Mode-Compat.zip",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0482_Beyond-Default-Dark-Mode-Compat.zip"
+  },
+  {
+   "path": "resourcepacks/Beyond-Depth-Advancement-Plaques.zip",
+   "size": 11371,
+   "sha256": "7c15e5117989782e15eb2b07515839160ab004a1fcf29217b960b2ae61b658b6",
+   "asset": "bd_0483_Beyond-Depth-Advancement-Plaques.zip",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0483_Beyond-Depth-Advancement-Plaques.zip"
+  },
+  {
+   "path": "resourcepacks/Beyond-Depth-FTB-Quests-Textures.zip",
+   "size": 62665,
+   "sha256": "db40646bad1de0fad89da219d94a37025ddff18c009ef274319228865b67494f",
+   "asset": "bd_0484_Beyond-Depth-FTB-Quests-Textures.zip",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0484_Beyond-Depth-FTB-Quests-Textures.zip"
+  },
+  {
+   "path": "resourcepacks/Cataclysmic_tunes_V8(Maledictus_update).zip",
+   "size": 86794575,
+   "sha256": "f30ffa7a7356331f39355fe1a1640c7792af6076077805a2428ab120e4482395",
+   "asset": "bd_0485_Cataclysmic_tunes_V8_Maledictus_update_.zip",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0485_Cataclysmic_tunes_V8_Maledictus_update_.zip"
+  },
+  {
+   "path": "resourcepacks/Clear-Glass-Pack-1.20-1.20.1.zip",
+   "size": 569692,
+   "sha256": "60838806fa6f33c926a26e152b3860c9491547048972f8b0e1ad0bbed968d774",
+   "asset": "bd_0486_Clear-Glass-Pack-1.20-1.20.1.zip",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0486_Clear-Glass-Pack-1.20-1.20.1.zip"
+  },
+  {
+   "path": "resourcepacks/Default-Dark-Mode-1.20-2023.7.0.zip",
+   "size": 664752,
+   "sha256": "22a0ad68393273203649d058f1b7788cbdb08b38f6923cd9d6ade8ae33565dc6",
+   "asset": "bd_0487_Default-Dark-Mode-1.20-2023.7.0.zip",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0487_Default-Dark-Mode-1.20-2023.7.0.zip"
+  },
+  {
+   "path": "resourcepacks/Deyond-Depth-PanoramaV3.zip",
+   "size": 12890045,
+   "sha256": "673bc7fb3472b56aa183b17a378545c6df7e5d25369499b722b9ced3fa837f2b",
+   "asset": "bd_0488_Deyond-Depth-PanoramaV3.zip",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0488_Deyond-Depth-PanoramaV3.zip"
+  },
+  {
+   "path": "resourcepacks/EnderEyes_1.21.9_v3.1.zip",
+   "size": 250923,
+   "sha256": "9d85e08b384306ce2cf559c1b40e7e3b8bc6c6cba7b895970fed89fe991e8d46",
+   "asset": "bd_0489_EnderEyes_1.21.9_v3.1.zip",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0489_EnderEyes_1.21.9_v3.1.zip"
+  },
+  {
+   "path": "resourcepacks/FA+All_Extensions-v1.4.zip",
+   "size": 260285,
+   "sha256": "cf6425feb0bad40c9124c361c4d962ee557fea6dfde5799b04560b8fb0f72961",
+   "asset": "bd_0490_FA_All_Extensions-v1.4.zip",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0490_FA_All_Extensions-v1.4.zip"
+  },
+  {
+   "path": "resourcepacks/Fancy Crops v1.3.zip",
+   "size": 92779,
+   "sha256": "0c26af02ec87d523e195cab9638391febbc0ce39bff3a8978d44b88e28771755",
+   "asset": "bd_0491_Fancy_Crops_v1.3.zip",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0491_Fancy_Crops_v1.3.zip"
+  },
+  {
+   "path": "resourcepacks/Farcr's Re-Craft V2.20.1.zip",
+   "size": 500153,
+   "sha256": "86d4823e94badfd7fdb03af25a5fa5ea20062bfacd3d5c0f8a93f795faadf96b",
+   "asset": "bd_0492_Farcr_s_Re-Craft_V2.20.1.zip",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0492_Farcr_s_Re-Craft_V2.20.1.zip"
+  },
+  {
+   "path": "resourcepacks/FreshAnimations_v1.9.2.zip",
+   "size": 516256,
+   "sha256": "7ecee4567bd999ce6d45897b0b196a9342ff325f550031a15fffaaf81342dc1b",
+   "asset": "bd_0493_FreshAnimations_v1.9.2.zip",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0493_FreshAnimations_v1.9.2.zip"
+  },
+  {
+   "path": "resourcepacks/FreshCompats_v1.6.zip",
+   "size": 514819,
+   "sha256": "0fe5e8edb0d7806fe8aa703ce61a6f2f2ec6ed0dd2e1afbf7ee617a33321445f",
+   "asset": "bd_0494_FreshCompats_v1.6.zip",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0494_FreshCompats_v1.6.zip"
+  },
+  {
+   "path": "resourcepacks/Just Fancy Torches v2.0.zip",
+   "size": 146197,
+   "sha256": "5555f8f33b3e6cf797db2336eb758da9609e24dae2e9d023da1534d9afccd455",
+   "asset": "bd_0495_Just_Fancy_Torches_v2.0.zip",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0495_Just_Fancy_Torches_v2.0.zip"
+  },
+  {
+   "path": "resourcepacks/Leoseeeabsmobsretexture.zip",
+   "size": 62625,
+   "sha256": "2638332a305e2a57261309ba341f313ddd2d6e1efc665001a52a7d1dabb05f2f",
+   "asset": "bd_0496_Leoseeeabsmobsretexture.zip",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0496_Leoseeeabsmobsretexture.zip"
+  },
+  {
+   "path": "resourcepacks/MCA_resourcepack-V3.zip",
+   "size": 201385,
+   "sha256": "f0fcdccc3a16f9a1a4d26ff9e24678d2fc59eb375916c97cd43a92e79a4608f5",
+   "asset": "bd_0497_MCA_resourcepack-V3.zip",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0497_MCA_resourcepack-V3.zip"
+  },
+  {
+   "path": "resourcepacks/Medieval_Style_Lootr.zip",
+   "size": 23350,
+   "sha256": "263ba0e3005ca841c6458c1271014fab630ade3f0db8da490c82c6cdeee8079b",
+   "asset": "bd_0498_Medieval_Style_Lootr.zip",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0498_Medieval_Style_Lootr.zip"
+  },
+  {
+   "path": "resourcepacks/Modded Omelet [120] [171].zip",
+   "size": 3649269,
+   "sha256": "1808b2edc0f575c94b539ad1c9b837f525e60295724789db031362193fd93698",
+   "asset": "bd_0499_Modded_Omelet_120_171_.zip",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0499_Modded_Omelet_120_171_.zip"
+  },
+  {
+   "path": "resourcepacks/More Cave Sounds.zip",
+   "size": 7001413,
+   "sha256": "9085863783ed44d1cf95a594ff3502e705112a58d398a1f381b25815464b5412",
+   "asset": "bd_0500_More_Cave_Sounds.zip",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0500_More_Cave_Sounds.zip"
+  },
+  {
+   "path": "resourcepacks/Shiny Trims v5 (Vanilla Animated).zip",
+   "size": 11893,
+   "sha256": "200b4c21f0337c08b56d55bf06326842a7522bba6be104f846ab2cbaa9c1df7b",
+   "asset": "bd_0501_Shiny_Trims_v5_Vanilla_Animated_.zip",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0501_Shiny_Trims_v5_Vanilla_Animated_.zip"
+  },
+  {
+   "path": "resourcepacks/SimplySwordsWhimscape_v1.1.zip",
+   "size": 617167,
+   "sha256": "60a4f88132cf8d9d1927e13bf927da7e6452fa239d5c081ba241edc5f09ae321",
+   "asset": "bd_0502_SimplySwordsWhimscape_v1.1.zip",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0502_SimplySwordsWhimscape_v1.1.zip"
+  },
+  {
+   "path": "resourcepacks/SkyVillages-FarmersDelightCompat-1.20.1-1.0.3.zip",
+   "size": 32988,
+   "sha256": "20818ce82e68755bf55cd73e137fd4b871e1e3f57987297308980bfff5efcc76",
+   "asset": "bd_0503_SkyVillages-FarmersDelightCompat-1.20.1-1.0.3.zip",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0503_SkyVillages-FarmersDelightCompat-1.20.1-1.0.3.zip"
+  },
+  {
+   "path": "resourcepacks/SkyVillages-SupplementariesCompat-1.20.1-1.0.3.1.zip",
+   "size": 83151,
+   "sha256": "0966c5088950f353b5b515ce92f41e39c2b7fb18d356559c5f42ec976de7c579",
+   "asset": "bd_0504_SkyVillages-SupplementariesCompat-1.20.1-1.0.3.1.zip",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0504_SkyVillages-SupplementariesCompat-1.20.1-1.0.3.1.zip"
+  },
+  {
+   "path": "resourcepacks/SkyVillages-WaystonesCompat-1.20.1-1.0.3.zip",
+   "size": 11795,
+   "sha256": "a0a99b5f4f49425ddef42d5ee8660a5ec73e85614ba9d0070d28119efc49130f",
+   "asset": "bd_0505_SkyVillages-WaystonesCompat-1.20.1-1.0.3.zip",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0505_SkyVillages-WaystonesCompat-1.20.1-1.0.3.zip"
+  },
+  {
+   "path": "resourcepacks/Slightly-Improved-Font-1.1.5.zip",
+   "size": 74599,
+   "sha256": "b991537dd86f7dee818d8d059b8beb21d17d606ae797865e0c71b8cc9918c1de",
+   "asset": "bd_0506_Slightly-Improved-Font-1.1.5.zip",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0506_Slightly-Improved-Font-1.1.5.zip"
+  },
+  {
+   "path": "resourcepacks/SmoothDrawers_1.20.1_v2.zip",
+   "size": 288405,
+   "sha256": "012de94ff7fd2cec7568c0637a2e4c07707891d8a2a2b4b6c7e59eadf4b5fe57",
+   "asset": "bd_0507_SmoothDrawers_1.20.1_v2.zip",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0507_SmoothDrawers_1.20.1_v2.zip"
+  },
+  {
+   "path": "resourcepacks/Soft-Weather-1.0-1.20.zip",
+   "size": 6527,
+   "sha256": "456cd5c50c82b8c870208a63b8ccdbbd5345dc0104cbf6fce700fd32032d93da",
+   "asset": "bd_0508_Soft-Weather-1.0-1.20.zip",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0508_Soft-Weather-1.0-1.20.zip"
+  },
+  {
+   "path": "resourcepacks/Tom's Create Style 1.0.zip",
+   "size": 746301,
+   "sha256": "d4c55d7d0cb8b987a40f934e06a184eec087daa49fd47303c1887d2c898d33f7",
+   "asset": "bd_0509_Tom_s_Create_Style_1.0.zip",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0509_Tom_s_Create_Style_1.0.zip"
+  },
+  {
+   "path": "resourcepacks/Visual Titles.zip",
+   "size": 321764,
+   "sha256": "9d6a4220fb47edad0a49f7e1350ffda5deabd5e1d480fa54e7f37ae387da58d3",
+   "asset": "bd_0510_Visual_Titles.zip",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0510_Visual_Titles.zip"
+  },
+  {
+   "path": "resourcepacks/[Compressed] Alternative Rain Sounds 1.20-1.20.1.zip",
+   "size": 812169,
+   "sha256": "97076cde8a3136f2e2d8308489014bb33b362d5dfa203b07bfae2a305a5803e7",
+   "asset": "bd_0511_Compressed_Alternative_Rain_Sounds_1.20-1.20.1.zip",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0511_Compressed_Alternative_Rain_Sounds_1.20-1.20.1.zip"
+  },
+  {
+   "path": "resourcepacks/boss-refreshed-v2-1.19-1.21.zip",
+   "size": 237777,
+   "sha256": "2e61371fff5a0db6b602fc9d74beebb9f42966f36527801195d477e1500c26dc",
+   "asset": "bd_0512_boss-refreshed-v2-1.19-1.21.zip",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0512_boss-refreshed-v2-1.19-1.21.zip"
+  },
+  {
+   "path": "resourcepacks/cubic-sun-moon-v1.8.4a.zip",
+   "size": 11456373,
+   "sha256": "3400b8dbd4e292538fe33ee6463533ea6d80f75e337daf533a94ef68f8611e49",
+   "asset": "bd_0513_cubic-sun-moon-v1.8.4a.zip",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0513_cubic-sun-moon-v1.8.4a.zip"
+  },
+  {
+   "path": "resourcepacks/enchant icons 1.20 v1.3.zip",
+   "size": 164822,
+   "sha256": "9b10dc244acfb9474f59618005b8fcea5c99d43b71d4a7467c79dbe5ac0560fd",
+   "asset": "bd_0514_enchant_icons_1.20_v1.3.zip",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0514_enchant_icons_1.20_v1.3.zip"
+  },
+  {
+   "path": "resourcepacks/freshly-modded-1-5-10.zip",
+   "size": 490895,
+   "sha256": "a680645ed631c7f270fa1dc9b71e1ed690a7bc152803ba8a0b93069e5a886b6d",
+   "asset": "bd_0515_freshly-modded-1-5-10.zip",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0515_freshly-modded-1-5-10.zip"
+  },
+  {
+   "path": "resourcepacks/malfu_simple_animation-1.0.zip",
+   "size": 14574,
+   "sha256": "7e2d740316929a9c03ee39adb645f48df8ecab44e82e316b45861613361b2f6b",
+   "asset": "bd_0516_malfu_simple_animation-1.0.zip",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0516_malfu_simple_animation-1.0.zip"
+  },
+  {
+   "path": "resourcepacks/reinforced_leather19.zip",
+   "size": 19066,
+   "sha256": "a43c80babafd6996f831bfffa1b70638d07335050ea0ab767e797d0cc5879127",
+   "asset": "bd_0517_reinforced_leather19.zip",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0517_reinforced_leather19.zip"
+  },
+  {
+   "path": "resourcepacks/updated_aquaculture-1.1.zip",
+   "size": 705425,
+   "sha256": "1a2f6758a475656779e50b4b60ff880efe2f5d7ab9b81a276400b7a65234a133",
+   "asset": "bd_0518_updated_aquaculture-1.1.zip",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0518_updated_aquaculture-1.1.zip"
+  },
+  {
+   "path": "resourcepacks/§3Blue's §fBetter Zombies §3LITE.zip",
+   "size": 393766,
+   "sha256": "0c8bd3f11e2a94c16e86fe8a0fd6976e5f584e39ebc420de56c0df38a0f713d7",
+   "asset": "bd_0519_3Blue_s_fBetter_Zombies_3LITE.zip",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0519_3Blue_s_fBetter_Zombies_3LITE.zip"
+  },
+  {
+   "path": "resourcepacks/§3Blue's §fBetter Zombies §7v0.13.zip",
+   "size": 923392,
+   "sha256": "d1b37990bfb261cee6bd22e0f7fa88f03993e6257b76e3cd590f1a9c192866fb",
+   "asset": "bd_0520_3Blue_s_fBetter_Zombies_7v0.13.zip",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0520_3Blue_s_fBetter_Zombies_7v0.13.zip"
+  },
+  {
+   "path": "resourcepacks/§5§lModded §f§lContainers §8§lDark§8.zip",
+   "size": 1494702,
+   "sha256": "b65feaa2cbd9a7168bb13385ca85fa275c653435060abcf6f8cc65aee2067919",
+   "asset": "bd_0521_5_lModded_f_lContainers_8_lDark_8.zip",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0521_5_lModded_f_lContainers_8_lDark_8.zip"
+  },
+  {
+   "path": "resourcepacks/§6§lVanilla Experience+§0.zip",
+   "size": 2079306,
+   "sha256": "c83982957785fa4600759959ba7f6f65d766f0911f815219d010517df88a6114",
+   "asset": "bd_0522_6_lVanilla_Experience_0.zip",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0522_6_lVanilla_Experience_0.zip"
+  },
+  {
+   "path": "resourcepacks/§8§lDarkmode §f§lColourful Containers§8.zip",
+   "size": 1065788,
+   "sha256": "664eaf1f9d6ff76410fc513dea14f51dc7d3050e49868229808a7ce64b4c93e6",
+   "asset": "bd_0523_8_lDarkmode_f_lColourful_Containers_8.zip",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0523_8_lDarkmode_f_lColourful_Containers_8.zip"
+  },
+  {
+   "path": "resourcepacks/§aChests§8-§aReimagined§0_§8[v1.6]§0.zip",
+   "size": 462150,
+   "sha256": "ecb34fc8b299ad6656ba991c0bf71186a4ac9712598a93bc997f826651ebde1e",
+   "asset": "bd_0524_aChests_8-_aReimagined_0__8_v1.6_0.zip",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0524_aChests_8-_aReimagined_0__8_v1.6_0.zip"
+  },
+  {
+   "path": "resourcepacks/§eSlim§0 §eFire§0.zip",
+   "size": 328143,
+   "sha256": "a4f76e4ef837373b2c4013e3612c20ef898bbd40bceb03886f40bdb5808c5400",
+   "asset": "bd_0525_eSlim_0_eFire_0.zip",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0525_eSlim_0_eFire_0.zip"
+  },
+  {
+   "path": "resourcepacks/§eTorches§8-§eReimagined§0_§8[v1.7.2]§0.zip",
+   "size": 186249,
+   "sha256": "c9262d923b69a54e4c16d281fd4f039dc467560f4395289eafd240c27eb799a7",
+   "asset": "bd_0526_eTorches_8-_eReimagined_0__8_v1.7.2_0.zip",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0526_eTorches_8-_eReimagined_0__8_v1.7.2_0.zip"
+  },
+  {
+   "path": "resourcepacks/§lBeyond §8§lDepth §f§lHUD.zip",
+   "size": 125358,
+   "sha256": "63be76f11bba703553b9f4765dc3ab6f30b0c5161c8bcdcfe5befcc497f84288",
+   "asset": "bd_0527_lBeyond_8_lDepth_f_lHUD.zip",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0527_lBeyond_8_lDepth_f_lHUD.zip"
+  },
+  {
+   "path": "shaderpacks/ComplementaryUnbound_r5.10.zip",
+   "size": 567391,
+   "sha256": "f19bf3268669576485124b7a717980f46b6200cde146fa181e794a2df0f9c2da",
+   "asset": "bd_0528_ComplementaryUnbound_r5.10.zip",
+   "url": "https://github.com/eladiouf/beyond-depth-launcher/releases/download/pack-v1/bd_0528_ComplementaryUnbound_r5.10.zip"
+  }
+ ]
+}
