@@ -99,6 +99,7 @@ def write_instance(install_dir: Path) -> None:
         "OverrideMemory=true",
         f"MinMemAlloc={sources.MIN_MEM_MB}",
         f"MaxMemAlloc={sources.MAX_MEM_MB}",
+        "OverrideCommands=true",
         f'PreLaunchCommand="{exe}" --sync',
         "",
     ]
