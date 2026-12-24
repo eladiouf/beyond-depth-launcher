@@ -113,7 +113,7 @@ class MainWindow:
         sep.pack(fill="x", padx=28)
 
         feats = [
-            ("Java 17 installé automatiquement", ui.TEAL),
+            ("Java 17 détecté ou installé automatiquement", ui.TEAL),
             ("Freesm Launcher préconfiguré", ui.GOLD),
             ("477 mods + mises à jour GitHub", ui.TEAL),
             ("Aucun compte Microsoft requis", ui.GOLD),

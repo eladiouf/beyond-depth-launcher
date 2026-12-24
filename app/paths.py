@@ -109,6 +109,30 @@ def launcher_exe(install_dir: Path) -> Path:
     return launcher_dir(install_dir) / "freesmlauncher.exe"
 
 
+def java_selection_path(install_dir: Path) -> Path:
+    return install_dir / "cache" / "java.json"
+
+
+def load_java_selection(install_dir: Path) -> dict:
+    p = java_selection_path(install_dir)
+    try:
+        data = json.loads(p.read_text(encoding="utf-8"))
+        return data if isinstance(data, dict) else {}
+    except Exception:  # noqa: BLE001
+        return {}
+
+
+def save_java_selection(install_dir: Path, data: dict) -> None:
+    p = java_selection_path(install_dir)
+    try:
+        p.parent.mkdir(parents=True, exist_ok=True)
+        tmp = p.with_suffix(".tmp")
+        tmp.write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8")
+        os.replace(tmp, p)
+    except OSError:
+        pass
+
+
 def installed_exe(install_dir: Path) -> Path:
     return install_dir / "BeyondDepth.exe"
 

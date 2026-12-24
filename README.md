@@ -22,7 +22,7 @@ Si tu rouvres `BeyondDepth-Setup.exe` sur un PC où Beyond Depth est déjà inst
 - **« Appliquer la mise à jour et jouer »** : vérifie les mods, applique uniquement les différences, puis lance le jeu ;
 - **« Appliquer la mise à jour sans lancer le jeu »** / **« Réparer l'installation (sans réinstaller) »**.
 
-Dans tous les cas, **Java 17, Freesm Launcher, le compte (y compris un compte Ely.by ajouté ensuite), les réglages et les fichiers déjà valides sont conservés** : seuls les mods/fichiers manquants ou modifiés sont récupérés, et les mods retirés du pack sont nettoyés.
+Dans tous les cas, **Java 17 (déjà installé sur le PC ou portable), Freesm Launcher, le compte (y compris un compte Ely.by ajouté ensuite), les réglages et les fichiers déjà valides sont conservés** : seuls les mods/fichiers manquants ou modifiés sont récupérés, et les mods retirés du pack sont nettoyés. Le chemin de Java choisi est mémorisé dans `cache/java.json` et utilisé par Freesm (`JavaPath`).
 
 Ensuite, à chaque lancement, l'application :
 
@@ -41,7 +41,7 @@ Ensuite, à chaque lancement, l'application :
 
 | Étape | Détail |
 |---|---|
-| Java 17 | Télécharge Eclipse Temurin JRE 17 (Windows x64) et l'extrait dans `%LOCALAPPDATA%\BeyondDepth\Java` — aucun droit administrateur. |
+| Java 17 | **Vérifie d'abord si Java 17 (64 bits) est déjà installé sur le PC** (`JAVA_HOME`, `PATH`, dossiers Oracle / Adoptium / Microsoft / Zulu / Corretto / BellSoft / Semeru / `.jdks`, etc.). S'il est trouvé et compatible, il est **réutilisé sans rien télécharger**. Sinon, télécharge Eclipse Temurin JRE 17 (Windows x64) et l'extrait dans `%LOCALAPPDATA%\BeyondDepth\Java` — aucun droit administrateur. |
 | Freesm Launcher | Télécharge Freesm Launcher 3.0.0 portable (SHA-256 vérifié) dans `%LOCALAPPDATA%\BeyondDepth\Launcher`. |
 | Pack Beyond Depth | Lit `pack/manifest.json` et télécharge les 528 fichiers (mods, resourcepacks, shaderpack) + l'archive des configurations (KubeJS, configs, etc.). |
 | Configuration | Crée le compte hors-ligne, l'instance Forge 47.4.29, les raccourcis Bureau/Menu Démarrer et installe l'application `BeyondDepth.exe`. |
@@ -91,7 +91,8 @@ app/
   paths.py           # chemins (%LOCALAPPDATA%\BeyondDepth), dossiers connus Windows
   net.py             # HTTP, manifeste, téléchargements vérifiés SHA-256
   sync.py            # vérification / mise à jour / nettoyage du pack
-  installer.py       # étapes : Java 17, Freesm, pack, configuration
+  java_detect.py     # détection d'un Java 17 64 bits déjà installé sur le PC (JAVA_HOME, PATH, dossiers)
+  installer.py       # étapes : Java 17 (réutilisé ou installé), Freesm, pack, configuration
   freesm_setup.py    # freesmlauncher.cfg, accounts.json hors-ligne, instance, raccourcis
   ui_common.py       # thème (nuit / or / turquoise)
   ui_main.py         # interface personnalisée de l'installateur + hub

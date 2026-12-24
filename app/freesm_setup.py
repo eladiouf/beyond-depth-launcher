@@ -74,7 +74,11 @@ def write_freesm_config(install_dir: Path) -> None:
     """Fusionne les réglages nécessaires dans freesmlauncher.cfg sans écraser les autres."""
     launcher = paths.launcher_dir(install_dir)
     launcher.mkdir(parents=True, exist_ok=True)
-    javaw = (paths.java_dir(install_dir) / "bin" / "javaw.exe").as_posix()
+    java_sel = paths.load_java_selection(install_dir)
+    java_exe = Path(java_sel.get("java_exe", "")) if java_sel.get("java_exe") else None
+    if not (java_exe and java_exe.is_file()):
+        java_exe = paths.java_dir(install_dir) / "bin" / "javaw.exe"
+    javaw = java_exe.as_posix()
     updates = {
         "Language": "fr_FR",
         "UseSystemLocale": "false",
@@ -252,6 +256,7 @@ def configure_all(install_dir: Path, username: str) -> dict:
     write_instance(install_dir)
     shortcuts = create_shortcuts(install_dir)
     cfg = paths.load_config(install_dir)
+    java_sel = paths.load_java_selection(install_dir)
     cfg.update({
         "username": username,
         "install_dir": str(install_dir),
@@ -260,6 +265,9 @@ def configure_all(install_dir: Path, username: str) -> dict:
         "loader": f"forge-{sources.PACK_FORGE}",
         "launcher": f"Freesm {sources.FREESM_VERSION}",
         "app_version": sources.APP_VERSION,
+        "java_source": java_sel.get("source", "portable"),
+        "java_version": java_sel.get("version", "17"),
+        "java_exe": java_sel.get("java_exe", ""),
         "installed_at": cfg.get("installed_at") or paths.utc_now(),
         "updated_at": paths.utc_now(),
         "manifest_url": sources.MANIFEST_URL,

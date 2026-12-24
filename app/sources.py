@@ -1,7 +1,7 @@
 """Constantes de distribution (dépôt GitHub, Java, Freesm)."""
 
 APP_NAME = "Beyond Depth"
-APP_VERSION = "1.1.0"
+APP_VERSION = "1.2.0"
 PACK_VERSION = "13.0.9"
 PACK_MC = "1.20.1"
 PACK_FORGE = "47.4.29"

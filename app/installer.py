@@ -12,7 +12,7 @@ from typing import Callable
 
 import requests
 
-from . import freesm_setup, net, paths, sources
+from . import freesm_setup, java_detect, net, paths, sources
 from .sync import PackUpdater
 
 STEP_TITLES = [
@@ -90,11 +90,43 @@ def _resolve_java_asset() -> dict:
 
 
 def _install_java(install_dir: Path, emit: Emit, cancel: threading.Event) -> str:
+    """Réutilise Java 17 s'il est déjà configuré ou installé sur le PC ; sinon installe le JRE portable."""
     java_dest = paths.java_dir(install_dir)
     javaw = java_dest / "bin" / "javaw.exe"
+
+    # 1) Java déjà choisi lors d'une installation/mise à jour précédente (portable ou système)
+    prev = paths.load_java_selection(install_dir)
+    prev_exe = Path(prev.get("java_exe", "")) if prev.get("java_exe") else None
+    if prev_exe and prev_exe.is_file():
+        prev_home = prev.get("home") or str(prev_exe.parent.parent)
+        info = java_detect.probe_java_home(prev_home, prev.get("source", "system"))
+        if info:
+            info["java_exe"] = prev_exe.as_posix()
+            paths.save_java_selection(install_dir, info)
+            msg = f"Java {info['version']} déjà installé (conservé)"
+            emit(_progress(0, 1.0, msg, "Java 17"))
+            return msg
+
+    # 2) Java portable local d'une version précédente (sans fichier cache/java.json)
     if javaw.is_file():
-        emit(_progress(0, 1.0, "Java 17 déjà installé (conservé)", "Java 17"))
-        return "Java 17 déjà installé (conservé)"
+        info = java_detect.probe_java_home(java_dest, "portable")
+        if info:
+            paths.save_java_selection(install_dir, info)
+            msg = f"Java {info['version']} portable déjà installé (conservé)"
+            emit(_progress(0, 1.0, msg, "Java 17"))
+            return msg
+
+    # 3) Java 17 déjà présent sur le PC (JAVA_HOME, PATH, Oracle/Adoptium/Microsoft/Zulu/Corretto…)
+    emit(_progress(0, 0.03, "Recherche de Java 17 déjà installé sur le PC…", "Java 17"))
+    found = java_detect.find_java17()
+    if found:
+        paths.save_java_selection(install_dir, found)
+        msg = f"Java {found['version']} détecté sur le PC (réutilisé, aucun téléchargement)"
+        emit(_progress(0, 1.0, msg, "Java 17"))
+        return f"Java {found['version']} détecté sur le PC (réutilisé)"
+
+    # 4) Aucun Java 17 trouvé : téléchargement du JRE Temurin 17 portable
+    emit(_progress(0, 0.06, "Java 17 introuvable sur le PC — téléchargement du JRE portable…", "Téléchargement de Java 17"))
     asset = _resolve_java_asset()
     dl_dir = install_dir / "cache" / "downloads"
     dl_dir.mkdir(parents=True, exist_ok=True)
@@ -102,7 +134,7 @@ def _install_java(install_dir: Path, emit: Emit, cancel: threading.Event) -> str
 
     def dl_prog(done: int, total: int):
         tot = total or asset["size"]
-        frac = 0.78 * (done / tot if tot else 0)
+        frac = 0.06 + 0.72 * (done / tot if tot else 0)
         emit(_progress(0, frac, f"Téléchargement de Java 17 — {done/1048576:.0f} / {tot/1048576:.0f} Mo", "Téléchargement de Java 17"))
 
     net.download_file(
@@ -121,10 +153,10 @@ def _install_java(install_dir: Path, emit: Emit, cancel: threading.Event) -> str
     _safe_extract_zip(archive, tmp, strip_first=True, progress=ex_prog, cancel_event=cancel)
     if not (tmp / "bin" / "javaw.exe").is_file():
         # certains zips ont une arborescence différente : on cherche javaw.exe
-        found = next(tmp.rglob("javaw.exe"), None)
-        if not found:
+        found_exe = next(tmp.rglob("javaw.exe"), None)
+        if not found_exe:
             raise RuntimeError("L'archive Java téléchargée ne contient pas bin/javaw.exe.")
-        root = found.parent.parent
+        root = found_exe.parent.parent
         if root != tmp:
             tmp2 = install_dir / "Java.tmp2"
             if tmp2.exists():
@@ -140,6 +172,10 @@ def _install_java(install_dir: Path, emit: Emit, cancel: threading.Event) -> str
         archive.unlink(missing_ok=True)
     except OSError:
         pass
+    info = java_detect.probe_java_home(java_dest, "downloaded")
+    if not info:
+        info = {"java_exe": javaw.as_posix(), "home": java_dest.as_posix(), "version": "17.0.21.1", "major": 17, "source": "downloaded"}
+    paths.save_java_selection(install_dir, info)
     return "Java 17 installé (portable)"
 
 
@@ -226,9 +262,9 @@ def run_install(install_dir: Path, username: str, emit: Emit, cancel: threading.
         install_dir.mkdir(parents=True, exist_ok=True)
         (install_dir / "cache" / "downloads").mkdir(parents=True, exist_ok=True)
 
-        # Étape 0 : Java
-        emit(_step_event(0, "running", "Téléchargement de Java 17…"))
-        emit(_progress(0, 0.01, "Préparation de Java 17…", "Java 17"))
+        # Étape 0 : Java (réutilisé s'il est déjà installé sur le PC)
+        emit(_step_event(0, "running", "Recherche de Java 17 déjà installé sur le PC…"))
+        emit(_progress(0, 0.01, "Vérification de Java 17 sur le PC…", "Java 17"))
         java_detail = _install_java(install_dir, emit, cancel)
         emit(_step_event(0, "done", java_detail))
         emit(_progress(0, 1.0, java_detail, "Java 17"))
