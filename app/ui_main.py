@@ -115,7 +115,7 @@ class MainWindow:
         feats = [
             ("Java 17 détecté ou installé automatiquement", ui.TEAL),
             ("Freesm Launcher préconfiguré", ui.GOLD),
-            ("477 mods + mises à jour GitHub", ui.TEAL),
+            (f"{sources.TARGET_MOD_COUNT} mods + mises à jour GitHub", ui.TEAL),
             ("Aucun compte Microsoft requis", ui.GOLD),
         ]
         box = ctk.CTkFrame(sb, fg_color="transparent")

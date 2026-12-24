@@ -62,28 +62,40 @@ def fetch_manifest(manifest_url: str, cache_path: Path | None = None) -> tuple[d
     """Récupère pack/manifest.json. Retourne (manifest, offline).
 
     En cas d'échec réseau, utilise le dernier manifeste mis en cache s'il existe.
+    Pour le dépôt officiel, l'API GitHub est essayée d'abord (pas de cache CDN de 5 min),
+    puis raw.githubusercontent.com en secours.
     """
-    url = f"{manifest_url}?cb={int(time.time() * 1000)}"
+    is_official = manifest_url.rstrip("/") == sources.MANIFEST_URL.rstrip("/")
+    headers = {
+        "Cache-Control": "no-cache",
+        "Pragma": "no-cache",
+        "Accept": "application/vnd.github.raw+json",
+        "X-GitHub-Api-Version": "2022-11-28",
+    }
     last_err: Exception | None = None
     for attempt in range(3):
-        try:
-            r = SESSION.get(url, timeout=(10, 30))
-            if r.status_code == 200:
-                data = r.json()
-                if not isinstance(data, dict) or not isinstance(data.get("files"), list):
-                    raise NetworkError("Format de manifeste invalide")
-                if cache_path is not None:
-                    try:
-                        cache_path.parent.mkdir(parents=True, exist_ok=True)
-                        tmp = cache_path.with_suffix(".tmp")
-                        tmp.write_bytes(r.content)
-                        os.replace(tmp, cache_path)
-                    except OSError:
-                        pass
-                return data, False
-            last_err = NetworkError(f"GitHub a répondu HTTP {r.status_code}")
-        except Exception as e:  # noqa: BLE001
-            last_err = e
+        cb = int(time.time() * 1000) + attempt
+        candidates = ([f"{sources.MANIFEST_API_URL}&cb={cb}", f"{manifest_url}?cb={cb}"] if is_official
+                      else [f"{manifest_url}{'&' if '?' in manifest_url else '?'}cb={cb}"])
+        for url in candidates:
+            try:
+                r = SESSION.get(url, headers=headers, timeout=(10, 30))
+                if r.status_code == 200:
+                    data = r.json()
+                    if not isinstance(data, dict) or not isinstance(data.get("files"), list):
+                        raise NetworkError("Format de manifeste invalide")
+                    if cache_path is not None:
+                        try:
+                            cache_path.parent.mkdir(parents=True, exist_ok=True)
+                            tmp = cache_path.with_suffix(".tmp")
+                            tmp.write_bytes(r.content)
+                            os.replace(tmp, cache_path)
+                        except OSError:
+                            pass
+                    return data, False
+                last_err = NetworkError(f"GitHub a répondu HTTP {r.status_code}")
+            except Exception as e:  # noqa: BLE001
+                last_err = e
         time.sleep(1.2 * (attempt + 1))
     if cache_path is not None and cache_path.is_file():
         try:

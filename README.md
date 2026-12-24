@@ -1,6 +1,6 @@
 # Beyond Depth — Installateur tout-en-un
 
-Installateur Windows pour le modpack **Beyond Depth** (Minecraft 1.20.1 / Forge 47.4.29) : Java 17 portable, Freesm Launcher préconfiguré, 477 mods + configurations, compte hors-ligne automatique et **mise à jour des mods à chaque lancement via GitHub Releases**.
+Installateur Windows pour le modpack **Beyond Depth** (Minecraft 1.20.1 / Forge 47.4.29) : Java 17 détecté sur le PC ou portable, Freesm Launcher préconfiguré, 478 mods (dont Chunky 1.3.146) + configurations, compte hors-ligne automatique et **mise à jour des mods à chaque lancement via GitHub Releases**.
 
 ## Pour les joueurs (amis)
 
@@ -26,7 +26,7 @@ Dans tous les cas, **Java 17 (déjà installé sur le PC ou portable), Freesm La
 
 Ensuite, à chaque lancement, l'application :
 
-- vérifie les 477 mods + resourcepacks + shaderpack par empreinte SHA-256 ;
+- vérifie les 478 mods + resourcepacks + shaderpack par empreinte SHA-256 ;
 - affiche **« Tout est à jour »** ou **« Mise à jour appliquée »** (avec le nombre de fichiers récupérés) ;
 - télécharge uniquement les fichiers manquants ou modifiés ;
 - retire les anciens mods retirés du pack ;
@@ -43,7 +43,7 @@ Ensuite, à chaque lancement, l'application :
 |---|---|
 | Java 17 | **Vérifie d'abord si Java 17 (64 bits) est déjà installé sur le PC** (`JAVA_HOME`, `PATH`, dossiers Oracle / Adoptium / Microsoft / Zulu / Corretto / BellSoft / Semeru / `.jdks`, etc.). S'il est trouvé et compatible, il est **réutilisé sans rien télécharger**. Sinon, télécharge Eclipse Temurin JRE 17 (Windows x64) et l'extrait dans `%LOCALAPPDATA%\BeyondDepth\Java` — aucun droit administrateur. |
 | Freesm Launcher | Télécharge Freesm Launcher 3.0.0 portable (SHA-256 vérifié) dans `%LOCALAPPDATA%\BeyondDepth\Launcher`. |
-| Pack Beyond Depth | Lit `pack/manifest.json` et télécharge les 528 fichiers (mods, resourcepacks, shaderpack) + l'archive des configurations (KubeJS, configs, etc.). |
+| Pack Beyond Depth | Lit `pack/manifest.json` et télécharge les 529 fichiers (478 mods, 50 resourcepacks, 1 shaderpack) + l'archive des configurations (KubeJS, configs, etc.). |
 | Configuration | Crée le compte hors-ligne, l'instance Forge 47.4.29, les raccourcis Bureau/Menu Démarrer et installe l'application `BeyondDepth.exe`. |
 
 L'application `BeyondDepth.exe` sert à la fois d'installateur, de hub, de vérificateur de mods (`--sync`) et de lanceur (`--play`).
@@ -80,7 +80,7 @@ Le script :
 
 Dès le prochain lancement, l'updater des joueurs télécharge le nouveau mod (et supprime les mods retirés) avant de démarrer le jeu. Un remplacement de mod (même nom, nouveau contenu) est détecté automatiquement par le changement de SHA-256.
 
-> Les assets déjà publiés ne sont jamais supprimés lors d'un retrait : les joueurs qui ont l'ancien manifeste en cache hors-ligne ne cassent rien, et la release peut contenir jusqu'à 1000 assets (529 actuellement).
+> Les assets déjà publiés ne sont jamais supprimés lors d'un retrait : les joueurs qui ont l'ancien manifeste en cache hors-ligne ne cassent rien, et la release peut contenir jusqu'à 1000 assets (530 actuellement).
 
 ## Architecture du dépôt
 
@@ -100,7 +100,7 @@ app/
 assets/              # icône, logo, visuel de l'installateur
 pack/manifest.json   # manifeste du pack (fichiers + bundle overrides)
 tools/
-  publish_pack.py    # publication initiale : overrides.zip + 528 fichiers + manifeste
+  publish_pack.py    # publication initiale : overrides.zip + 529 fichiers + manifeste
   add_mod.py         # ajout/retrait de mods et mise à jour du manifeste
   build_exe.ps1      # compilation PyInstaller → dist/BeyondDepth.exe
 ```

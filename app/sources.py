@@ -1,7 +1,7 @@
 """Constantes de distribution (dépôt GitHub, Java, Freesm)."""
 
 APP_NAME = "Beyond Depth"
-APP_VERSION = "1.2.0"
+APP_VERSION = "1.2.1"
 PACK_VERSION = "13.0.9"
 PACK_MC = "1.20.1"
 PACK_FORGE = "47.4.29"
@@ -12,6 +12,9 @@ GITHUB_SLUG = f"{GITHUB_OWNER}/{GITHUB_REPO}"
 GITHUB_BRANCH = "main"
 
 MANIFEST_URL = f"https://raw.githubusercontent.com/{GITHUB_SLUG}/{GITHUB_BRANCH}/pack/manifest.json"
+# API GitHub : pas de cache CDN de 5 min comme raw.githubusercontent.com, donc un mod ajouté
+# est visible immédiatement par l'updater des joueurs.
+MANIFEST_API_URL = f"https://api.github.com/repos/{GITHUB_SLUG}/contents/pack/manifest.json?ref={GITHUB_BRANCH}"
 RELEASES_URL = f"https://github.com/{GITHUB_SLUG}/releases"
 SETUP_DOWNLOAD_URL = f"{RELEASES_URL}/latest/download/BeyondDepth-Setup.exe"
 
@@ -42,4 +45,4 @@ INSTANCE_ID = "Beyond-Depth"
 INSTANCE_NAME = "Beyond Depth"
 MIN_MEM_MB = 1024
 MAX_MEM_MB = 8192
-TARGET_MOD_COUNT = 477
+TARGET_MOD_COUNT = 478
